@@ -1,0 +1,9 @@
+**- Accept link request**
+
+router.post(/accept_link_request): 
+
+- remove linker from link_request_list.
+- add each other to linked_list.
+- response success to client.
+- client tell rtc-server what happen about linker.
+- rtc-server push new data to linker.
