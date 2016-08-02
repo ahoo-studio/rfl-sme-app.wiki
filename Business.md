@@ -30,8 +30,6 @@ fetch(CONFIG.BOL_REST.businessApi + "create",
 
 **getRelationShip()**
 
-**followBusiness()**
-
 **requestRelationShip()**
 
 **rewardAndCert()**
