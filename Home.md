@@ -15,4 +15,4 @@ Welcome to the rfl-sme-app wiki!
 
 ## Models
 
-[user_schema](https://bitbucket.org/RFLDev/bol-smelink_rest/wiki/user_schema)
+[user_schema](https://github.com/mzget/rfl-sme-app/wiki/User_schema)
