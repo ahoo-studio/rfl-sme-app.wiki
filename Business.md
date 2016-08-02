@@ -17,6 +17,7 @@ fetch(CONFIG.BOL_REST.businessApi + "create",
 `
 
 **uploadBusinessLogo**
+
 `
 let xhr = new XMLHttpRequest();
 xhr.open('POST', CONFIG.BOL_REST.businessLogos + "/uploadBusinessLogo"); 
