@@ -1,7 +1,10 @@
 **getBusinessInfo(business_id: string)**
+
 Request.
 * http://git.animation-genius.com:3002/api/business/57626b3e60a7d2b32648c8a5
+
 Result.
+
 {
   "result": [
     {
