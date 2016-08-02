@@ -11,7 +11,7 @@ Welcome to the rfl-sme-app wiki!
 
 [Cliam_api](https://github.com/mzget/rfl-sme-app/wiki/Claims)
 
-[Card-api](https://bitbucket.org/RFLDev/bol-smelink_rest/wiki/card_api)
+[Card-api](https://github.com/mzget/rfl-sme-app/wiki/Cards)
 
 ## Models
 
