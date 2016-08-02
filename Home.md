@@ -30,6 +30,7 @@
 [Cliam_api](https://github.com/mzget/rfl-sme-app/wiki/Claims)
 
 [Card-api](https://github.com/mzget/rfl-sme-app/wiki/Cards)
+[Business_api]https://github.com/mzget/rfl-sme-app/wiki/Business
 
 ## Models
 
