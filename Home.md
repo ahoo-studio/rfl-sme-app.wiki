@@ -4,7 +4,7 @@ Welcome to the rfl-sme-app wiki!
 
 [users_route](https://github.com/mzget/rfl-sme-app/wiki/User_route)
 
-[link_route](https://bitbucket.org/RFLDev/bol-smelink_rest/wiki/Link_api)
+[link_route](https://github.com/mzget/rfl-sme-app/wiki/Link)
 
 ## APIs
 [APIs](https://github.com/mzget/rfl-sme-app/wiki/APIs)
