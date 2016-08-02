@@ -15,3 +15,16 @@ fetch(CONFIG.BOL_REST.businessApi + "create",
      body: JSON.stringify(data)
  });;
 `
+
+**getClaimer()**
+
+**getEmployee()**
+
+**getRelationShip()**
+
+**followBusiness()**
+
+**requestRelationShip()**
+
+
+
