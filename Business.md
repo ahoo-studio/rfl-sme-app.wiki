@@ -34,5 +34,13 @@ fetch(CONFIG.BOL_REST.businessApi + "create",
 
 **requestRelationShip()**
 
+**rewardAndCert()**
 
+**businessSummary()**
+
+**businessProfile()** //@ ข้อมูลจากกรม
+
+**financialInfo()**
+
+**contactInfo()**
 
