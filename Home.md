@@ -7,7 +7,7 @@ Welcome to the rfl-sme-app wiki!
 [link_route](https://bitbucket.org/RFLDev/bol-smelink_rest/wiki/Link_api)
 
 ## APIs
-[APIs](https://bitbucket.org/RFLDev/bol-smelink_rest/wiki/APIs)
+[APIs](https://github.com/mzget/rfl-sme-app/wiki/APIs)
 
 [Cliam_api](https://bitbucket.org/RFLDev/bol-smelink_rest/wiki/cliam_api)
 
