@@ -1,21 +1,24 @@
-`
-company_registration_doc: //@ หนังสือจดทะเบียนบริษัท 
+```javascript
+export interface IClaim {
+    company_registration_doc: string; //@ หนังสือจดทะเบียนบริษัท
+    authorized_director_citiczen_card: string; //@ สำเนาบัตรประชาชน กรรมการผู้มีอํานาจลงนาม
+    attorney_citizen_card: string; //@ สำเนาบัตรประชาชนผู้รับมอบอำนาจ
+    authority_doc: string; //@ หนังสือมอบอำนาจ
+    business_id: string;
+    user_id: string;
+    request_status: RequestStatus;
+    remarks: RemarkStatus;
+    request_date: Date;
+    expire_date: Date;
+}
 
-authorized_director_citiczen_card: //@ สำเนาบัตรประชาชน กรรมการผู้มีอํานาจลงนาม
+export enum RequestStatus {
+    reject, pass, pending, expire
+}
 
-attorney_citizen_card: //@ สำเนาบัตรประชาชนผู้รับมอบอำนาจ
+export enum RemarkStatus {
+    status, remark, date, agent_id
+}
+```
 
-authority_doc: //@ หนังสือมอบอำนาจ
 
-business_id :
-
-user_id:
-
-request_status: < reject, pass, pending, expire >
-
-remarks : < status, remark, date , agent_id >
-
-request_date:
-
-expire_date:
-`
