@@ -4,10 +4,10 @@
     businessId: string;
 }`
 
-**followBusiness:GET => (userId: string, businessId: string):Array<BusinessFollow>**
+**followBusiness:GET => (userId: string, businessId: string):BusinessFollow[]**
 
 **followBusiness:POST => (userId: string, businessId: string):WriteOps**
 
-**getFollowBusinessByBusinessId : GET => (businessId: string):Array<BusinessFollow>**
+**getFollowBusinessByBusinessId : GET => (businessId: string):BusinessFollow[]**
 
-**getFollowBusinessByUserId: GET => (userId: string): Array<BusinessFollow>**
+**getFollowBusinessByUserId: GET => (userId: string): BusinessFollow[]**
