@@ -31,3 +31,6 @@ export enum RemarkStatus {
 
 **getVerifyClaimerByBusinessId: GET =>** (business_id: string)
 
+`http://git.animation-genius.com:3002/api/business/claim/getVerifyClaimerByBusinessId?business_id=57626b3e60a7d2b32648c8a5`
+    
+
