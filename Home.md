@@ -11,7 +11,7 @@
 * adsApi: 'http://git.animation-genius.com:3002/api/ads',
 * businessLogos: 'http://git.animation-genius.com:3002/api/businessLogos/',
 * businessApi: 'http://git.animation-genius.com:3002/api/business/',
-* businessFollow: 'http://git.animation-genius.com:3002/api/business/businessFollow',
+* businessFollow_api: 'http://git.animation-genius.com:3002/api/business/businessFollow',
 * otpApi: "http://git.animation-genius.com:3002/api/otp",
 * officialInfo: "http://git.animation-genius.com:3002/api/officialInfo",
 * exploreApi: "http://git.animation-genius.com:3002/api/content/explore/",
@@ -34,7 +34,7 @@
 
 [Business_api] https://github.com/mzget/rfl-sme-app/wiki/Business
 
-[FollowBusiness] https://github.com/mzget/rfl-sme-app/wiki/FollowBusiness
+[BusinessFollow_api] https://github.com/mzget/rfl-sme-app/wiki/FollowBusiness
 ## Models
 
 [user_schema](https://github.com/mzget/rfl-sme-app/wiki/User_schema)
