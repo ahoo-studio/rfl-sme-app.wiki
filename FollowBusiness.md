@@ -5,6 +5,7 @@
 }`
 
 **followBusiness:GET => (userId: string, businessId: string):BusinessFollow[]**
+`http://localhost:3002/api/business/businessFollow/followBusiness?userId=1234&businessId=4321`
 
 **followBusiness:POST => (userId: string, businessId: string):WriteOps**
 
