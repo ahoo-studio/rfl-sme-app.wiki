@@ -6,8 +6,6 @@ User API : http://git.animation-genius.com:3002/users
 
     http://git.animation-genius.com:3002/users?id=57a187bdbe03185a0625d4d1
 
-* router.post('/') :
-* 
 * router.post('/signin') : (email, password) : Authentication user.
 * 
 * router.post('/signup') : (email, password) : Register user.
