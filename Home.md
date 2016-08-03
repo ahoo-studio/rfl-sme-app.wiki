@@ -21,9 +21,6 @@
 * Claim: "http://git.animation-genius.com:3002/api/business/claim/"
 
 ## Routers
-
-[users_route](https://github.com/mzget/rfl-sme-app/wiki/User_route)
-
 [link_route](https://github.com/mzget/rfl-sme-app/wiki/Link)
 
 ## APIs
@@ -36,6 +33,9 @@
 [Business_api] https://github.com/mzget/rfl-sme-app/wiki/Business
 
 [BusinessFollow_api] https://github.com/mzget/rfl-sme-app/wiki/FollowBusiness
+
+[user_api](https://github.com/mzget/rfl-sme-app/wiki/User_route)
+
 ## Models
 
 [user_schema](https://github.com/mzget/rfl-sme-app/wiki/User_schema)
