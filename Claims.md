@@ -25,3 +25,7 @@ export enum RemarkStatus {
 
 **submitClaim: POST =>** (company_registration_doc , authorized_director_citiczen_card, attorney_citizen_card, authority_doc, business_id, user_id)
 
+**getUnverifyClaim: GET =>**
+
+**getVerifyClaim: GET =>**
+
