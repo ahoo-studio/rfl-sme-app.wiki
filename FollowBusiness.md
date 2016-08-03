@@ -9,3 +9,5 @@
 **followBusiness:POST => (userId: string, businessId: string):WriteOps**
 
 **getFollowBusinessByBusinessId : GET => (businessId: string):Array<BusinessFollow>**
+
+**getFollowBusinessByUserId: GET => (userId: string): Array<BusinessFollow>**
