@@ -1,5 +1,9 @@
-* router.get('/') : Get all users.
-*
+User API : http://git.animation-genius.com:3002/users
+
+* get() : UserModel[]
+
+* get(id: string): UserModel[]
+
 * router.post('/') :
 * 
 * router.post('/signin') : (email, password) : Authentication user.
