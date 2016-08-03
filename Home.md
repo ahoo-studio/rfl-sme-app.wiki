@@ -34,7 +34,7 @@
 
 [BusinessFollow_api] https://github.com/mzget/rfl-sme-app/wiki/FollowBusiness
 
-[user_api](https://github.com/mzget/rfl-sme-app/wiki/User_route)
+[User_api] https://github.com/mzget/rfl-sme-app/wiki/User_api
 
 ## Models
 
