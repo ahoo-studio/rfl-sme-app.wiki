@@ -29,5 +29,5 @@ export enum RemarkStatus {
 
 **getVerifyClaim: GET =>**
 
-**getVerifyClaimerByBusinessId: GET =>** ()
+**getVerifyClaimerByBusinessId: GET =>** (business_id: string)
 
