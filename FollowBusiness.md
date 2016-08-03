@@ -1,2 +1,2 @@
-**followBusiness(userId: string, businessId: string)**
+**followBusiness<GET,POST>(userId: string, businessId: string):{_id, userId, businessId}**
 
