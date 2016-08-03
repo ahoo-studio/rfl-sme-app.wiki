@@ -1,8 +1,9 @@
-`export default class BusinessFollow {
-    _id: mongodb.ObjectID;
-    userId: string;
-    businessId: string;
-}`
+    class BusinessFollow 
+    {
+        _id: mongodb.ObjectID;
+        userId: string;
+        businessId: string;
+    }
 
 **followBusiness:GET => (userId: string, businessId: string):BusinessFollow[]**
 `http://localhost:3002/api/business/businessFollow/followBusiness?userId=1234&businessId=4321`
