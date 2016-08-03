@@ -17,7 +17,8 @@
 * exploreApi: "http://git.animation-genius.com:3002/api/content/explore/",
 * newsApi: "http://git.animation-genius.com:3002/api/content/news/",
 * howtoApi: "http://git.animation-genius.com:3002/api/content/tutorial/",
-* lookup: "http://git.animation-genius.com:3002/api/lookup/"
+* lookup: "http://git.animation-genius.com:3002/api/lookup/",
+* Claim: "http://git.animation-genius.com:3002/api/business/claim/"
 
 ## Routers
 
