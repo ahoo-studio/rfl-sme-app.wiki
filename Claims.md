@@ -21,4 +21,7 @@ export enum RemarkStatus {
 }
 ```
 
+**uploadDocument: POST =>(type: string, image: buffer, isVertical: bool, fileSize: any, extension: string)**
+
+
 
