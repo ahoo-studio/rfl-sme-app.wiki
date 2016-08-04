@@ -19,5 +19,7 @@ http://git.animation-genius.com:3002/api/business/businessEmployee/requestEmploy
 
 http://git.animation-genius.com:3002/api/business/businessEmployee/getVerifiedEmployee?businessId=57979e966362fe864d2c8489
 
-**approveEmployee: POST =>**(employeeId: string) : {_id}
+**approveEmployee: POST =>**(employeeId: string) : WriteOps
+
+http://git.animation-genius.com:3002/api/business/businessEmployee/approveEmployee
 
