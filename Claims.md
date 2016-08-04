@@ -27,15 +27,15 @@ export enum RemarkStatus {
 
 **getUnverifyClaim: GET =>**
 
-**getVerifyClaim: GET =>** (businessId: string, userId: string)
+**getVerifyClaim: GET =>** (businessId: string, userId: string) : Claim[]
 
 http://git.animation-genius.com:3002/api/business/claim/getVerifyClaim?businessId=57979e966362fe864d2c8489&userId=57a187bdbe03185a0625d4d1
 
-**getAllVerifiedClaim: GET =>**
+**getAllVerifiedClaim: GET =>** () : Claim[]
 
 http://git.animation-genius.com:3002/api/business/claim/getAllVerifiedClaim
 
-**getVerifyClaimerByBusinessId: GET =>** (business_id: string)
+**getVerifyClaimerByBusinessId: GET =>** (business_id: string) : Claim[]
 
 http://git.animation-genius.com:3002/api/business/claim/getVerifyClaimerByBusinessId?business_id=57626b3e60a7d2b32648c8a5
     
