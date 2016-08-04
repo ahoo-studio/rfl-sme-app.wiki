@@ -16,7 +16,7 @@ http://git.animation-genius.com:3002/api/business/businessFollow/followBusiness
 **getFollowBusinessByBusinessId : GET => (businessId: string):BusinessFollow[]**
 http://localhost:3002/api/business/businessFollow/getFollowBusinessByBusinessId?businessId=5556
 
-**getFollowBusinessByUserId: GET => (userId: string): BusinessFollow[]**
+**getFollowBusinessByUserId: GET =>** (userId: string): BusinessFollow[]
 http://localhost:3002/api/business/businessFollow/getFollowBusinessByUserId?userId=12344
 
 **getBusinessFollowsCount : GET =>** (businessId: string): number
