@@ -40,6 +40,8 @@ businessId: 57979e966362fe864d2c8489
 
 [BusinessFollow_api] https://github.com/mzget/rfl-sme-app/wiki/FollowBusiness
 
+[BusinessEmployess_api] https://github.com/mzget/rfl-sme-app/wiki/BusinessEmployee
+
 [User_api] https://github.com/mzget/rfl-sme-app/wiki/User_api
 
 ## Models
