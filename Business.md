@@ -19,11 +19,11 @@ fetch(CONFIG.BOL_REST.businessApi + "create",
 **uploadBusinessLogo**
 
 //@ request multipart. formData.
-
+```javascript
     let xhr = new XMLHttpRequest();
-    xhr.open('POST', CONFIG.BOL_REST.businessLogos + "/uploadBusinessLogo"); 
-
-
+    xhr.open('POST', 'http://git.animation-genius.com:3002/api/businessLogos/uploadBusinessLogo');
+```
+    
 **getClaimer()**
 
 **getEmployee()**
