@@ -37,7 +37,7 @@ businessId: 57979e966362fe864d2c8489
 [Card-api](https://github.com/mzget/rfl-sme-app/wiki/Cards)
 
 [Business_api] https://github.com/mzget/rfl-sme-app/wiki/Business
-[BusinessLogo_api]
+
 [BusinessFollow_api] https://github.com/mzget/rfl-sme-app/wiki/FollowBusiness
 
 [User_api] https://github.com/mzget/rfl-sme-app/wiki/User_api
