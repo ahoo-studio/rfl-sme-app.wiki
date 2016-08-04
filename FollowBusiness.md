@@ -6,7 +6,8 @@
     }
 
 **followBusiness:GET => (userId: string, businessId: string):BusinessFollow[]**
-http://localhost:3002/api/business/businessFollow/followBusiness?userId=1234&businessId=4321
+
+http://git.animation-genius.com:3002/api/business/businessFollow/followBusiness?userId=57a187bdbe03185a0625d4d1&businessId=57979e966362fe864d2c8489
 
 **followBusiness:POST => (userId: string, businessId: string):WriteOps**
 
