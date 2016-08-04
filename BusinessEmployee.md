@@ -11,6 +11,9 @@ export enum EmployeeStatus {
 }
 ```
 
-**requestEmployed: POST =>** (businessId: string, userId, string)
+**requestEmployed: POST =>** (businessId: string, userId, string) : WriteOps
 
 http://git.animation-genius.com:3002/api/business/businessEmployee/requestEmployed
+
+**getVerifiedEmployee: GET =>**(businessId: string) : Employee[]
+http://git.animation-genius.com:3002/api/business/businessEmployee/getVerifiedEmployee?businessId= 57979e966362fe864d2c8489
