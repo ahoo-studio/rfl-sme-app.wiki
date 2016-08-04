@@ -27,7 +27,7 @@ export enum RemarkStatus {
 
 **getUnverifyClaim: GET =>**
 
-**getVerifyClaim: GET =>**
+**getVerifyClaim: GET =>** (businessId: string, userId: string)
 
 http://git.animation-genius.com:3002/api/business/claim/getVerifyClaim?businessId=57979e966362fe864d2c8489&userId=57a187bdbe03185a0625d4d1
 
