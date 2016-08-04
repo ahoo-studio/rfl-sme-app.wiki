@@ -32,7 +32,7 @@ businessId: 57979e966362fe864d2c8489
 ## APIs
 [APIs](https://github.com/mzget/rfl-sme-app/wiki/APIs)
 
-[Cliam_api](https://github.com/mzget/rfl-sme-app/wiki/Claims)
+[Cliam_api] https://github.com/mzget/rfl-sme-app/wiki/Claims
 
 [Card-api](https://github.com/mzget/rfl-sme-app/wiki/Cards)
 
