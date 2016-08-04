@@ -18,3 +18,6 @@ http://git.animation-genius.com:3002/api/business/businessEmployee/requestEmploy
 **getVerifiedEmployee: GET =>**(businessId: string) : Employee[]
 
 http://git.animation-genius.com:3002/api/business/businessEmployee/getVerifiedEmployee?businessId=57979e966362fe864d2c8489
+
+**approveEmployee: POST =>**(employeeId: string) : {_id}
+
