@@ -20,3 +20,5 @@ http://localhost:3002/api/business/businessFollow/getFollowBusinessByBusinessId?
 http://localhost:3002/api/business/businessFollow/getFollowBusinessByUserId?userId=12344
 
 **getBusinessFollowsCount : GET =>** (businessId: string): number
+
+http://localhost:3002/api/business/businessFollow/getBusinessFollowsCount?businessId=57979e966362fe864d2c8489
