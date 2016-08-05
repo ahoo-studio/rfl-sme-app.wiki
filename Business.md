@@ -21,7 +21,11 @@ formdata.append('extension', extension);
 xhr.setRequestHeader('Content-Type', 'image/' + extension)
 xhr.send(formdata);
 ```
-    
+   
+**updateBusinessLogo: POST=>**(businessId:string, logo: string): UpdateOps
+http://git.animation-genius.com:3002/api/businessLogos/updateBusinessLogo
+
+ 
 **getClaimer()**
 
 **getEmployee()**
