@@ -12,6 +12,14 @@ http://git.animation-genius.com:3002/api/business/create
 ```javascript
 let xhr = new XMLHttpRequest();
 xhr.open('POST', 'http://git.animation-genius.com:3002/api/businessLogos/uploadBusinessLogo');
+
+let formdata = new FormData();
+formdata.append('image', imageSource.data);
+formdata.append('isVertical', imageSource.isVertical);
+formdata.append('fileSize', imageSource.fileSize);
+formdata.append('extension', extension);
+xhr.setRequestHeader('Content-Type', 'image/' + extension)
+xhr.send(formdata);
 ```
     
 **getClaimer()**
@@ -31,4 +39,3 @@ xhr.open('POST', 'http://git.animation-genius.com:3002/api/businessLogos/uploadB
 **financialInfo()**
 
 **contactInfo()**
-
