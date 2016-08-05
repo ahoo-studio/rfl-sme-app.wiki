@@ -38,7 +38,7 @@ employeeId: 57a30fe6075a2a504fe18b6e
 ## APIs
 [APIs](https://github.com/mzget/rfl-sme-app/wiki/APIs)
 
-[Cliam_api] https://github.com/mzget/rfl-sme-app/wiki/Claims
+[BusinessClaim_api] https://github.com/mzget/rfl-sme-app/wiki/BusinessClaims
 
 [Card-api](https://github.com/mzget/rfl-sme-app/wiki/Cards)
 
