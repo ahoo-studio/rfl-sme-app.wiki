@@ -1,5 +1,6 @@
 ```javascript
-export interface IClaim {
+export class Claim {
+    _id: mongodb.ObjectID;
     company_registration_doc: string; //@ หนังสือจดทะเบียนบริษัท
     authorized_director_citiczen_card: string; //@ สำเนาบัตรประชาชน กรรมการผู้มีอํานาจลงนาม
     attorney_citizen_card: string; //@ สำเนาบัตรประชาชนผู้รับมอบอำนาจ
@@ -13,11 +14,14 @@ export interface IClaim {
 }
 
 export enum RequestStatus {
-    reject, pass, pending, expire
+    reject, verified, pending, expire
 }
 
-export enum RemarkStatus {
-    status, remark, date, agent_id
+export class RemarkStatus {
+    status: string;
+    remark: string;
+    date: Date;
+    agent_id: string;
 }
 ```
 
