@@ -33,6 +33,7 @@ export default class UserModel {
     linkeds: string[];
     follower: string[];
     sharedBy: string[];
+    defaultCardId: string;
     defaultCompany: string;
     link_requests: string[];
     trash_link_requests: string[];
