@@ -1,3 +1,4 @@
+```
 #!javascript
 
 export class OfficialContactForm {
@@ -47,6 +48,8 @@ export class Customize {
     mobile : string,
     qr : string
 }
+
+```
 
 **'/api/cardUtils/getCardForUserByBusinessId' => GET** (businessId: string, userId: string) : Card[]
 
