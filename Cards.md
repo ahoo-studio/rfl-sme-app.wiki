@@ -34,6 +34,8 @@ export class CardSchema {
     addresses: Address;
     logo: string;
     title: string;
+viewed: number;
+links: number;
     verified: boolean;
     customize: Customize;
     officialContact: OfficialContactForm;
