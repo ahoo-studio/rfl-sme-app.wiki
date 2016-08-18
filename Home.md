@@ -35,3 +35,7 @@ employeeId: 57a30fe6075a2a504fe18b6e
 [user_schema] https://github.com/mzget/rfl-sme-app/wiki/User_schema
 
 [cards] https://github.com/mzget/rfl-sme-app/wiki/Cards
+
+## Mock_Data
+
+[Business_data] https://github.com/mzget/rfl-sme-app/wiki/Business_Mock_Data
