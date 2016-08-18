@@ -3,14 +3,6 @@
 ## Routers
 [link_route](https://github.com/mzget/rfl-sme-app/wiki/Link)
 
-**Test Account**
-
-userId :57a187bdbe03185a0625d4d1
-
-**Test Business profile.**
-
-businessId: 57979e966362fe864d2c8489 
-
 **Test EmployeeId**
 
 employeeId: 57a30fe6075a2a504fe18b6e
