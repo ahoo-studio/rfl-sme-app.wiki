@@ -21,3 +21,7 @@ User API : http://git.animation-genius.com:3002/users
 * router.get('/links/':?email) : to get all links informations.
 
 * router.post('/updateMobileNumber') : req.body = { email, mobileNumber }
+
+**/users/getDefaultCard => GET** (userId: string) : User[].defaultCardId
+
+http://git.animation-genius.com:3002/users/getDefaultCard?userId=57a187bdbe03185a0625d4d1
