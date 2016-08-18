@@ -3,10 +3,6 @@
 ## Routers
 [link_route](https://github.com/mzget/rfl-sme-app/wiki/Link)
 
-**Test EmployeeId**
-
-employeeId: 57a30fe6075a2a504fe18b6e
-
 ## APIs
 [APIs](https://github.com/mzget/rfl-sme-app/wiki/APIs)
 
@@ -33,3 +29,7 @@ employeeId: 57a30fe6075a2a504fe18b6e
 [Business_data] https://github.com/mzget/rfl-sme-app/wiki/Business_Mock_Data
 
 [Account_data] https://github.com/mzget/rfl-sme-app/wiki/Account_Mock_Data
+
+**Test EmployeeId**
+
+employeeId: 57a30fe6075a2a504fe18b6e
