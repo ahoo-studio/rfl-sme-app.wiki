@@ -11,6 +11,8 @@ export class Claim {
     remarks: RemarkStatus;
     request_date: Date;
     expire_date: Date;
+    aprove_date: Date;
+    lastEdit_date: Date;
 }
 
 export enum RequestStatus {
