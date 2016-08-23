@@ -13,6 +13,10 @@ http://git.animation-genius.com:3002/api/business/businessFollow/followBusiness?
 
 http://git.animation-genius.com:3002/api/business/businessFollow/followBusiness
 
+**unFollowBusiness : POST =>** (userId: string, businessId: string) 
+
+
+
 **getFollowBusinessByBusinessId : GET => (businessId: string):BusinessFollow[]**
 http://localhost:3002/api/business/businessFollow/getFollowBusinessByBusinessId?businessId=5556
 
