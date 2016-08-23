@@ -18,7 +18,7 @@
 
 [User_api] https://github.com/mzget/rfl-sme-app/wiki/User_api
 
-[Business-Relationship-api] https://github.com/mzget/rfl-sme-app/wiki/business_relation_api/_edit
+[Business-Relationship-api] https://github.com/mzget/rfl-sme-app/wiki/business_relation_api
 
 ## Models
 
