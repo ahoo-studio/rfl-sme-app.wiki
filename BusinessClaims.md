@@ -51,3 +51,10 @@ http://git.animation-genius.com:3002/api/business/claim/getVerifyClaimerByBusine
 
 http://git.animation-genius.com:3002/api/business/claim/getMyClaimedBusiness?userId=57a187bdbe03185a0625d4d1
     
+
+### For agent
+
+**approveClaim : POST => ** (claimId: string, agent_id: string) : Claim[]
+
+**rejectClaim : POST => ** (claimId: string, agent_id: string, reason: string) : Claim[]
+
