@@ -13,9 +13,9 @@ http://git.animation-genius.com:3002/api/business/businessFollow/followBusiness?
 
 http://git.animation-genius.com:3002/api/business/businessFollow/followBusiness
 
-**unFollowBusiness : POST =>** (userId: string, businessId: string) 
+**unFollowBusiness : POST =>** (followedId: string) : deleteWriteOpResultObject 
 
-
+http://git.animation-genius.com:3002/api/business/businessFollow/unFollowBusiness
 
 **getFollowBusinessByBusinessId : GET => (businessId: string):BusinessFollow[]**
 http://localhost:3002/api/business/businessFollow/getFollowBusinessByBusinessId?businessId=5556
