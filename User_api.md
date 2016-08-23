@@ -25,3 +25,7 @@ User API : http://git.animation-genius.com:3002/users
 **/users/getDefaultCard => GET** (userId: string) : User[].defaultCardId
 
 http://git.animation-genius.com:3002/users/getDefaultCard?userId=57a187bdbe03185a0625d4d1
+
+**/users/setDefaultCard => POST** (userId: string, cardId: string) : UpdateResultOps
+
+http://git.animation-genius.com:3002/users/setDefaultCard
