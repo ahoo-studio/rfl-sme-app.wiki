@@ -58,6 +58,6 @@ http://git.animation-genius.com:3002/api/business/claim/getMyClaimedBusiness?use
 
 http://git.animation-genius.com:3002/api/business/claim/approveClaim
 
-**rejectClaim : POST => ** (claimId: string, agent_id: string, reason: string) : Claim[]
+**rejectClaim : POST =>** (claimId: string, agent_id: string, reason: string) : Claim[]
 
 http://git.animation-genius.com:3002/api/business/claim/rejectClaim
