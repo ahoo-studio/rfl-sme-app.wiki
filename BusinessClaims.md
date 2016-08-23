@@ -54,7 +54,9 @@ http://git.animation-genius.com:3002/api/business/claim/getMyClaimedBusiness?use
 
 ### For agent
 
-**approveClaim : POST => ** (claimId: string, agent_id: string) : Claim[]
+**approveClaim : POST=>** (claimId: string, agent_id: string) : UpdateResultOps
+
+http://git.animation-genius.com:3002/api/business/claim/approveClaim
 
 **rejectClaim : POST => ** (claimId: string, agent_id: string, reason: string) : Claim[]
 
