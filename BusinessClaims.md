@@ -1,10 +1,10 @@
 ```javascript
 export class Claim {
     _id: mongodb.ObjectID;
-    company_registration_doc: string; //@ หนังสือจดทะเบียนบริษัท
-    authorized_director_citiczen_card: string; //@ สำเนาบัตรประชาชน กรรมการผู้มีอํานาจลงนาม
-    attorney_citizen_card: string; //@ สำเนาบัตรประชาชนผู้รับมอบอำนาจ
-    authority_doc: string; //@ หนังสือมอบอำนาจ
+    company_registration_docs: string[]; //@ หนังสือจดทะเบียนบริษัท
+    authorized_director_citizen_cards: string[]; //@ สำเนาบัตรประชาชน กรรมการผู้มีอํานาจลงนาม
+    attorney_citizen_cards: string[]; //@ สำเนาบัตรประชาชนผู้รับมอบอำนาจ
+    authority_docs: string[]; //@ หนังสือมอบอำนาจ
     business_id: string;
     user_id: string;
     request_status: RequestStatus;
