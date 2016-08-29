@@ -6,7 +6,8 @@ http://git.animation-genius.com:3002/api/business/57626b3e60a7d2b32648c8a5
 
 http://git.animation-genius.com:3002/api/business/create
 
-**uploadBusinessLogo**
+**/uploadBusinessLogo : POST =>**
+**/uploadBusinessCover : POST =>**
 
 //@ request multipart. formData.
 ```javascript
