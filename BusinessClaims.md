@@ -27,11 +27,13 @@ export class RemarkStatus {
 }
 ```
 
-**uploadDocument: POST =>** (files: { image: buffer, extension: string}[]) => url : string[];
+**/uploadDocument: POST =>** (files: { image: buffer, extension: string}[]) => url : string[];
 
 http://git.animation-genius.com:3002/api/business/claim/uploadDocument
 
-**submitClaim: POST =>** (company_registration_doc , authorized_director_citiczen_card, attorney_citizen_card, authority_doc, business_id, user_id)
+**/submitClaim: POST =>** (company_registration_docs: string[] , authorized_director_citizen_cards: string[], attorney_citizen_cards: string[], authority_docs: string[], business_id: string, user_id: string) => Claim[]
+
+http://git.animation-genius.com:3002/api/business/claim/submitClaim
 
 **getUnverifyClaim: GET =>**
 
