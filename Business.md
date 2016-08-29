@@ -8,6 +8,7 @@ http://git.animation-genius.com:3002/api/business/create
 
 **/uploadBusinessLogo : POST =>**
 http://git.animation-genius.com:3002/api/businessLogos/uploadBusinessLogo
+
 **/uploadBusinessCover : POST =>**
 http://git.animation-genius.com:3002/api/businessLogos/uploadBusinessCover
 
