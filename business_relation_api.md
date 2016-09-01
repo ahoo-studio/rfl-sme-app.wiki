@@ -31,7 +31,7 @@ h2. ระดับ Relationship
 
 < business Unit
 
-> parent
+ > parent
 
 x subsidiary
 
