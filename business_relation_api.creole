@@ -19,11 +19,15 @@ var body = {
 h2. ฐานข้อมูล
 
 business_1_id: //by
+
 business_2_id: //to
+
 business_relation: [partner, member, business unit, parent, subsidiary, representative, distributor, dealer]
+
 business_swap: [0, 1]
 
 request_status:[pending, approve, reject]
+
 request_date: date_time
 
 
