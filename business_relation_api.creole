@@ -50,13 +50,13 @@ x distributor
 x dealer
 
 
-h2. เรียกดู Relationship ทั้งหมด
+= เรียกดู Relationship ทั้งหมด
 
 http://git.animation-genius.com:3002/api/business/relationship/:id
 http://git.animation-genius.com:3002/api/business/relationship/57626b3e60a7d2b32648c8a5
 
 
-h2. เรียกดู Relationship by relation_type ทั้งหมด
+= เรียกดู Relationship by relation_type ทั้งหมด
 
 http://git.animation-genius.com:3002/api/business/relationship/:id/:relation
 http://git.animation-genius.com:3002/api/business/relationship/57626b3e60a7d2b32648c8a5/parent
