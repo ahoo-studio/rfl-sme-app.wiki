@@ -27,7 +27,7 @@ export class RemarkStatus {
 }
 ```
 
-**/uploadDocument: POST =>** (files: { image: buffer, extension: string}[]) => url : string[];
+**/uploadDocument: POST =>** (image: buffer, extension: string) => url : string;
 
 http://git.animation-genius.com:3002/api/business/claim/uploadDocument
 
