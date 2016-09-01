@@ -1,9 +1,9 @@
-h2. สร้าง business relation method POST ----
+= สร้าง business relation method POST ----
 
 http://git.animation-genius.com:3002/api/business/relationship/create
 
 
-h2. ตัวอย่างข้อมูลสร้าง business relation
+= ตัวอย่างข้อมูลสร้าง business relation
 
 var body = {
 
@@ -16,7 +16,7 @@ var body = {
     "business_swap" : 0 }
 
 
-h2. ฐานข้อมูล
+= ฐานข้อมูล
 
 business_1_id: //by
 
@@ -31,9 +31,9 @@ request_status:[pending, approve, reject]
 request_date: date_time
 
 
-h2. ระดับ Relationship
+= ระดับ Relationship
 
-= partner
+- partner
 
 < member
 
