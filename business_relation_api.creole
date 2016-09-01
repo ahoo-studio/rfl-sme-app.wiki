@@ -56,7 +56,14 @@ http://git.animation-genius.com:3002/api/business/relationship/:id
 http://git.animation-genius.com:3002/api/business/relationship/57626b3e60a7d2b32648c8a5
 
 
-= เรียกดู Relationship by relation_type ทั้งหมด
+= เรียกดู Relationship ทั้งหมด แบ่งตาม request type
 
 http://git.animation-genius.com:3002/api/business/relationship/:id/request/:relation
 http://git.animation-genius.com:3002/api/business/relationship/57626b3e60a7d2b32648c8a5/request/approve
+
+
+= เรียกดู Relationship ทั้งหมด แบ่งตาม กลุม่ relation type 
+
+มี 2 แบบ คือ upper, downer
+http://git.animation-genius.com:3002/api/business/relationship/:id/type/:type
+http://git.animation-genius.com:3002/api/business/relationship/57626b3e60a7d2b32648c8a5/type/upper
