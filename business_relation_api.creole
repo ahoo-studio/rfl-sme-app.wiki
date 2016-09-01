@@ -6,9 +6,13 @@ http://git.animation-genius.com:3002/api/business/relationship/create
 h2. ตัวอย่างข้อมูลสร้าง business relation
 
 var body = {
+
     "business_1_id" : "57979e966362fe864d2c8489",
+
     "business_2_id" : "57626b3e60a7d2b32648c8a5",
+
     "business_relation" : "partner",
+
     "business_swap" : 0 }
 
 
