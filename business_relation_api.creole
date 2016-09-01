@@ -39,15 +39,15 @@ request_date: date_time
 
 < businessunit
 
+< representative
+
+< distributor
+
+< dealer
+
 > parent
 
-x subsidiary
-
-x representative
-
-x distributor
-
-x dealer
+> subsidiary
 
 
 = เรียกดู Relationship ทั้งหมด
