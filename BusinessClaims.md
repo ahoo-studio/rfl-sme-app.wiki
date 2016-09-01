@@ -27,6 +27,7 @@ export class RemarkStatus {
 }
 ```
 
+//@ Beware file size limit at 10MB and please implement job queue when upload many files.
 **/uploadDocument: POST =>** (image: buffer, extension: string) => url : string;
 
 http://git.animation-genius.com:3002/api/business/claim/uploadDocument
