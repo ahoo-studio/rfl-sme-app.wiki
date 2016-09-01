@@ -26,12 +26,19 @@ request_date: date_time
 h2. ระดับ Relationship
 
 = partner
+
 < member
+
 < business Unit
+
 > parent
+
 x subsidiary
+
 x representative
+
 x distributor
+
 x dealer
 
 
