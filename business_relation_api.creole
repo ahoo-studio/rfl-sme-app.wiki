@@ -37,7 +37,7 @@ request_date: date_time
 
 < member
 
-< business Unit
+< businessunit
 
 > parent
 
