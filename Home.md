@@ -1,14 +1,13 @@
 **Welcome to the rfl-sme-app wiki!**
 
-## Routers
-[link_route](https://github.com/mzget/rfl-sme-app/wiki/Link)
-
 ## APIs
 [APIs](https://github.com/mzget/rfl-sme-app/wiki/APIs)
 
 [BusinessClaim_api] https://github.com/mzget/rfl-sme-app/wiki/BusinessClaims
 
 [Card-api] https://github.com/mzget/rfl-sme-app/wiki/business_card_api
+
+[link_api] https://github.com/mzget/rfl-sme-app/wiki/Link
 
 [Business_api] https://github.com/mzget/rfl-sme-app/wiki/Business
 
