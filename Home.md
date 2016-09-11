@@ -1,4 +1,4 @@
-**Welcome to the rfl-sme-app wiki!**
+**Welcome to the rfl-newsmelink-app development wiki!**
 
 ## APIs
 [APIs](https://github.com/mzget/rfl-sme-app/wiki/APIs)
