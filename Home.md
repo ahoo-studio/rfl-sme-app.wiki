@@ -21,6 +21,8 @@
 
 [Business-Relationship-api] https://github.com/mzget/rfl-sme-app/wiki/business_relation_api
 
+[Financial-api] https://github.com/mzget/rfl-sme-app/wiki/financial_api
+
 ## Models
 
 [user_schema] https://github.com/mzget/rfl-sme-app/wiki/User_schema
