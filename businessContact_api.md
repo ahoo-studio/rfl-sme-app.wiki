@@ -10,8 +10,10 @@ export class Post {
 }
 ```
 
-//Post message to business.
+//@ Post message to business.
+
+http://git.animation-genius.com:3002/api/businessContact/posts
 
 **/api/businessContact/posts => Post** (businessId: string, message : string) : Post[]
 
-http://git.animation-genius.com:3002/api/businessContact/posts
+**/api/businessContact/posts => GET** (businessId: string, lastMessageId : string) : Post[]
