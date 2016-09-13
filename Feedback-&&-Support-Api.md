@@ -27,4 +27,8 @@ export class Feedback {
 
 **//@ Upload feedback image.**
 
-**./api/support/uploadImage => POST** (image: buffer, extension: string) : {filename: string};
+**./api/support/uploadImage => POST** (image: buffer, extension: string) : {filename: string}
+
+**//@ Submit Feedback.**
+
+**./api/support/submit => POST** (topic: number, sender_name: string, sender_email: string, message: string, images: string[]) : Feedback[]
