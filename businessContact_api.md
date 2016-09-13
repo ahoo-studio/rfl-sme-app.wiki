@@ -15,6 +15,6 @@ export class Post {
 
 http://git.animation-genius.com:3002/api/businessContact/posts
 
-**/api/businessContact/posts => Post** (businessId: string, message : string) : Post[]
+**/api/businessContact/posts => Post** (businessId: string, senderId: string, message : string) : Post[]
 
 **/api/businessContact/posts => GET** (businessId: string, lastMessageId : string) : Post[]
