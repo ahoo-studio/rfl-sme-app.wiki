@@ -6,6 +6,7 @@ import mongodb = require("mongodb");
 export class Post {
     _id: mongodb.ObjectID;
     business_id : mongodb.ObjectID;
+    sender_id : mongodb.ObjectID;
     body: string;
 }
 ```
