@@ -5,6 +5,8 @@
 ## APIs
 [APIs](https://github.com/mzget/rfl-sme-app/wiki/APIs)
 
+[User_api] https://github.com/mzget/rfl-sme-app/wiki/User_api
+
 [BusinessClaim_api] https://github.com/mzget/rfl-sme-app/wiki/BusinessClaims
 
 [Card-api] https://github.com/mzget/rfl-sme-app/wiki/business_card_api
@@ -17,9 +19,9 @@
 
 [BusinessEmployee_api] https://github.com/mzget/rfl-sme-app/wiki/BusinessEmployee
 
-[User_api] https://github.com/mzget/rfl-sme-app/wiki/User_api
-
 [Business-Relationship-api] https://github.com/mzget/rfl-sme-app/wiki/business_relation_api
+
+[BusinessContact-api] https://github.com/mzget/rfl-sme-app/wiki/businessContact_api
 
 [Financial-api] https://github.com/mzget/rfl-sme-app/wiki/financial_api
 
