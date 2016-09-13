@@ -24,3 +24,7 @@ export class Feedback {
     images: string[];
 }
 ```
+
+//@ Upload feedback image.
+
+** ./api/support/uploadImage => POST ** (image: buffer, extension: string) : {filename: string};
