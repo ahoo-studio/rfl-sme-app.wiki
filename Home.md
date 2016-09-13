@@ -25,6 +25,10 @@
 
 [Financial-api] https://github.com/mzget/rfl-sme-app/wiki/financial_api
 
+### Application
+
+[Feedback & Support-api] https://github.com/mzget/rfl-sme-app/wiki/Feedback-&&-Support-Api
+
 ## Models
 
 [user_schema] https://github.com/mzget/rfl-sme-app/wiki/User_schema
