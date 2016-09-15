@@ -1,5 +1,4 @@
-```
-#!javascript
+```javascript
 
 /**
  * Copyright 2016 Ahoo Studio.co.th.
