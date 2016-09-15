@@ -1,5 +1,4 @@
-```
-#!javascript
+```javascript
 
 export class OfficialContactForm {
     level: string = "";
