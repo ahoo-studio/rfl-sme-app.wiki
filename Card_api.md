@@ -1,8 +1,13 @@
+### Card_api the handler of businessCard.
+
+* /api/card/
+* /api/card/utils
+
 **/api/card => GET** (id : string) : Card[]
 
 http://git.animation-genius.com:3002/api/card/?id=57a187bdbe03185a0625d4d1
 
 
-**'/api/cardUtils/getCardForUserByBusinessId' => GET** (businessId: string, userId: string) : Card[]
+**'/api/card/utils/getCardForUserByBusinessId' => GET** (businessId: string, userId: string) : Card[]
 
 http://git.animation-genius.com:3002/api/cardUtils/getCardForUserByBusinessId?businessId=57979e966362fe864d2c8489&userId=57a187bdbe03185a0625d4d1
