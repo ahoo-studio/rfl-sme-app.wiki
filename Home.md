@@ -15,7 +15,7 @@ https://github.com/mzget/rfl-sme-app/wiki/BusinessClaims
 
 [Card-api] 
 
-https://github.com/mzget/rfl-sme-app/wiki/business_card_api
+https://github.com/mzget/rfl-sme-app/wiki/Card_api
 
 [link_api] 
 
