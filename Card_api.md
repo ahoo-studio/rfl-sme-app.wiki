@@ -14,3 +14,5 @@ http://git.animation-genius.com:3002/api/cardUtils/getCardForUserByBusinessId?bu
 
 ### update viewed card number.
 **'/api/card/utils/viewedCounter' => POST** (cardId: string) : Card[]
+
+http://git.animation-genius.com:3002/api/card/utils/viewedCounter
