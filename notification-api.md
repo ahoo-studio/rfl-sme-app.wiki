@@ -1,1 +1,16 @@
 notification-api & features
+
+notification send message to user & claimer for this scenarios.
+
+### User.
+- When bol agent send some message.
+- When linked user send some chat message.
+- When business you followed has claimed.
+
+### Claimer
+- When user follow your claimed business.
+- When user claimed your claimed business.
+- When user request relationship with your claimed business.
+- When bol agent send some message.
+- When linked user send some chat message.
+- When business you followed has claimed.
