@@ -27,6 +27,8 @@ export enum NotificationType {
 }
 
 export class Notification {
+    sender: string;
+    from: string;
     type: NotificationType;
     message: string;
     timestamp: Date;
@@ -35,7 +37,7 @@ export class Notification {
 
 ```
 
-### send system notification.
-** /api/notification/system : POST =>** (message: string, uids: string[] | string)
+### send notification.
+**/api/notification/send : POST =>** (sender :string, from :string, message: string, uids: string[] | string, type :string)
 
-[http://localhost:3002/api/notification/system](http://localhost:3002/api/notification/system)
+https://git.animation-genius.com:3002/api/notification/send
