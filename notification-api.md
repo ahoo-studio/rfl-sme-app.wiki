@@ -21,3 +21,8 @@ notification send message to user & claimer for this scenarios.
 - message : 
 - timestamp : 
 }
+
+### send system notification.
+** /api/notification/system : POST =>** (message: string, uids: string[] | string)
+
+[http://localhost:3002/api/notification/system](http://localhost:3002/api/notification/system)
