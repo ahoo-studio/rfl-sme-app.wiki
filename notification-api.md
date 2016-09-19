@@ -36,7 +36,7 @@ export class Notification {
 }
 ```
 
-### send notification.
+### send notification for users.
 **/api/notification/send : POST =>** (sender :string, from :string, message: string, uids: string[] | string, type :number)
 
 https://git.animation-genius.com:3002/api/notification/send
