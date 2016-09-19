@@ -1,4 +1,4 @@
-notification-api & features
+# notification-api & features
 
 notification send message to user & claimer for this scenarios.
 
@@ -16,11 +16,24 @@ notification send message to user & claimer for this scenarios.
 - When business you followed has claimed.
 
 
-{
- - type : 
-- message : 
-- timestamp : 
+```javascript
+export enum NotificationType {
+    follow = 0,
+    claim,
+    message,
+    link_request,
+    loan_request,
+    system,
 }
+
+export class Notification {
+    type: NotificationType;
+    message: string;
+    timestamp: Date;
+    receivers: Array<string> | string;
+}
+
+```
 
 ### send system notification.
 ** /api/notification/system : POST =>** (message: string, uids: string[] | string)
