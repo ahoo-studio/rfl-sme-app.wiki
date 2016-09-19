@@ -20,10 +20,10 @@ notification send message to user & claimer for this scenarios.
 export enum NotificationType {
     follow = 0,
     claim,
-    message,
+    chat,
     link_request,
     loan_request,
-    system,
+    systemMessage,
 }
 
 export class Notification {
@@ -34,10 +34,14 @@ export class Notification {
     timestamp: Date;
     receivers: Array<string> | string;
 }
-
 ```
 
 ### send notification.
 **/api/notification/send : POST =>** (sender :string, from :string, message: string, uids: string[] | string, type :number)
 
 https://git.animation-genius.com:3002/api/notification/send
+
+### get notification for user.
+**/api/notification/user : GET =>** (userId: string) : Notification[]
+
+https://git.animation-genius.com:3002/api/notification/user
