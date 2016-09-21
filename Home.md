@@ -67,7 +67,10 @@ https://github.com/mzget/rfl-sme-app/wiki/Feedback-&&-Support-Api
 
 [Account_data] https://github.com/mzget/rfl-sme-app/wiki/Account_Mock_Data
 
-- rattajak.n@gmail.com :   "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI1Nzk4Mzc4MTg2YWM0NDM1NDA4YzRjNmQiLCJlbWFpbCI6InJhdHRhamFrLm5AZ21haWwuY29tIiwicGFzc3dvcmQiOiI1ZDkzY2ViNzBlMmJmNWRhYTg0ZWMzZDBjZDJjNzMxYSIsImlhdCI6MTQ3NDQ1MjUxNCwiZXhwIjoxNDc0NTM4OTE0fQ.PgXfGWf0Nwy5Z5YsW1i5OaS2BP-7uqg97ujUPlKqPj8"
+- rattajak.n@gmail.com : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI1Nzk4Mzc4MTg2YWM0NDM1NDA4YzRjNmQiLCJlbWFpbCI6InJhdHRhamFrLm5AZ21haWwuY29tIiwicGFzc3dvcmQiOiI1ZDkzY2ViNzBlMmJmNWRhYTg0ZWMzZDBjZDJjNzMxYSIsImlhdCI6MTQ3NDQ1MjUxNCwiZXhwIjoxNDc0NTM4OTE0fQ.PgXfGWf0Nwy5Z5YsW1i5OaS2BP-7uqg97ujUPlKqPj8"
+
+- test@test.com : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI1N2ExNzM2M2JlMDMxODVhMDYyNWQ0Y2YiLCJlbWFpbCI6InRlc3RAdGVzdC5jb20iLCJwYXNzd29yZCI6IjI1ZDU1YWQyODNhYTQwMGFmNDY0Yzc2ZDcxM2MwN2FkIiwiaWF0IjoxNDc0NDU0Njg1LCJleHAiOjE0NzQ1NDEwODV9.BGEJzTJQ34X-Zgk1MJnGkwKqSpAMybz93S4t8hCzOOQ"
+
 
 **Test EmployeeId**
 
