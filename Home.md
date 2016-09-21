@@ -5,17 +5,13 @@
 ## APIs
 [APIs](https://github.com/mzget/rfl-sme-app/wiki/APIs)
 
-[User_api] 
+[AUTHENTICATION] https://github.com/mzget/rfl-sme-app/wiki/authentication-api
 
-https://github.com/mzget/rfl-sme-app/wiki/User_api
+[User_api] https://github.com/mzget/rfl-sme-app/wiki/User_api
 
-[BusinessClaim_api] 
+[BusinessClaim_api] https://github.com/mzget/rfl-sme-app/wiki/BusinessClaims
 
-https://github.com/mzget/rfl-sme-app/wiki/BusinessClaims
-
-[Card-api] 
-
-https://github.com/mzget/rfl-sme-app/wiki/Card_api
+[Card-api] https://github.com/mzget/rfl-sme-app/wiki/Card_api
 
 [link_api] 
 
