@@ -5,7 +5,7 @@
 ## APIs
 [APIs](https://github.com/mzget/rfl-sme-app/wiki/APIs)
 
-[AUTHENTICATION] https://github.com/mzget/rfl-sme-app/wiki/authentication-api
+[Authen] https://github.com/mzget/rfl-sme-app/wiki/authentication-api
 
 [User_api] https://github.com/mzget/rfl-sme-app/wiki/User_api
 
