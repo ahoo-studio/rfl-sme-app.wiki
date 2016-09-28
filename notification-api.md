@@ -17,6 +17,8 @@ notification send message to user & claimer for this scenarios.
 
 
 ```javascript
+import mongodb = require('mongodb');
+
 export enum NotificationType {
     follow = 0,
     claim,
@@ -26,13 +28,25 @@ export enum NotificationType {
     systemMessage,
 }
 
+export interface INotiFromBusiness {
+    business_name: string;
+    business_id: string;
+}
+
+export interface INotiSender {
+    sender_name: string;
+    sender_id: string;
+    sender_avatar: string;
+}
+
 export class Notification {
-    sender: string;
-    fromBusiness: string;
+    sender: INotiSender;
+    fromBusiness: INotiFromBusiness;
     type: NotificationType;
     message: string;
     timestamp: Date;
     receivers: Array<string> | string;
+    readers: Array<string>;
 }
 ```
 
