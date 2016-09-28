@@ -1,6 +1,6 @@
 # notification-api & features
 
-notification send message to user & claimer for this scenarios.
+notification send message to user & claimer for scenarios.
 
 ### User.
 - When bol agent send some message.
@@ -15,6 +15,10 @@ notification send message to user & claimer for this scenarios.
 - When bol agent send some message.
 - When linked user send some chat message.
 - When business you followed has claimed.
+
+### By default
+- User can update readable status. (add self to readers fields)
+- User can remove self out of notification object. (remove self from receivers fields)
 
 
 ```javascript
