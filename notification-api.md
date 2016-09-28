@@ -22,7 +22,6 @@ notification send message to user & claimer for scenarios.
 
 
 ```javascript
-import mongodb = require('mongodb');
 
 export enum NotificationType {
     follow = 0,
@@ -30,6 +29,7 @@ export enum NotificationType {
     chat,
     link_request,
     loan_request,
+    employee_request,
     systemMessage,
     relationship
 }
