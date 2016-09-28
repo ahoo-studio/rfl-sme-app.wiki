@@ -27,6 +27,7 @@ export enum NotificationType {
     link_request,
     loan_request,
     systemMessage,
+    relationship
 }
 
 export interface INotiFromBusiness {
