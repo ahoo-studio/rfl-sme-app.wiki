@@ -8,7 +8,7 @@ notification send message to user & claimer for this scenarios.
 - When business you followed has claimed.
 
 ### Claimer
-- When user follow your claimed business.
+- When user follow your claimed business. **Close**
 - When user claimed your claimed business.
 - When user request relationship with your claimed business.
 - When bol agent send some message.
