@@ -9,8 +9,9 @@ notification send message to user & claimer for this scenarios.
 
 ### Claimer
 - When user follow your claimed business. **Close**
+- When user request to verify employee. **WIP**
 - When user claimed your claimed business.
-- When user request relationship with your claimed business. **WIP**
+- When user request relationship with your claimed business. **WAIT**
 - When bol agent send some message.
 - When linked user send some chat message.
 - When business you followed has claimed.
