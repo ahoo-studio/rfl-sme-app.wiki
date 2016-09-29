@@ -23,13 +23,14 @@ notification send message to user & claimer for scenarios.
 
 export enum NotificationType {
     follow = 0,
-    claim,
     chat,
     link_request,
     loan_request,
     employee_request,
     systemMessage,
-    relationship
+    relationship,
+    claim_request,
+    claim_approve
 }
 
 export interface INotiFromBusiness {
