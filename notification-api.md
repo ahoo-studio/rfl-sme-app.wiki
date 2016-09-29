@@ -71,6 +71,6 @@ https://git.animation-genius.com:3002/api/notification/user
 https://git.animation-genius.com:3002/api/notification/hide
 
 ### read notification.
-**/api/notification/hide : POST =>** (id: string, token: string) : updateOperation
+**/api/notification/read : POST =>** (id: string, token: string) : updateOperation
 
 https://git.animation-genius.com:3002/api/notification/read
