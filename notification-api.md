@@ -18,7 +18,7 @@ notification send message to user & claimer for scenarios.
 
 ### By default
 - User can update readable status. (add self to readers fields)
-- User can remove self out of notification object. (remove self from receivers fields). ###WIP
+- User can remove self out of notification object. (remove self from receivers fields). **WIP**
 
 
 ```javascript
