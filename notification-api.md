@@ -10,7 +10,7 @@ notification send message to user & claimer for scenarios.
 ### Claimer
 - When user follow your claimed business. **CLOSE**
 - When user request to verify employee. **CLOSE**
-- When user claimed your claimed business. **WIP**
+- When user claimed your claimed business. **CLOSE**
 - When user request relationship with your claimed business. **CLOSE**
 - When bol agent send some message.
 - When linked user send some chat message.
