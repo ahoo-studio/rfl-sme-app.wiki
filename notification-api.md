@@ -67,6 +67,6 @@ https://git.animation-genius.com:3002/api/notification/send
 https://git.animation-genius.com:3002/api/notification/user
 
 ### hide notification for user.
-**/api/notification/hide : POST =>** (userId: string)
+**/api/notification/hide : POST =>** (id: string, token: string) : updateOperation
 
 https://git.animation-genius.com:3002/api/notification/hide
