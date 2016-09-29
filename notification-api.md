@@ -5,16 +5,14 @@ notification send message to user & claimer for scenarios.
 ### User.
 - When bol agent send some message.
 - When linked user send some chat message.
-- When business you followed has claimed.
+- When business you followed has claimed. **WIP**
 
 ### Claimer
 - When user follow your claimed business. **CLOSE**
 - When user request to verify employee. **CLOSE**
 - When user claimed your claimed business. **CLOSE**
 - When user request relationship with your claimed business. **CLOSE**
-- When bol agent send some message.
-- When linked user send some chat message.
-- When business you followed has claimed.
+- ** Plus user role.
 
 ### By default
 - User can update readable status. (add self to readers fields)
