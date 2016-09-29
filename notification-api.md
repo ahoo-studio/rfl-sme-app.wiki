@@ -15,7 +15,7 @@ notification send message to user & claimer for scenarios.
 - ** Plus user role.
 
 ### By default
-- User can update readable status. (add self to readers fields) **WIP**
+- User can update readable status. (add self to readers fields) **CLOSE**
 - User can remove self out of notification object. (remove self from receivers fields). **CLOSE**
 
 
@@ -69,3 +69,8 @@ https://git.animation-genius.com:3002/api/notification/user
 **/api/notification/hide : POST =>** (id: string, token: string) : updateOperation
 
 https://git.animation-genius.com:3002/api/notification/hide
+
+### read notification.
+**/api/notification/hide : POST =>** (id: string, token: string) : updateOperation
+
+https://git.animation-genius.com:3002/api/notification/read
