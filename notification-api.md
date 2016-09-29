@@ -15,7 +15,7 @@ notification send message to user & claimer for scenarios.
 - ** Plus user role.
 
 ### By default
-- User can update readable status. (add self to readers fields)
+- User can update readable status. (add self to readers fields) **WIP**
 - User can remove self out of notification object. (remove self from receivers fields). **CLOSE**
 
 
