@@ -5,7 +5,7 @@ notification send message to user & claimer for scenarios.
 ### User.
 - When bol agent send some message.
 - When linked user send some chat message.
-- When business you followed has claimed. **WIP**
+- When business you followed has claimed. **CLOSE**
 
 ### Claimer
 - When user follow your claimed business. **CLOSE**
