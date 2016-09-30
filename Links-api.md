@@ -57,10 +57,14 @@ router.post(/accept_link_request):
 - client tell rtc-server what happen about linker.
 - rtc-server push new data to linker.
 
-**'/qrcode'** GET => (qrcode: string) : Card[]
+**GET qrcode**
+
+**'/api/link/qrcode' GET =>**  (qrcode: string) : Card[]
 
 http://git.animation-genius.com:3002/api/link/qrcode
 
-**'/requestLink'** POST => (target_user_id: string, user_id: string) : UpdateWriteOps
+**Request for link card**
+
+**'/api/link/requestLink' POST =>**  (target_user_id: string, user_id: string) : UpdateWriteOps
 
 http://git.animation-genius.com:3002/api/link/requestLink
