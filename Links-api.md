@@ -1,8 +1,7 @@
-### A business card can link between user to user...
+### A business card can link between users by link their cards. http://git.animation-genius.com:3002/api/link
 
-http://git.animation-genius.com:3002/api/link
-
-- User can links each other by card to card.
+- User can links each other by card to card. ###CLOSE
+- User can unlink a link and it will be live in trash_link.
 - User can't links to self card.
 
 ```javascript
