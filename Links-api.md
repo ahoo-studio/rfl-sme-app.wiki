@@ -2,11 +2,40 @@
 
 http://git.animation-genius.com:3002/api/link
 
+```javascript
+export class LinkSchema {
+    _id: mongodb.ObjectID;
+    cards: Array<mongodb.ObjectID>;
+}
+
+export class CardSchema {
+    _id: mongodb.ObjectID;
+    _user_id: mongodb.ObjectID;
+    _business_id: mongodb.ObjectID;
+    addresses: Address;
+    logo: string;
+    title: string;
+    viewed: number;
+    links: number;
+    verified: boolean;
+    officialContact: OfficialContactForm;
+    officialBusiness: OfficialBusiness;
+    customize: CustomizeCard;
+}
+
+interface ILinkInfo {
+    link: LinkSchema;
+    matchCard: CardSchema;
+    yourCard: CardSchema;
+    matchUser: any;
+}
+```
+
 - User can links each other used card to card.
 - User can't links to self card.
 
 **Get link infomation**
-/api/link/linkInfo : GET => (linkId: string, token: string) : ILinkInfo
+**/api/link/linkInfo : GET =>** (linkId: string, token: string) : **ILinkInfo**
 
 http://git.animation-genius.com:3002/api/link/linkInfo
 
