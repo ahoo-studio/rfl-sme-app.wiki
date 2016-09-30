@@ -48,7 +48,7 @@ http://git.animation-genius.com:3002/api/link/linkInfo
 
 http://git.animation-genius.com:3002/api/link/checkLinkStatus
 
-**Accept link request**
+### Accept link request
 
 **/api/link/accept_link_request: POST=>** (linkId: string, accepter: string) : **UpdateOps**
 
@@ -59,6 +59,12 @@ http://git.animation-genius.com:3002/api/link/accept_link_request
 - response success to client.
 - client tell rtc-server what happen about linker.
 - rtc-server push new data to linker.
+
+### Reject link_request
+
+**/api/link/reject_link_request: POST=>** (myUid: string, linkId: string) : **UpdateOps**
+
+http://git.animation-genius.com:3002/api/link/reject_link_request
 
 ### GET qrcode
 
