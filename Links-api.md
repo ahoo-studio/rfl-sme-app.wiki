@@ -2,7 +2,7 @@
 
 http://git.animation-genius.com:3002/api/link
 
-- User can links each other used card to card.
+- User can links each other by card to card.
 - User can't links to self card.
 
 ```javascript
@@ -11,28 +11,26 @@ export class LinkSchema {
     cards: Array<mongodb.ObjectID>;
 }
 
-export class CardSchema {
-    _id: mongodb.ObjectID;
-    _user_id: mongodb.ObjectID;
-    _business_id: mongodb.ObjectID;
-    addresses: Address;
-    logo: string;
-    title: string;
-    viewed: number;
-    links: number;
-    verified: boolean;
-    officialContact: OfficialContactForm;
-    officialBusiness: OfficialBusiness;
-    customize: CustomizeCard;
-}
-
 interface ILinkInfo {
     link: LinkSchema;
     matchCard: CardSchema;
     yourCard: CardSchema;
     matchUser: any;
 }
+
+class ILinkGroup {
+    Customer = "Customer";
+    Supplier = "Supplier";
+    Partner = "Partner";
+    Friend = "Friend";
+    Other = "Other";
+    SubClaimer = "Sub Claimer";
+    Employee = "Employee";
+}
 ```
+
+- For **cardSchema** plese review at https://github.com/mzget/rfl-sme-app/wiki/Cards
+
 
 **Get link infomation**
 **/api/link/linkInfo : GET =>** (linkId: string, token: string) : **ILinkInfo**
