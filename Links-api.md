@@ -5,6 +5,11 @@ http://git.animation-genius.com:3002/api/link
 - User can links each other used card to card.
 - User can't links to self card.
 
+**Get link infomation**
+/api/link/linkInfo : GET => (linkId: string, token: string) : ILinkInfo
+
+http://git.animation-genius.com:3002/api/link/linkInfo
+
 
 **- Accept link request**
 
