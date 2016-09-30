@@ -2,6 +2,10 @@
 
 http://git.animation-genius.com:3002/api/link
 
+- User can links each other used card to card.
+- User can't links to self card.
+
+
 **- Accept link request**
 
 router.post(/accept_link_request): 
