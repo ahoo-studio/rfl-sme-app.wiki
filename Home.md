@@ -13,9 +13,7 @@
 
 [Card-api] https://github.com/mzget/rfl-sme-app/wiki/Card_api
 
-[link_api] 
-
-https://github.com/mzget/rfl-sme-app/wiki/Link
+[link_api] https://github.com/mzget/rfl-sme-app/wiki/Links-api
 
 [Business_api] 
 
