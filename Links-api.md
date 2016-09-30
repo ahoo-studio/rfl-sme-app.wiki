@@ -2,6 +2,9 @@
 
 http://git.animation-genius.com:3002/api/link
 
+- User can links each other used card to card.
+- User can't links to self card.
+
 ```javascript
 export class LinkSchema {
     _id: mongodb.ObjectID;
@@ -30,9 +33,6 @@ interface ILinkInfo {
     matchUser: any;
 }
 ```
-
-- User can links each other used card to card.
-- User can't links to self card.
 
 **Get link infomation**
 **/api/link/linkInfo : GET =>** (linkId: string, token: string) : **ILinkInfo**
