@@ -47,9 +47,11 @@ http://git.animation-genius.com:3002/api/link/linkInfo
 
 http://git.animation-genius.com:3002/api/link/checkLinkStatus
 
-**- Accept link request**
+**Accept link request**
 
-router.post(/accept_link_request): 
+**/api/link/accept_link_request: POST=>** (linkId: string, accepter: string) : **UpdateOps**
+
+http://git.animation-genius.com:3002/api/link/accept_link_request
 
 - remove linker from link_request_list.
 - add each other to linked_list.
