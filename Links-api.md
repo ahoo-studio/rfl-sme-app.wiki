@@ -11,6 +11,10 @@ export class LinkSchema {
     cards: Array<mongodb.ObjectID>;
 }
 
+enum LinkStatus {
+    pending = 0, linked, rejected, trash
+}
+
 interface ILinkInfo {
     link: LinkSchema;
     matchCard: CardSchema;
@@ -37,6 +41,10 @@ class ILinkGroup {
 
 http://git.animation-genius.com:3002/api/link/linkInfo
 
+**checkLinkStatus**
+**/api/link/checkLinkStatus: GET =>** (card1: string, card2: string, target_user_id: string) : LinkStatus
+
+http://git.animation-genius.com:3002/api/link/checkLinkStatus
 
 **- Accept link request**
 
