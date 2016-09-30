@@ -43,7 +43,7 @@ http://git.animation-genius.com:3002/api/link/linkInfo
 
 **check Link Status**
 
-**/api/link/checkLinkStatus: GET =>** (card1: string, card2: string, target_user_id: string) : LinkStatus
+**/api/link/checkLinkStatus: GET =>** (card1: string, card2: string, target_user_id: string) : **LinkStatus**
 
 http://git.animation-genius.com:3002/api/link/checkLinkStatus
 
