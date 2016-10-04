@@ -35,6 +35,10 @@ http://git.animation-genius.com:3002/api/business/businessEmployee/approveEmploy
 
 http://git.animation-genius.com:3002/api/business/businessEmployee/getAllEmployee?businessId=57979e966362fe864d2c8489
 
+**/allEmployeeInfo : GET =>** (businessId: string) : Array
+
+http://git.animation-genius.com:3002/api/business/businessEmployee/allEmployeeInfo?businessId=57979e966362fe864d2c8489
+
 **/businessEmployeeStatus: GET =>** (businessId : string, userId: string) : Employee[]
 
 http://git.animation-genius.com:3002/api/business/businessEmployee/businessEmployeeStatus?userId=57a187bdbe03185a0625d4d1&businessId=57979e966362fe864d2c8489
