@@ -3,8 +3,8 @@
 **UseCase**
 - A user who have a card of business that can request to employee or claimer. Other case can't. **CHECKING...**
 - When user request to be an employee or claimer systems will generate notification for all claimers. **CLOSE**
-- When user request to be an employee system will generate links of user to all claimers. **WIP**
-- Claimers can accept link as verify employee or reject theirs employee status.
+- When user request to be an employee system will generate links of user to all claimers. **CLOSE**
+- Claimers can accept link as verify employee or reject theirs employee status. **WIP**
 
 ```javascript
 export class Employee {
