@@ -3,34 +3,32 @@
 - User can links each other by card to card. **CLOSE**
 - User can accept or reject a link_request. **CLOSE**
 - User can unlink a link and it will be live in trash_link. **CLOSE**
-- User can't links to self card. **WIP**
+- User can't links to self card. **CLOSE**
 - User can group their link by choose a system defined group type. **CLOSE**
 
 ```javascript
 export class LinkSchema {
     _id: mongodb.ObjectID;
-    cards: Array<mongodb.ObjectID>;
+    cards: Array<{ id: string, group: string }>;
+    users: Array<string>;
 }
-
 enum LinkStatus {
     pending = 0, linked, rejected, trash
 }
-
 interface ILinkInfo {
     link: LinkSchema;
     matchCard: CardSchema;
     yourCard: CardSchema;
     matchUser: any;
 }
-
-class ILinkGroup {
-    Customer = "Customer";
-    Supplier = "Supplier";
-    Partner = "Partner";
-    Friend = "Friend";
-    Other = "Other";
-    SubClaimer = "Sub Claimer";
-    Employee = "Employee";
+export class ILinkGroup {
+    static Customer = "Customer";
+    static Supplier = "Supplier";
+    static Partner = "Partner";
+    static Friend = "Friend";
+    static Other = "Other";
+    static SubClaimer = "Sub Claimer";
+    static Employee = "Employee";
 }
 ```
 
