@@ -52,12 +52,14 @@ http://git.animation-genius.com:3002/api/business/claim/getVerifyClaim?businessI
 
 http://git.animation-genius.com:3002/api/business/claim/getVerifyClaimerByBusinessId?business_id=57626b3e60a7d2b32648c8a5
 
+### All my claim request of any business.
 **getMyClaimedBusiness: GET=>** (userId: string) : Claim[]
 
 http://git.animation-genius.com:3002/api/business/claim/getMyClaimedBusiness?userId=57a187bdbe03185a0625d4d1
 
 ### All my verified claim of any business.
 **/allMyVerifiedClaim: GET=>** (userId: string) : Claim[]
+
 http://git.animation-genius.com:3002/api/business/claim/allMyVerifiedClaim?userId=57a17363be03185a0625d4cf
     
 
