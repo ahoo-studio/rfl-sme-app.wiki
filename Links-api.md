@@ -35,12 +35,13 @@ export class ILinkGroup {
 - For **cardSchema** plese review at https://github.com/mzget/rfl-sme-app/wiki/Cards
 
 
-**Get link infomation**
+###Get full link information
+
 **/api/link/linkInfo : GET =>** (linkId: string, token: string) : **ILinkInfo**
 
 http://git.animation-genius.com:3002/api/link/linkInfo
 
-**check Link Status**
+###check Link Status
 
 **/api/link/checkLinkStatus: GET =>** (card1: string, card2: string, target_user_id: string) : **LinkStatus**
 
