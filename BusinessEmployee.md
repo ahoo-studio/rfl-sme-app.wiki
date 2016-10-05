@@ -1,10 +1,4 @@
-###BusinessEmployee-API provide a handler of employee in a business.
-
-**UseCase**
-- A user who have a card of business that can request to employee or claimer. Other case can't. **CHECKING...**
-- When user request to be an employee or claimer systems will generate notification for all claimers. **CLOSE**
-- When user request to be an employee system will generate links of user to all claimers. **CLOSE**
-- Claimers can accept link as verify employee or reject theirs employee status. **WIP**
+**BusinessEmployee-API provide a handler of employee in a business.**
 
 ```javascript
 export class Employee {
@@ -13,11 +7,16 @@ export class Employee {
     businessId: string;
     status: EmployeeStatus
 }
-
 export enum EmployeeStatus {
     verified, not_verify
 }
 ```
+
+**Case :**
+- A user who have a card of business that can request to employee or claimer. Other case can't. **CLOSE**
+- When user request to be an employee or claimer systems will generate notification for all claimers. **CLOSE**
+- When user request to be an employee system will generate links of user to all claimers. **CLOSE**
+- Claimers or Sub-Claimer can accept team link as verify employee or reject theirs employee status. **WIP**
 
 **requestEmployed: POST =>** (businessId: string, userId, string) : WriteOps
 
