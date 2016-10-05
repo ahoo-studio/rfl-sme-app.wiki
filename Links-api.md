@@ -62,9 +62,15 @@ http://git.animation-genius.com:3002/api/link/accept_link_request
 
 ### Reject link_request
 
-**/api/link/reject_link_request: POST=>** (myUid: string, linkId: string) : **UpdateOps**
+**/api/link/reject_link_request: POST=>** (token: string, linkId: string) : **UpdateOps**
 
 http://git.animation-genius.com:3002/api/link/reject_link_request
+
+### Unlink a link.
+
+**/api/link/unlink: POST=>** (token: string, linkId: string) : **UpdateOps**
+
+http://git.animation-genius.com:3002/api/link/unlink
 
 ### GET qrcode
 
