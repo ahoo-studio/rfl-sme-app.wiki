@@ -3,7 +3,7 @@
 - User can links each other by card to card. **CLOSE**
 - User can accept or reject a link_request. **CLOSE**
 - User can unlink a link and it will be live in trash_link. **CLOSE**
-- User can't links to self card.
+- User can't links to self card. **WIP**
 - User can group their link by choose a system defined group type. **CLOSE**
 
 ```javascript
