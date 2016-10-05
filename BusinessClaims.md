@@ -13,10 +13,15 @@ export class Claim {
     expire_date: Date;
     aprove_date: Date;
     lastEdit_date: Date;
+    claim_type: ClaimType;
 }
 
 export enum RequestStatus {
     reject, verified, pending, expire
+}
+
+export enum ClaimType {
+    claimer = 0, sub_claimer = 1
 }
 
 export class RemarkStatus {
