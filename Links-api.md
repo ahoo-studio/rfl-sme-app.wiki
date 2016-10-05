@@ -1,10 +1,6 @@
-### A business card can link between users by link their cards. http://git.animation-genius.com:3002/api/link
-
-- User can links each other by card to card. **CLOSE**
-- User can accept or reject a link_request. **CLOSE**
-- User can unlink a link and it will be live in trash_link. **CLOSE**
-- User can't links to self card. **CLOSE**
-- User can group their link by choose a system defined group type. **CLOSE**
+**A business card can link between users by link their cards.**
+ 
+http://git.animation-genius.com:3002/api/link
 
 ```javascript
 export class LinkSchema {
@@ -34,6 +30,16 @@ export class ILinkGroup {
 
 - For **cardSchema** plese review at https://github.com/mzget/rfl-sme-app/wiki/Cards
 
+**Case :**
+- User can links each other by card to card. **CLOSE**
+- User can accept or reject a link_request. **CLOSE**
+- User can unlink a link and it will be live in trash_link. **CLOSE**
+- User can't links to self card. **CLOSE**
+- User can group their link by choose a system defined group type. **CLOSE**`
+
+**Special Case :**
+- Claimer or Sub-claimer can set group to their team link as "Employee" or "Sub-Claimer".
+**Please review at** 
 
 ###Get full link information
 
