@@ -34,6 +34,7 @@ export class ILinkGroup {
 - User can links each other by card to card. **CLOSE**
 - User can accept or reject a link_request. **CLOSE**
 - User can unlink a link and it will be live in trash_link. **CLOSE**
+- User can unTrash a link from trashList to link_request_list. **Close**
 - User can't links to self card. **CLOSE**
 - User can group their link by choose a system defined group type. **CLOSE**`
 
@@ -76,6 +77,12 @@ http://git.animation-genius.com:3002/api/link/reject_link_request
 **/api/link/unlink: POST=>** (token: string, linkId: string) : **UpdateOps**
 
 http://git.animation-genius.com:3002/api/link/unlink
+
+### UnTrash a link.
+
+**/api/link/unTrash: POST=>** (token: string, linkId: string) : **UpdateOps**
+
+http://git.animation-genius.com:3002/api/link/unTrash
 
 ### GET qrcode
 
