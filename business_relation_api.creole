@@ -62,7 +62,7 @@ http://git.animation-genius.com:3002/api/business/relationship/:id/request/:rela
 http://git.animation-genius.com:3002/api/business/relationship/57626b3e60a7d2b32648c8a5/request/approve
 
 
-= เรียกดู Relationship ทั้งหมด แบ่งตาม กลุม่ relation type 
+= เรียกดู Relationship ทั้งหมด แบ่งตาม กลุ่ม relation type 
 
 มี 2 แบบ คือ upper, downer
 http://git.animation-genius.com:3002/api/business/relationship/:id/type/:type
