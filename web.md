@@ -1,5 +1,3 @@
-# web
-
 init source code by P'Pro
 
 ## remote
