@@ -53,6 +53,7 @@ export class Notification {
     receivers: Array<string> | string;
     readers: Array<string>;
 }
+
 ```
 
 ### send notification for users.
