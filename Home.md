@@ -41,9 +41,9 @@ https://github.com/mzget/rfl-sme-app/wiki/businessContact_api
 
 https://github.com/mzget/rfl-sme-app/wiki/financial_api
 
-[Notification-api]
+[Notification-api] https://github.com/mzget/rfl-sme-app/wiki/notification-api
 
-https://github.com/mzget/rfl-sme-app/wiki/notification-api
+[Privacy-settings-api] https://github.com/mzget/rfl-sme-app/wiki/privacy-settings-api
 
 ### Application
 
