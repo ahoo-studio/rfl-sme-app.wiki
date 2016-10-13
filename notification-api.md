@@ -54,6 +54,15 @@ export class Notification {
     readers: Array<string>;
 }
 
+export class INotificationSettings {
+    user_id: string;
+    Links: true;
+    Follow: true;
+    Like: true;
+    Share: true;
+    Chat: true;
+    LoanRequest: true;
+}
 ```
 
 ### send notification for users.
@@ -75,3 +84,13 @@ https://git.animation-genius.com:3002/api/notification/hide
 **/api/notification/read : POST =>** (id: string, token: string) : updateOperation
 
 https://git.animation-genius.com:3002/api/notification/read
+
+### notification settings.
+**/api/notification/settings : POST =>** ( Links: bool,
+    Follow: bool,
+    Like: bool,
+    Share: bool,
+    Chat: bool;
+    LoanRequest: bool) : updateOperation
+
+https://git.animation-genius.com:3002/api/notification/settings
