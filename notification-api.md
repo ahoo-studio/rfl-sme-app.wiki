@@ -93,4 +93,6 @@ https://git.animation-genius.com:3002/api/notification/read
     Chat: bool;
     LoanRequest: bool) : updateOperation
 
+**/api/notification/settings : GET =>** (token: string) : INotificationSettings[]
+
 https://git.animation-genius.com:3002/api/notification/settings
