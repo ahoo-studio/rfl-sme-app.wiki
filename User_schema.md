@@ -42,7 +42,7 @@ export enum UserStatus {
 ```
 
 ###Sample
-
+```json
 {
     "_id" : ObjectId("57fd5a6405686a5a06890481"),
     "email" : "test@ahoo.com",
@@ -62,3 +62,4 @@ export enum UserStatus {
     "major" : null,
     "defaultCardId" : ObjectId("57fd5a7f05686a5a06890482")
 }
+```
