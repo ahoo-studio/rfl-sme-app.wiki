@@ -107,8 +107,8 @@ var DBSchema = new mongoose.Schema({
 ###Sample2
 ```json
 {
-    "_id" : ObjectId("57984c3586ac4435408c4c70"),
-    "comp_id" : null,
+    "_id" : ObjectId("57979e966362fe864d2c8489"),
+    "comp_id" : 123456789,
     "reg_id" : null,
     "reg_date" : null,
     "reg_type" : null,
@@ -126,18 +126,18 @@ var DBSchema = new mongoose.Schema({
         "district" : 1060062,
         "province" : 1070003,
         "country" : "Thailand",
-        "zipcode" : "10100",
+        "zipcode" : "10110",
         "no" : "12",
         "moo" : "123",
         "soi" : "12",
-        "floor" : "121",
+        "floor" : "11",
         "road" : null
     },
     "loc" : {
-        "coordinates" : [ 
-            "loc[coordinates][0]", 
-            "loc[coordinates][1]"
-        ]
+        "coordinates" : {
+            "lat" : 13.9042251482924,
+            "lng" : 100.529621690511
+        }
     },
     "group_status" : {
         "th" : null,
@@ -148,8 +148,8 @@ var DBSchema = new mongoose.Schema({
         "en" : null
     },
     "name" : {
-        "th" : "RFL",
-        "en" : "RFL"
+        "th" : "Ahoo Studio",
+        "en" : "Ahoo Studio"
     },
     "telephone" : {
         "no" : null
@@ -158,9 +158,8 @@ var DBSchema = new mongoose.Schema({
     "email" : null,
     "url" : null,
     "cliam_status" : null,
-    "logo" : "http://smelink.animation-genius.com:3002/uploads/businessLogos/56646190-8d2e-11e6-8723-3724af0e2c60.JPG",
-    "last_update" : ISODate("2016-10-14T08:57:00.253Z"),
-    "summary" : "Formerly call research for life",
+    "logo" : "http://git.animation-genius.com:3002/uploads/businessLogos/4eee0090-6e6d-11e6-9918-a7936923f86e.jpg",
+    "summary" : "This business has a lot of professional programmer, everyone is iv 100.",
     "social" : {
         "facebook" : "",
         "twitter" : "",
@@ -168,6 +167,9 @@ var DBSchema = new mongoose.Schema({
         "linkedin" : "",
         "google+" : "",
         "instagram" : ""
-    }
+    },
+    "last_update" : ISODate("2016-09-14T10:45:57.050Z"),
+    "card_update" : ISODate("2016-08-30T13:20:15.272Z"),
+    "cover" : "http://git.animation-genius.com:3002/uploads/businessCover/87039ea0-6e71-11e6-bb76-f139df3ce01d.png"
 }
 ```
