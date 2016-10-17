@@ -1,3 +1,5 @@
+**A collection name is "users"**
+
 ```javascript
 /**
  * Copyright 2016 Ahoo Studio.co.th.
