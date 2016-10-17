@@ -53,9 +53,7 @@ https://github.com/mzget/rfl-sme-app/wiki/Feedback-&&-Support-Api
 
 ## Models
 
-[users] https://github.com/mzget/rfl-sme-app/wiki/users
-
-[cards] https://github.com/mzget/rfl-sme-app/wiki/Cards
+https://github.com/mzget/rfl-sme-app/wiki/newsmelink-database-model
 
 ## Mock_Data
 
