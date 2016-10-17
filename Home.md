@@ -53,7 +53,7 @@ https://github.com/mzget/rfl-sme-app/wiki/Feedback-&&-Support-Api
 
 ## Models
 
-[user_schema] https://github.com/mzget/rfl-sme-app/wiki/User_schema
+[users] https://github.com/mzget/rfl-sme-app/wiki/users
 
 [cards] https://github.com/mzget/rfl-sme-app/wiki/Cards
 
