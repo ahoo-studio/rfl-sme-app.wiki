@@ -1,10 +1,3 @@
-**/users/signup**
-email :
-password :
-
-
-```javascript
-
 /**
  * Copyright 2016 Ahoo Studio.co.th.
  *
@@ -15,11 +8,12 @@ export default class UserModel {
     _id: string;
     email: string;
     password: string;
-    title: string;
+    gender: string;
     first_name: string;
     last_name: string;
     mobile: string;
-    avatar: string; //!-- mean image url.
+    country_code: string;
+    avatar: string;
     birthday: string;
     highest_education: string;
     institute: string;
@@ -27,13 +21,11 @@ export default class UserModel {
     occupation: string;
     facebookId: string;
     deviceTokens: string[];
-    companies: string[];
     registerDate: Date;
-    linkeds: string[];
     follower: string[];
     sharedBy: string[];
     defaultCardId: string;
-    defaultCompany: string;
+    linkeds: string[];
     link_requests: string[];
     trash_link_requests: string[];
     status: UserStatus;    // [activated, pending, deactivate]
@@ -45,5 +37,3 @@ export default class UserModel {
 export enum UserStatus {
     activated = 1, deactivate = 0, pending = 2,
 }
-
-```
