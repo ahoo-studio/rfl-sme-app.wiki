@@ -8,4 +8,4 @@
 
 [claims] https://github.com/mzget/rfl-sme-app/wiki/claim_collection
 
-[posts] 
+[posts] https://github.com/mzget/rfl-sme-app/wiki/posts_collection
