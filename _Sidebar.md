@@ -1,9 +1,2 @@
 **newsmelink-database-model.**
-
-[users] https://github.com/mzget/rfl-sme-app/wiki/users
-
-[cards] https://github.com/mzget/rfl-sme-app/wiki/cards
-
-[business] https://github.com/mzget/rfl-sme-app/wiki/business-collection
-
-[claims] https://github.com/mzget/rfl-sme-app/wiki/claim_collection
+https://github.com/mzget/rfl-sme-app/wiki/newsmelink-database-model
