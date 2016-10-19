@@ -9,3 +9,5 @@
 [claims] https://github.com/mzget/rfl-sme-app/wiki/claim_collection
 
 [posts] https://github.com/mzget/rfl-sme-app/wiki/posts_collection
+
+[employees] https://github.com/mzget/rfl-sme-app/wiki/employee_collection
