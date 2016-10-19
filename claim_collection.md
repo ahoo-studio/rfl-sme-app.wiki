@@ -40,3 +40,24 @@ export class RemarkStatus {
     agent_id: string;
 }
 ```
+
+### Sample
+```json
+{
+    "_id" : ObjectId("57fb57ebe53bda3525a55f26"),
+    "company_registration_docs" : [ 
+        "http://git.animation-genius.com:3005/uploads/claimDocs/88b072c0-8ec7-11e6-913d-eb482e3b1794.jpg"
+    ],
+    "authorized_director_citizen_cards" : [ 
+        "http://git.animation-genius.com:3005/uploads/claimDocs/8a1ecfd0-8ec7-11e6-913d-eb482e3b1794.jpg"
+    ],
+    "attorney_citizen_cards" : [],
+    "authority_docs" : [],
+    "business_id" : "57984c3586ac4435408c4c70",
+    "user_id" : "57fb5474bf5fab71731cbd2c",
+    "request_status" : 1,
+    "remarks" : {},
+    "request_date" : ISODate("2016-10-10T08:57:15.005Z"),
+    "lastEdit_date" : ISODate("2016-10-10T08:57:15.005Z")
+}
+```
