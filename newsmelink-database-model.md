@@ -7,3 +7,5 @@
 [business] https://github.com/mzget/rfl-sme-app/wiki/business-collection
 
 [claims] https://github.com/mzget/rfl-sme-app/wiki/claim_collection
+
+[posts] 
