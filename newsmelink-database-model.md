@@ -15,3 +15,5 @@
 [businessFollow] https://github.com/mzget/rfl-sme-app/wiki/follow_collection
 
 [rewards] https://github.com/mzget/rfl-sme-app/wiki/rewards_collection
+
+[links] https://github.com/mzget/rfl-sme-app/wiki/link_collection
