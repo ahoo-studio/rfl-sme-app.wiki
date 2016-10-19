@@ -15,3 +15,14 @@ export class Feedback {
     images: string[];
 }
 ```
+
+```json
+{
+    "_id" : ObjectId("57f88ab11407923dc0ba0da3"),
+    "topic" : 0,
+    "sender_name" : "Nattapon",
+    "sender_email" : "",
+    "message" : "test send feedback",
+    "images" : []
+}
+```
