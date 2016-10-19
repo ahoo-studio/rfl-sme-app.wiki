@@ -1,4 +1,4 @@
-### newsmelink-database-model.
+**newsmelink-database-model.**
 
 [users] https://github.com/mzget/rfl-sme-app/wiki/users
 
