@@ -11,3 +11,5 @@
 [posts] https://github.com/mzget/rfl-sme-app/wiki/posts_collection
 
 [employees] https://github.com/mzget/rfl-sme-app/wiki/employee_collection
+
+[businessFollow] https://github.com/mzget/rfl-sme-app/wiki/follow_collection
