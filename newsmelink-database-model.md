@@ -21,3 +21,5 @@
 [notifications] https://github.com/mzget/rfl-sme-app/wiki/notification_collection
 
 [notificationSettings] https://github.com/mzget/rfl-sme-app/wiki/notificationSettings_collection
+
+[privacySettings] https://github.com/mzget/rfl-sme-app/wiki/privacySettings_collection
