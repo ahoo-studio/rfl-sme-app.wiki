@@ -13,3 +13,5 @@
 [employees] https://github.com/mzget/rfl-sme-app/wiki/employee_collection
 
 [businessFollow] https://github.com/mzget/rfl-sme-app/wiki/follow_collection
+
+[rewards] https://github.com/mzget/rfl-sme-app/wiki/rewards_collection
