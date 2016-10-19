@@ -1,3 +1,7 @@
+### A collection name's "feedback"
+
+feedback collection จัดเก็บข้อมูล feedback ของ application
+
 ```javascript
 export enum Topic {
     FEEDBACK = 0,
@@ -15,6 +19,8 @@ export class Feedback {
     images: string[];
 }
 ```
+
+### Sample
 
 ```json
 {
