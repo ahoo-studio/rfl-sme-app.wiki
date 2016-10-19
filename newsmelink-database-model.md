@@ -17,3 +17,5 @@
 [rewards] https://github.com/mzget/rfl-sme-app/wiki/rewards_collection
 
 [links] https://github.com/mzget/rfl-sme-app/wiki/link_collection
+
+[notifications] https://github.com/mzget/rfl-sme-app/wiki/notification_collection
