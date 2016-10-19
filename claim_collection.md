@@ -1,3 +1,5 @@
+### A collection name's "claims"
+
 ```javascript
 /**
  * Copyright 2016 Ahoo Studio.co.th.
