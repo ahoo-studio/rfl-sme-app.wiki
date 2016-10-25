@@ -32,6 +32,8 @@ export default class UserModel {
     link_requests: string[];
     trash_link_requests: string[];
     status: UserStatus;    // [activated, pending, deactivate]
+    lastModified: Date;
+    lastLogedin: Date;
 };
 
 /**
