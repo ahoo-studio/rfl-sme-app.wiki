@@ -63,7 +63,8 @@ var DBSchema = new mongoose.Schema({
     instagram: String
   },
   last_update: Date,
-  card_update: Date
+  card_update: Date,
+  lastModified: Date
 });
 ```
 
