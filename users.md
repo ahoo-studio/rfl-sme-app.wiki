@@ -44,6 +44,11 @@ export enum UserStatus {
     activated = 1, deactivate = 0, pending = 2,
 }
 
+export interface Coordinates {
+    lat: number;
+    lng: number;
+}
+
 ```
 
 ###Sample
