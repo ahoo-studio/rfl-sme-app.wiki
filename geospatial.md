@@ -1,0 +1,1 @@
+### Geospatial api handler all about location base link nearby card feature.
