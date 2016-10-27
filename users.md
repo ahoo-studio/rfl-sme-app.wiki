@@ -34,7 +34,7 @@ export default class UserModel {
     status: UserStatus;    // [activated, pending, deactivate]
     lastModified: Date;
     lastLogedin: Date;
-    location: Array<Coordinates>;
+    location: NearByCard;
 };
 
 /**
@@ -44,9 +44,10 @@ export enum UserStatus {
     activated = 1, deactivate = 0, pending = 2,
 }
 
-export interface Coordinates {
-    lat: number;
-    lng: number;
+export class NearByCard implements GeoJSON {
+    type: string;
+    coordinates: Array<number>;
+    card_id: string;
 }
 
 ```
