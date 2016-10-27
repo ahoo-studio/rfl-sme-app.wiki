@@ -29,23 +29,17 @@ https://github.com/mzget/rfl-sme-app/wiki/FollowBusiness
 
 https://github.com/mzget/rfl-sme-app/wiki/BusinessEmployee
 
-[Business-Relationship-api] 
+**[Business-Relationship-api]** https://github.com/mzget/rfl-sme-app/wiki/business_relation_api
 
-https://github.com/mzget/rfl-sme-app/wiki/business_relation_api
+**[BusinessContact-api]** https://github.com/mzget/rfl-sme-app/wiki/businessContact_api
 
-[BusinessContact-api] 
+**[Financial-api]** https://github.com/mzget/rfl-sme-app/wiki/financial_api
 
-https://github.com/mzget/rfl-sme-app/wiki/businessContact_api
+**[Notification-api]** https://github.com/mzget/rfl-sme-app/wiki/notification-api
 
-[Financial-api] 
+**[Privacy-settings-api]** https://github.com/mzget/rfl-sme-app/wiki/privacy-settings-api
 
-https://github.com/mzget/rfl-sme-app/wiki/financial_api
-
-[Notification-api] https://github.com/mzget/rfl-sme-app/wiki/notification-api
-
-[Privacy-settings-api] https://github.com/mzget/rfl-sme-app/wiki/privacy-settings-api
-
-[Geospatial] https://github.com/mzget/rfl-sme-app/wiki/geospatial
+**[Geospatial]** https://github.com/mzget/rfl-sme-app/wiki/geospatial
 
 ### Application
 
