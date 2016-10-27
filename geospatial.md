@@ -5,4 +5,4 @@
 **/api/location/ : POST =>** (lat: number, lng: number, token) => { Success, UpdateOps }
 
 ### _**Request nearby card**_
-**/api/location/nearby : GET =>** (lat: number, lng: number, card_id: string, token) => { Success, User }
+**/api/location/nearby : GET =>** (lat: number, lng: number, card_id: string, token) => { Success, [{user, card}] }
