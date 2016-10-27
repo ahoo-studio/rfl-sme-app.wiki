@@ -34,6 +34,7 @@ export default class UserModel {
     status: UserStatus;    // [activated, pending, deactivate]
     lastModified: Date;
     lastLogedin: Date;
+    location: Array<Coordinates>;
 };
 
 /**
