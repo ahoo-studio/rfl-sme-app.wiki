@@ -1,4 +1,4 @@
-### Geospatial api handler all about location base link nearby card feature.
+### Geospatial api handler all about location base like nearby card feature.
 
 ###_**Update user location**_
 
