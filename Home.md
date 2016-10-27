@@ -45,6 +45,8 @@ https://github.com/mzget/rfl-sme-app/wiki/financial_api
 
 [Privacy-settings-api] https://github.com/mzget/rfl-sme-app/wiki/privacy-settings-api
 
+[Geospatial] https://github.com/mzget/rfl-sme-app/wiki/geospatial
+
 ### Application
 
 [Feedback & Support-api] 
