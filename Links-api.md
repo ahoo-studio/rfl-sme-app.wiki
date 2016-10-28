@@ -98,7 +98,7 @@ http://git.animation-genius.com:3002/api/link/requestLink
 
 ### Request for link many cards.
 
-**'/api/link/requestsLinks' POST =>**  (target_cards_ids: Array<string>, myCardId: string, requester: string) => { Success }
+**'/api/link/requestsLinks' POST =>**  (target_cards_ids: string[], myCardId: string, requester: string) => { Success }
 
 http://git.animation-genius.com:3002/api/link/requestsLinks
 
