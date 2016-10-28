@@ -7,27 +7,21 @@
 ## APIs
 [APIs](https://github.com/mzget/rfl-sme-app/wiki/APIs)
 
-[Authen] https://github.com/mzget/rfl-sme-app/wiki/authentication-api
+**[Authen]** https://github.com/mzget/rfl-sme-app/wiki/authentication-api
 
-[User_api] https://github.com/mzget/rfl-sme-app/wiki/User_api
+**[User_api]** https://github.com/mzget/rfl-sme-app/wiki/User_api
 
-[BusinessClaim_api] https://github.com/mzget/rfl-sme-app/wiki/BusinessClaims
+**[BusinessClaim_api]** https://github.com/mzget/rfl-sme-app/wiki/BusinessClaims
 
-[Card-api] https://github.com/mzget/rfl-sme-app/wiki/Card_api
+**[Card-api]** https://github.com/mzget/rfl-sme-app/wiki/Card_api
 
-[links_api] https://github.com/mzget/rfl-sme-app/wiki/Links-api
+**[links_api]** https://github.com/mzget/rfl-sme-app/wiki/Links-api
 
-[Business_api] 
+**[Business_api]** https://github.com/mzget/rfl-sme-app/wiki/Business
 
-https://github.com/mzget/rfl-sme-app/wiki/Business
+**[BusinessFollow_api]** https://github.com/mzget/rfl-sme-app/wiki/FollowBusiness
 
-[BusinessFollow_api] 
-
-https://github.com/mzget/rfl-sme-app/wiki/FollowBusiness
-
-[BusinessEmployee_api] 
-
-https://github.com/mzget/rfl-sme-app/wiki/BusinessEmployee
+**[BusinessEmployee_api]** https://github.com/mzget/rfl-sme-app/wiki/BusinessEmployee
 
 **[Business-Relationship-api]** https://github.com/mzget/rfl-sme-app/wiki/business_relation_api
 
