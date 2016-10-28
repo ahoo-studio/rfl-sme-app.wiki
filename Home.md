@@ -37,7 +37,7 @@
 
 ### Application
 
-[Feedback & Support-api] 
+**[Feedback & Support-api]** 
 
 https://github.com/mzget/rfl-sme-app/wiki/Feedback-&&-Support-Api
 
