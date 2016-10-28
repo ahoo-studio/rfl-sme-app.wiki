@@ -96,6 +96,12 @@ http://git.animation-genius.com:3002/api/link/qrcode
 
 http://git.animation-genius.com:3002/api/link/requestLink
 
+### Request for link many cards.
+
+**'/api/link/requestsLinks' POST =>**  (target_cards_ids: Array<string>, myCardId: string, requester: string) => { Success }
+
+http://git.animation-genius.com:3002/api/link/requestsLinks
+
 ### Set group to link card.
 
 **'/api/link/group' POST =>**  (linkId: string, matchCardId: string, group: string) : UpdateWriteOps
