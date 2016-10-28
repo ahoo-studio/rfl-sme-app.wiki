@@ -92,7 +92,7 @@ http://git.animation-genius.com:3002/api/link/qrcode
 
 ### Request for link card
 
-**'/api/link/requestLink' POST =>**  (targetCardId: string, myCardId: string, requester: string) => Link
+**'/api/link/requestLink' POST =>**  (targetCardId: string, myCardId: string, requester: string) => LinkSchema
 
 http://git.animation-genius.com:3002/api/link/requestLink
 
