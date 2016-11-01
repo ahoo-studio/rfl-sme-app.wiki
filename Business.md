@@ -1,3 +1,8 @@
+### All business count.
+**/count: GET =>** 
+
+http://git.animation-genius.com:3002/api/business/count
+
 **getBusinessInfo: GET =>**(business_id: string)
 
 http://git.animation-genius.com:3002/api/business/57626b3e60a7d2b32648c8a5
