@@ -33,3 +33,9 @@ http://git.animation-genius.com:3002/users/getDefaultCard?userId=57a187bdbe03185
 **/users/setDefaultCard => POST** (userId: string, cardId: string) : UpdateResultOps
 
 http://git.animation-genius.com:3002/users/setDefaultCard
+
+### Online Status
+
+**/users/online_status => POST** (online_status: boolean) : { Success: boolean }
+
+http://git.animation-genius.com:3002/users/online_status
