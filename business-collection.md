@@ -1,8 +1,9 @@
 **Collection name is "businesses"**
 
 ```javascript
-var DBSchema = new mongoose.Schema({
-  comp_id: Number,
+export interface BusinessSchema {
+  _id: String,
+  comp_id: Number | any,
   reg_id: String,
   reg_date: Date,
   reg_type: Number,
@@ -15,31 +16,26 @@ var DBSchema = new mongoose.Schema({
   tsic: Number,
   pd_text: String,
   addresses: {
-        address: string,
-        sub_district: Number,
-        district: Number,
-        province: Number,
-        country: string,
-        zipcode: Number,
-        no: string,
-        moo: string,
-        soi: string,
-        soi_th: string,
-        floor: string,
-        road: string,
-        road_th: string,
-        room: string,
-        building: string,
-        building_th: string,
-        mooban: string,
-        mooban_th: string
+    address: String,
+    sub_district: Number,
+    district: Number,
+    province: Number,
+    country: String,
+    zipcode: Number,
+    no: String,
+    moo: String,
+    soi: String,
+    soi_th: String,
+    floor: String,
+    road: String,
+    road_th: String,
+    room: String,
+    building: String,
+    building_th: String,
+    mooban: String,
+    mooban_th: String
   },
-  loc: {
-    coordinates: {
-      lat: Number,
-      lng: Number
-    }
-  },
+  loc: { type: { type: String }, coordinates: [Number] },
   group_status: {
     th: String,
     en: String
@@ -72,7 +68,7 @@ var DBSchema = new mongoose.Schema({
   last_update: Date,
   card_update: Date,
   lastModified: Date
-});
+};
 ```
 
 ###Sample1
