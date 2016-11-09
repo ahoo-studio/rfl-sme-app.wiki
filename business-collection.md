@@ -48,6 +48,7 @@ export interface BusinessSchema {
     th: String,
     en: String
   },
+  organization_type: string,
   telephone: { no: String, extension: String },
   fax: String,
   email: String,
