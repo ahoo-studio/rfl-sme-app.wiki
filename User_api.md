@@ -45,3 +45,9 @@ http://git.animation-genius.com:3002/users/online_status
 **/users/send_activate_email => POST** (user_id: string) : { success, message, result }
 
 http://git.animation-genius.com:3002/users/send_activate_email
+
+### Activate Email
+
+**/users/activate_email => POST** (user_id: string) : { success, message, result }
+
+http://git.animation-genius.com:3002/users/activate_email
