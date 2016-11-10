@@ -39,3 +39,9 @@ http://git.animation-genius.com:3002/users/setDefaultCard
 **/users/online_status => POST** (online_status: boolean) : { Success: boolean }
 
 http://git.animation-genius.com:3002/users/online_status
+
+### Send Activate Email
+
+**/users/send_activate_email => POST** (user_id: string) : { success, message, result }
+
+http://git.animation-genius.com:3002/users/send_activate_email
