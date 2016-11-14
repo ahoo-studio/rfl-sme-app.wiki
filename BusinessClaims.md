@@ -41,6 +41,15 @@ http://git.animation-genius.com:3002/api/business/claim/uploadDocument
 
 http://git.animation-genius.com:3002/api/business/claim/submitClaim
 
+### Claim business request.. (call when business has claimer.)
+
+**/claim_request: POST =>** (businessId: string, token: string) : Claim[]
+
+http://git.animation-genius.com:3002/api/business/claim/claim_request
+
+***
+
+
 **getUnverifyClaim: GET =>**
 
 http://git.animation-genius.com:3002/api/business/claim/getUnverifyClaim
