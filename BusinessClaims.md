@@ -44,7 +44,7 @@ http://git.animation-genius.com:3002/api/business/claim/submitClaim
 ### Claim business request.
 _//(call when business has claimer.)_
 
-**/claim_request: POST =>** (businessId: string, token: string) : Claim[]
+**/claim_request: POST =>** (businessId: string, userId: string) : Claim[]
 
 http://git.animation-genius.com:3002/api/business/claim/claim_request
 
