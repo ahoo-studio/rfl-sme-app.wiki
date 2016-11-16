@@ -15,7 +15,7 @@ interface ILinkInfo {
     link: LinkSchema;
     matchCard: CardSchema;
     yourCard: CardSchema;
-    matchUser: any;
+    matchUser: { email: string, first_name: string, last_name: string, avatar: string, online_status: boolean };
 }
 export class ILinkGroup {
     static Customer = "Customer";
