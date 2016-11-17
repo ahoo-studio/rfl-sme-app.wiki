@@ -9,7 +9,7 @@
 ### Production
 - [ ] rest-api
 - [ ] back-office
-- [ ] business-page
+- [x] business-page : v.1.1
 - [ ] smelink.net
 - [ ] ios
 - [ ] android  
