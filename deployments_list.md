@@ -8,7 +8,7 @@
 
 ### Production
 - [ ] rest-api
-- [ ] back-office
+- [x] back-office : v.1.1
 - [x] business-page : v.1.1
 - [ ] smelink.net
 - [ ] ios
