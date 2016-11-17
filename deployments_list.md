@@ -10,6 +10,6 @@
 - [x] rest-api : v.1.1
 - [x] back-office : v.1.1
 - [x] business-page : v.1.1
-- [ ] smelink.net
+- [x] smelink.net : v.1.1
 - [ ] ios
 - [ ] android  
