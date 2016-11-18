@@ -4,7 +4,7 @@
 - [x] business-page
 - [x] smelink.net
 - [x] ios
-- [x] android  
+- [ ] android  
 
 ### Production
 - [x] rest-api : v.1.1
