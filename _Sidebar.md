@@ -5,3 +5,5 @@
 ***
 
 [deployments_list](https://github.com/mzget/rfl-sme-app/wiki/deployments_list)
+***
+[Downloads](https://github.com/mzget/rfl-sme-app/wiki/downloads)
