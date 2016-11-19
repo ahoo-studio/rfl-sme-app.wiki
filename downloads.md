@@ -1,1 +1,1 @@
-android : 
+android : https://github.com/mzget/rfl-sme-app/wiki/releases/app-release-1.0.apk
