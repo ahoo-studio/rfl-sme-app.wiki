@@ -12,4 +12,4 @@
 - [x] business-page : v.1.1
 - [x] smelink.net : v.1.1
 - [ ] ios
-- [ ] android  
+- [x] android : v.1.0

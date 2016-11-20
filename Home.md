@@ -2,7 +2,12 @@
 
 [newsmelink-app-infrastructure-overview](https://github.com/mzget/rfl-sme-app/wiki/newsmelink-app-infrastructure-overview)
 
-**[newSmelink.net]** https://github.com/mzget/rfl-sme-app/wiki/web
+[Downloads](https://github.com/mzget/rfl-sme-app/wiki/downloads)
+
+
+### newSmelink.net
+https://github.com/mzget/rfl-sme-app/wiki/web
+
 
 ## APIs
 [APIs](https://github.com/mzget/rfl-sme-app/wiki/APIs)
