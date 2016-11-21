@@ -5,3 +5,5 @@
 [app-release-1.0f1.apk.zip](https://github.com/mzget/rfl-sme-app/wiki/releases/app-release-1.0f1.apk.zip)
 
 ### ios
+
+https://webapp.diawi.com/install/Yds5Qb
