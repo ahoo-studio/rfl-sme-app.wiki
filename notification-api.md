@@ -30,7 +30,8 @@ export enum NotificationType {
     systemMessage,
     relationship,
     claim_request,
-    claim_approve
+    claim_approve,
+    link_accepted
 }
 
 export interface INotiFromBusiness {
