@@ -31,6 +31,7 @@ export enum NotificationType {
     relationship,
     claim_request,
     claim_approve,
+    claim_reject,
     link_accepted
 }
 
