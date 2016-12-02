@@ -40,9 +40,9 @@ http://git.animation-genius.com:3002/users/setDefaultCard
 
 http://git.animation-genius.com:3002/users/online_status
 
-**/users/online_status => GET** (id: string) : { Success: boolean, User[] }
+**/users/online_status => GET** (id: string) : { Success: boolean, result : User }
 
-http://git.animation-genius.com:3002/users/online_status
+http://git.animation-genius.com:3002/users/online_status?id=58295774eeba393ac8c0bc66
 
 ### Send Activate Email
 
