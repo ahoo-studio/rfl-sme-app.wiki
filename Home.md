@@ -48,8 +48,9 @@ https://github.com/mzget/rfl-sme-app/wiki/Feedback-&&-Support-Api
 
 ## Models
 
-https://github.com/mzget/rfl-sme-app/wiki/newsmelink-database-model
-https://github.com/mzget/rfl-sme-app/wiki/NewSmeLink-back-office-datamodel
+**[newsmelink]** https://github.com/mzget/rfl-sme-app/wiki/newsmelink-database-model
+
+**[back-office]** https://github.com/mzget/rfl-sme-app/wiki/newSmeLink-back-office-datamodel
 
 ## Mock_Data
 
