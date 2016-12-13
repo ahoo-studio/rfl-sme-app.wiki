@@ -14,4 +14,4 @@
 - [x] smelink.net : v.1.2
 - [x] ios : v.1.2
 - [x] android : v.1.0
-- [ ] chat-db.
+- [x] chat-db.
