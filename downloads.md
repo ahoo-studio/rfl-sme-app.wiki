@@ -6,4 +6,8 @@
 
 ### ios
 
-https://webapp.diawi.com/install/Yds5Qb
+https://webapp.diawi.com/install/uJvGQv
+
+### Release Notes.
+
+V.1.2 https://github.com/mzget/rfl-sme-app/issues/18
