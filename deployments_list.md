@@ -11,7 +11,7 @@
 - [x] rest-api : v.1.2 
 - [x] back-office : v.1.1
 - [x] business-page : v.1.1
-- [x] smelink.net : v.1.1
+- [x] smelink.net : v.1.2
 - [ ] ios
 - [x] android : v.1.0
 - [ ] chat-db.
