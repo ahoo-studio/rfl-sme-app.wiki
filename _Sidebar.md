@@ -2,7 +2,7 @@
 
 [newsmelink-database-model]( https://github.com/mzget/rfl-sme-app/wiki/newsmelink-database-model)
 
-[backoffice-database-model](https://github.com/mzget/rfl-sme-app/wiki/newSmeLink-back-office-datamodel)
+[backoffice](https://github.com/mzget/rfl-sme-app/wiki/newSmeLink-back-office-datamodel)
 ***
 [deployments_list](https://github.com/mzget/rfl-sme-app/wiki/deployments_list)
 
