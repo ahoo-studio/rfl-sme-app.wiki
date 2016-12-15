@@ -1,7 +1,9 @@
-### NewSmeLink back-office-datamodel
+## NewSmeLink backoffice.
 
-sitemap...
+###sitemap...
+Modules.
 - Dashboard
+  - Authentication
     - account
       - role, privilege
   - marketing
