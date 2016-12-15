@@ -3,8 +3,7 @@
 ###sitemap...
 Modules.
 - Dashboard
-  - Authentication
-    - account
+  - Account verified
       - role, privilege
   - marketing
     - explore
