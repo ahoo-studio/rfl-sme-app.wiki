@@ -6,7 +6,7 @@
 
 ```javascript
 cardbackground : {
-"_id" : ObjectId("577cc5219df11c97f20cb9b7"),
+    "_id" : ObjectId("577cc5219df11c97f20cb9b7"),
     "status" : false,
     "slug" : "cardbackground",
     "title" : "sky",
