@@ -6,7 +6,7 @@
 
 ### ios
 
-https://webapp.diawi.com/install/uJvGQv
+https://webapp.diawi.com/install/faNgyv
 
 ### Release Notes.
 
