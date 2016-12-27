@@ -6,7 +6,7 @@
 
 ### ios
 
-https://webapp.diawi.com/install/faNgyv
+**Please load via Testflight.**
 
 ### Release Notes.
 
