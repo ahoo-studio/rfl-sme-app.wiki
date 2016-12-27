@@ -11,3 +11,5 @@
 ### Release Notes.
 
 V.1.2 https://github.com/mzget/rfl-sme-app/issues/18
+
+v.1.3 https://github.com/mzget/rfl-sme-app/issues/27
