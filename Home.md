@@ -40,6 +40,8 @@ https://github.com/mzget/rfl-sme-app/wiki/web
 
 **[Geospatial]** https://github.com/mzget/rfl-sme-app/wiki/geospatial
 
+**Log** https://github.com/mzget/rfl-sme-app/wiki/Logs_api
+
 ### Application
 
 **[Feedback & Support-api]** 
