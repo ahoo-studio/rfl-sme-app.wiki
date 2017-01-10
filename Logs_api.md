@@ -33,4 +33,4 @@ export enum LogActions {
 ### Log recent_search
 **/api/log/recentSearch => POST** (business_id: string, token?: string) : Log[];
 
-smelink.animation-genius.com:3002/api/log/recentSearch
+http://smelink.animation-genius.com:3002/api/log/recentSearch
