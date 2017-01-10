@@ -30,15 +30,7 @@ export enum LogActions {
 }
 ```
 
-### Logs interface...
+### Log recent_search
+**/api/log/recentSearch => POST** (business_id: string, token?: string) : Log[];
 
-- IP address
-- App/ Platform
-- Device information
-- Web/ Browser
-- Action
-- User_id
-
-### Recent Search logs. Inherit from Log.
-- Business_id
-- Datetime
+smelink.animation-genius.com:3002/api/log/recentSearch
