@@ -30,7 +30,13 @@ export enum LogActions {
 }
 ```
 
-### Log recent_search
+### POST Log recent_search
 **/api/log/recentSearch => POST** (business_id: string, token?: string) : Log[];
+
+http://smelink.animation-genius.com:3002/api/log/recentSearch
+
+### GET Log recent_search
+
+**/api/log/recentSearch => GET** (token: string) : Log[];
 
 http://smelink.animation-genius.com:3002/api/log/recentSearch
