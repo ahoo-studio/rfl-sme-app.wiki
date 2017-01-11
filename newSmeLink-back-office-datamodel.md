@@ -29,8 +29,9 @@ tasks:
 
 ## Dashboard
   **(registered, not_register)**
-  - user 
-  - Channel ที่เข้าใช้งาน 
-  - platform 
-  - Browser 
-  - language 
+- user 
+- Channel ที่เข้าใช้งาน 
+- platform 
+- Browser 
+- language
+  **(registered only)**
