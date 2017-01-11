@@ -32,7 +32,7 @@ export enum LogActions {
 ```
 
 ### POST Log recent_search
-**/api/log/recentSearch => POST** (business_id: string, token?: string) : Log[];
+**/api/log/recentSearch => POST** (business_id: string, keyword : string, token?: string) : Log[];
 
 http://smelink.animation-genius.com:3002/api/log/recentSearch
 
