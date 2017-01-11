@@ -1,23 +1,22 @@
 ```javascript
-export interface Log {
+export interface ILog {
     geoIp: string;
     platform: string;
     os: string;
     version: string;
-    device_info: string;
     browser: string;
     action: string;
+    datetime: Date;
     user_id: string;
     useragent: string;
-    datetime: Date;
+    language: string;
 }
 
-export class RecentSearch implements Log {
+export class RecentSearch implements ILog {
     geoIp: string;
     platform: string;
     os: string;
     version: string;
-    device_info: string;
     browser: string;
     action: string;
     datetime: Date;
@@ -25,6 +24,20 @@ export class RecentSearch implements Log {
     user_id: string;
     business_id: string;
     keyword: string;
+    language: string;
+}
+
+export class SessionLog implements ILog {
+    user_id: string;
+    geoIp: string;
+    platform: string;
+    os: string;
+    version: string;
+    browser: string;
+    action: string;
+    useragent: string;
+    language: string;
+    datetime: Date;
 }
 
 export enum LogActions {
@@ -34,6 +47,7 @@ export enum LogActions {
     LOGOUT_LOG
 }
 ```
+
 ### log session when.
 - authen success...
 - when user offline or logout.
