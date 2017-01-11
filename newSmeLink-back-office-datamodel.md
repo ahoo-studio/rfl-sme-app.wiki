@@ -34,9 +34,15 @@ tasks:
 - platform 
 - Browser 
 - language
-  **(registered only)**
+**(registered only)**
 - gender
 - age
 - occupation
 - position level
 - industry
+
+**Activity**
+- login, activate, not activate
+- claim, expire claim, unclaim
+- Loan request (No. of Request, approve/reject, max request)
+- Report (max request)
