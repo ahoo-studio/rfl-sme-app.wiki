@@ -35,3 +35,8 @@ tasks:
 - Browser 
 - language
   **(registered only)**
+- gender
+- age
+- occupation
+- position level
+- industry
