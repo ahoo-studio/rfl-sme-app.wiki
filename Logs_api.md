@@ -19,10 +19,11 @@ export class RecentSearch implements Log {
     device_info: string;
     browser: string;
     action: string;
-    user_id: string;
-    business_id: string;
     datetime: Date;
     useragent: string;
+    user_id: string;
+    business_id: string;
+    keyword: string;
 }
 
 export enum LogActions {
