@@ -9,6 +9,7 @@ export interface Log {
     action: string;
     user_id: string;
     useragent: string;
+    datetime: Date;
 }
 
 export class RecentSearch implements Log {
@@ -27,7 +28,10 @@ export class RecentSearch implements Log {
 }
 
 export enum LogActions {
-    RECENT_SEARCH = 0
+    RECENT_SEARCH = 0,
+    SESSION_LOG = 1,
+    LOGIN_LOG,
+    LOGOUT_LOG
 }
 ```
 ### log session when.
