@@ -30,6 +30,8 @@ export enum LogActions {
     RECENT_SEARCH = 0
 }
 ```
+### log session when.
+- authen success...
 
 ### POST Log recent_search
 **/api/log/recentSearch => POST** (business_id: string, keyword : string, token?: string) : Log[];
