@@ -48,3 +48,6 @@ tasks:
 - Report (max request)
 - links
 - follows
+
+**Usage**
+- ช่วงเวลาในการเข้าใช้งาน
