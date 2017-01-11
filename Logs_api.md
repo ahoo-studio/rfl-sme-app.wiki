@@ -32,6 +32,7 @@ export enum LogActions {
 ```
 ### log session when.
 - authen success...
+- when user offline or logout.
 
 ### POST Log recent_search
 **/api/log/recentSearch => POST** (business_id: string, keyword : string, token?: string) : Log[];
