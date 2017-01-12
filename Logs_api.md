@@ -53,7 +53,7 @@ export enum LogActions {
 - when user offline or logout.
 
 ### POST Log recent_search
-**/api/log/recentSearch => POST** (business_id: string, keyword : string, token?: string, user_id?: string) : Log[];
+**/api/log/recentSearch => POST** (business_id: string, keyword : string, search_type: number, token?: string, user_id?: string) : Log[];
 
 http://smelink.animation-genius.com:3002/api/log/recentSearch
 
