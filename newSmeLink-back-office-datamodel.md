@@ -17,6 +17,8 @@ Modules.
     - logs
   - admin
 
+![user-schema](https://goo.gl/photos/26hfofWRQ6izTwmj8)
+
 ```json
 user : {
 role: 
