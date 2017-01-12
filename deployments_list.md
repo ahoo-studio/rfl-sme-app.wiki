@@ -8,7 +8,7 @@
 - [x] chat-db.
 
 ### Production
-- [x] rest-api : v.1.3
+- [x] rest-api : v.1.4
 - [x] back-office : v.1.1
 - [x] business-page : v.1.3
 - [x] smelink.net : v.1.3
