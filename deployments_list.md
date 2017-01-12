@@ -17,5 +17,5 @@
 - [x] ios : v.1.4
 - [x] android : v.1.4
 - [x] chat-db.
-- [ ] chat-server
+- [x] chat-server
 - [ ] push-notification-server
