@@ -10,7 +10,7 @@
 ### Production
 - [x] rest-api : v.1.4
 - [x] back-office : v.1.1
-- [x] business-page : v.1.3
+- [x] business-page : v.1.4
 - [x] smelink.net : v.1.3
 - [x] ios : v.1.3
 - [x] android : v.1.2
