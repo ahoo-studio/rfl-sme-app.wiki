@@ -23,8 +23,9 @@ export class RecentSearch implements ILog {
     useragent: string;
     user_id: string;
     business_id: string;
-    keyword: string;
     language: string;
+    search_keyword: string;
+    search_type: SearchType;
 }
 
 export class SessionLog implements ILog {
@@ -45,6 +46,13 @@ export enum LogActions {
     SESSION_LOG = 1,
     LOGIN_LOG,
     LOGOUT_LOG
+}
+
+export enum SearchType {
+    Business = 0,
+    Product = 1,
+    Person = 2,
+    Post = 3
 }
 ```
 
