@@ -3,7 +3,7 @@
 ###sitemap...
 Modules.
   - Account.
-  - Dashboard
+  - [Dashboard](https://github.com/mzget/rfl-sme-app/wiki/newSmeLink-back-office-datamodel#dashboard)
   - marketing
     - explore
     - ads
