@@ -2,9 +2,8 @@
 
 ###sitemap...
 Modules.
-- Dashboard
-  - Account verification
-      - role, privilege
+  - Account.
+  - Dashboard
   - marketing
     - explore
     - ads
@@ -17,6 +16,8 @@ Modules.
     - task management
     - logs
   - admin
+
+![user-schema](https://goo.gl/photos/26hfofWRQ6izTwmj8)
 
 ```json
 user : {
