@@ -2,9 +2,8 @@
 
 ###sitemap...
 Modules.
-- Dashboard
-  - Account verification
-      - role, privilege
+  - Account.
+  - Dashboard
   - marketing
     - explore
     - ads
