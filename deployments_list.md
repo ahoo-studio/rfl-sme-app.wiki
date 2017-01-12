@@ -6,6 +6,8 @@
 - [x] ios
 - [x] android  
 - [x] chat-db.
+- [ ] chat-server
+- [ ] push-notification-server
 
 ### Production
 - [x] rest-api : v.1.4
@@ -15,3 +17,5 @@
 - [x] ios : v.1.4
 - [x] android : v.1.4
 - [x] chat-db.
+- [ ] chat-server
+- [ ] push-notification-server
