@@ -17,7 +17,7 @@ Modules.
     - logs
   - admin
 
-![user-schema](https://goo.gl/photos/26hfofWRQ6izTwmj8)
+![user-schema](https://github.com/mzget/rfl-sme-app/wiki/images/user_schema.jpg)
 
 ```json
 user : {
