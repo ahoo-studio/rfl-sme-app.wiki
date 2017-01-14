@@ -57,6 +57,7 @@ http://git.animation-genius.com:3002/api/businessLogos/updateBusinessCover
 
 **contactInfo()**
 
-**findClaimers**
+### findClaimers
 **/api/business/findClaimers : POST =>** (business_ids: string[]) : {_id, claim_info}[]
+
 http://smelink.animation-genius.com:3002/api/business/findClaimers
