@@ -16,8 +16,6 @@ https://github.com/mzget/rfl-sme-app/wiki/web
 
 **[User_api]** https://github.com/mzget/rfl-sme-app/wiki/User_api
 
-**[BusinessClaim_api]** https://github.com/mzget/rfl-sme-app/wiki/BusinessClaims
-
 **[Card-api]** https://github.com/mzget/rfl-sme-app/wiki/Card_api
 
 **[links_api]** https://github.com/mzget/rfl-sme-app/wiki/Links-api
@@ -27,6 +25,8 @@ https://github.com/mzget/rfl-sme-app/wiki/web
 **[BusinessFollow_api]** https://github.com/mzget/rfl-sme-app/wiki/FollowBusiness
 
 **[BusinessEmployee_api]** https://github.com/mzget/rfl-sme-app/wiki/BusinessEmployee
+
+**[BusinessClaim_api]** https://github.com/mzget/rfl-sme-app/wiki/BusinessClaims
 
 **[Business-Relationship-api]** https://github.com/mzget/rfl-sme-app/wiki/business_relation_api
 
