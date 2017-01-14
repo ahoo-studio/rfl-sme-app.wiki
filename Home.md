@@ -20,7 +20,7 @@ https://github.com/mzget/rfl-sme-app/wiki/web
 
 **[links_api]** https://github.com/mzget/rfl-sme-app/wiki/Links-api
 
-**[Business_api]** https://github.com/mzget/rfl-sme-app/wiki/Business
+**[Business-api]** https://github.com/mzget/rfl-sme-app/wiki/business-api
 
 **[BusinessFollow_api]** https://github.com/mzget/rfl-sme-app/wiki/FollowBusiness
 
