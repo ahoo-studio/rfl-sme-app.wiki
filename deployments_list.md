@@ -19,3 +19,12 @@
 - [x] chat-db.
 - [x] chat-server
 - [ ] push-notification-server
+
+### Server
+
+- Security
+  - [ ] Authentication
+  - [ ] Hardening
+- log
+  - [ ] App
+  - [ ] Mongodb
