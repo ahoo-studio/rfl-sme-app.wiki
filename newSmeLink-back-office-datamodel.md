@@ -97,10 +97,10 @@ approvedBy: String //maybe userId or just name
 approvedDate: Date
 status: bannerStatus // [reject, verified, pending, expire]
 EffectiveDate: {
-                  from: Date
-                  to: Date
+                  from: Date //if null, immediately use
+                  to: Date //if null, use forever
                }
-online: Boolean //not sure what?
+online: Boolean //default true, false when expired; when false this banner will not be used however this banner verified and during effective date
 }
 
 enum bannerStatus{
