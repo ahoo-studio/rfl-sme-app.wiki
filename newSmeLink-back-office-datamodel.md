@@ -104,6 +104,6 @@ adding to banner {
 }
 
 enum bannerStatus{
-    reject = 0, verified = 1, pending = 2, expire =3
+    reject = 0, verified = 1, pending = 2, expire = 3, created = 4
 }
 ```
