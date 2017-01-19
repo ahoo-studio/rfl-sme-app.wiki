@@ -4,7 +4,7 @@
 Modules.
   - [Account](https://github.com/mzget/rfl-sme-app/wiki/newSmeLink-back-office-datamodel#account)
   - [Dashboard](https://github.com/mzget/rfl-sme-app/wiki/newSmeLink-back-office-datamodel#dashboard)
-  - marketing
+  - [Marketing](https://github.com/mzget/rfl-sme-app/wiki/newSmeLink-back-office-datamodel#marketing)
     - explore
     - ads
     - news
@@ -59,3 +59,35 @@ tasks:
 - คำที่ใช้ค้นหามากที่สุด
 - บริษัทที่ถูกกดเข้าดูมากที่สุด
 - หน้าจอที่ถูกกดเข้าดูมากที่สุด
+
+## Marketing
+ - cms
+    - Banner
+```javascript
+banner : {
+_id: ObjectId(...)
+status: boolean
+type_id: bannerType //[Introduction, Video]
+link: string
+content: string
+title: string
+createdAt: Date
+updatedAt:Date
+media: {
+ auto: boolean
+ mimetype: string
+ url: string
+ }
+}
+
+enum bannerType{
+    Introduction = 0, Video = 1
+}
+```
+    - Explore
+    - News
+    - How to
+    - Support
+    - Template
+ - Gallery
+ - Contact Us
