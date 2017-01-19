@@ -72,35 +72,35 @@ tasks:
  - Contact Us
 ```javascript
 banner : {
-_id: ObjectId(...)
-status: Boolean
-type_id: bannerType //[Introduction, Video]
-link: String
-content: String
-title: String
-createdAt: Date
-updatedAt: Date
-media: {
-         auto: Boolean
-         mimetype: String
-         url: String
-       }
+    _id: ObjectId(...)
+    status: Boolean
+    type_id: bannerType //[Introduction, Video]
+    link: String
+    content: String
+    title: String
+    createdAt: Date
+    updatedAt: Date
+    media: {
+        auto: Boolean
+        mimetype: String
+        url: String
+    }
 }
 
 enum bannerType{
     Introduction = 0, Video = 1
 }
 adding to banner {
-createdBy: String //maybe userId or just name
-updatedBy: String //maybe userId or just name
-approvedBy: String //maybe userId or just name
-approvedDate: Date
-status: bannerStatus // [reject, verified, pending, expire]
-EffectiveDate: {
-                  from: Date //if null, immediately use
-                  to: Date //if null, use forever
-               }
-online: Boolean //default true, false when expired; when false this banner will not be used however this banner verified and during effective date
+    createdBy: String //maybe userId or just name
+    updatedBy: String //maybe userId or just name
+    approvedBy: String //maybe userId or just name
+    approvedDate: Date
+    status: bannerStatus // [reject, verified, pending, expire]
+    EffectiveDate: {
+        from: Date //if null, immediately use
+        to: Date //if null, use forever
+    }
+    online: Boolean //default true, false when expired; when false this banner will not be used however this banner verified and during effective date
 }
 
 enum bannerStatus{
