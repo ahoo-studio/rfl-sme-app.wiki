@@ -63,27 +63,6 @@ tasks:
 ## Marketing
  - cms
     - Banner
-```javascript
-banner : {
-_id: ObjectId(...)
-status: boolean
-type_id: bannerType //[Introduction, Video]
-link: string
-content: string
-title: string
-createdAt: Date
-updatedAt:Date
-media: {
- auto: boolean
- mimetype: string
- url: string
- }
-}
-
-enum bannerType{
-    Introduction = 0, Video = 1
-}
-```
     - Explore
     - News
     - How to
@@ -91,3 +70,40 @@ enum bannerType{
     - Template
  - Gallery
  - Contact Us
+```javascript
+banner : {
+_id: ObjectId(...)
+status: Boolean
+type_id: bannerType //[Introduction, Video]
+link: String
+content: String
+title: String
+createdAt: Date
+updatedAt: Date
+media: {
+         auto: Boolean
+         mimetype: String
+         url: String
+       }
+}
+
+enum bannerType{
+    Introduction = 0, Video = 1
+}
+adding to banner {
+createdBy: String //maybe userId or just name
+updatedBy: String //maybe userId or just name
+approvedBy: String //maybe userId or just name
+approvedDate: Date
+status: bannerStatus // [reject, verified, pending, expire]
+EffectiveDate: {
+                  from: Date
+                  to: Date
+               }
+online: Boolean //not sure what?
+}
+
+enum bannerStatus{
+    reject = 0, verified = 1, pending = 2, expire =3
+}
+```
