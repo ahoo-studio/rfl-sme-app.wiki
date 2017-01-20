@@ -106,4 +106,20 @@ adding to banner {
 enum bannerStatus{
     reject = 0, verified = 1, pending = 2, expire = 3, created = 4
 }
+
+contents : {
+    _id: ObjectId(...)
+    status: Boolean
+    slug: String //["news", "tutorial"]
+    link: String
+    content: String
+    title: String
+    createdAt: Date
+    updatedAt: Date
+    media: {
+        auto: Boolean
+        mimetype: String
+        url: String
+    }
+}
 ```
