@@ -110,16 +110,32 @@ enum bannerStatus{
 contents : {
     _id: ObjectId(...)
     status: Boolean
-    slug: String //["news", "tutorial"]
-    link: String
-    content: String
-    title: String
+    slug: String //["news", "tutorial", "explore", "faq", "manual"]
+    image: String //path to image; slug in ["news", "explore"]
+    content: String //WYSIWYG
+    title: String 
     createdAt: Date
     updatedAt: Date
+    url: String //path to file; slug in ["manual"]
+    views: Integer //slug = "tutorial"
+    likes: Integer //slug = "tutorial"
+    shares: Integer //slug = "tutorial"
     media: {
         auto: Boolean
         mimetype: String
         url: String
     }
+}
+adding to contents {
+    createdBy: String //maybe userId or just name
+    updatedBy: String //maybe userId or just name
+    approvedBy: String //maybe userId or just name
+    approvedDate: Date
+    status: bannerStatus // [reject, verified, pending, expire]
+    effectiveDate: {
+        from: Date //if null, immediately use
+        to: Date //if null, use forever
+    }
+    online: Boolean //default true, false when expired; when false this banner will not be used however this banner verified and during effective date
 }
 ```
