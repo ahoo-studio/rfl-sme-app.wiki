@@ -96,7 +96,7 @@ adding to banner {
     approvedBy: String //maybe userId or just name
     approvedDate: Date
     status: bannerStatus // [reject, verified, pending, expire]
-    EffectiveDate: {
+    effectiveDate: {
         from: Date //if null, immediately use
         to: Date //if null, use forever
     }
