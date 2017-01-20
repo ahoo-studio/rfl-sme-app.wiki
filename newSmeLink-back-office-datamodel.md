@@ -95,7 +95,7 @@ adding to banner {
     updatedBy: String //userId
     approvedBy: String //userId
     approvedAt: Date
-    status: bannerStatus // [reject, verified, pending, expire]
+    status: bannerStatus // [reject, approved, pending, expire, created]
     effectiveDate: {
         from: Date //if null, immediately use
         to: Date //if null, use forever
@@ -104,7 +104,7 @@ adding to banner {
 }
 
 enum bannerStatus{
-    reject = 0, verified = 1, pending = 2, expire = 3, created = 4
+    reject = 0, approved = 1, pending = 2, expire = 3, created = 4
 }
 
 contents : {
