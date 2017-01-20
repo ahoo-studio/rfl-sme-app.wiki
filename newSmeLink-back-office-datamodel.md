@@ -120,11 +120,6 @@ contents : {
     views: Integer //slug = "tutorial"
     likes: Integer //slug = "tutorial"
     shares: Integer //slug = "tutorial"
-    media: {
-        auto: Boolean
-        mimetype: String
-        url: String
-    }
 }
 adding to contents {
     createdBy: String //maybe userId or just name
