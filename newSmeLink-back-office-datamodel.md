@@ -91,9 +91,9 @@ enum bannerType{
     Introduction = 0, Video = 1
 }
 adding to banner {
-    createdBy: String //maybe userId or just name
-    updatedBy: String //maybe userId or just name
-    approvedBy: String //maybe userId or just name
+    createdBy: String //userId
+    updatedBy: String //userId
+    approvedBy: String //userId
     approvedAt: Date
     status: bannerStatus // [reject, verified, pending, expire]
     effectiveDate: {
@@ -122,9 +122,9 @@ contents : {
     shares: Integer //slug = "tutorial"
 }
 adding to contents {
-    createdBy: String //maybe userId or just name
-    updatedBy: String //maybe userId or just name
-    approvedBy: String //maybe userId or just name
+    createdBy: String //userId
+    updatedBy: String //userId
+    approvedBy: String //userId
     approvedAt: Date
     status: bannerStatus // [reject, verified, pending, expire]
     effectiveDate: {
