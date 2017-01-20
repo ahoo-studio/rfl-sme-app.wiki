@@ -94,7 +94,7 @@ adding to banner {
     createdBy: String //maybe userId or just name
     updatedBy: String //maybe userId or just name
     approvedBy: String //maybe userId or just name
-    approvedDate: Date
+    approvedAt: Date
     status: bannerStatus // [reject, verified, pending, expire]
     effectiveDate: {
         from: Date //if null, immediately use
@@ -125,7 +125,7 @@ adding to contents {
     createdBy: String //maybe userId or just name
     updatedBy: String //maybe userId or just name
     approvedBy: String //maybe userId or just name
-    approvedDate: Date
+    approvedAt: Date
     status: bannerStatus // [reject, verified, pending, expire]
     effectiveDate: {
         from: Date //if null, immediately use
