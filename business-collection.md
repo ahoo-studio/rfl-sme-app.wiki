@@ -72,126 +72,62 @@ export interface BusinessSchema {
 ```
 
 ###Sample1
-
 ```json
 {
-    "_id" : ObjectId("57626b3e60a7d2b32648c8c9"),
-    "logo" : null,
-    "cliam_status" : false,
-    "url" : null,
-    "email" : null,
-    "fax" : null,
-    "industry_estate" : null,
-    "pd_text" : "อุตสาหกรรมตั้งโรงเลื่อยจักร",
-    "tsic" : 1710175,
-    "industry_group" : 2010002,
-    "state_date" : null,
-    "comp_status" : 1040005,
-    "trade_name" : "Trade Name 1001054934",
-    "reg_capital" : 1500000,
-    "reg_type" : 1010001,
-    "reg_date" : ISODate("1952-06-17T17:00:00.000Z"),
-    "reg_id" : "RG 1001054934",
-    "comp_id" : 1001054934,
-    "telephone" : {
-        "no" : ""
-    },
+    "_id" : ObjectId("58203523cd9e215bb8782481"),
+    "pd_text" : "ประกอบกิจการค้าอุปกรณ์ฮาร์ดแวร์ ซอฟท์แวร์ รวมทั้งพัฒนาระบบซอฟท์แวร์",
+    "tsic" : "1710776",
+    "industry_group" : "2010001",
+    "comp_status" : NumberLong(1040001),
+    "trade_name" : "Trade Name 1003304303",
+    "reg_capital" : NumberLong(1000000),
+    "reg_type" : NumberLong(1010001),
+    "reg_date" : ISODate("2014-08-28T17:00:00.000Z"),
+    "reg_id" : "0125557019315",
+    "comp_id" : NumberLong(1003304303),
     "loc" : {
         "coordinates" : [ 
-            null, 
-            null
+            13.9042251482924, 
+            100.529621690512
         ]
     },
     "addresses" : {
-        "zipcode" : 37000,
+        "address" : "99/29",
+        "zipcode" : "11120",
         "country" : "THAILAND",
-        "province" : 1070026,
-        "district" : 1060342,
-        "sub_district" : 1192752,
-        "address" : " Chayangkoon"
+        "country_th" : "ประเทศไทย",
+        "province" : NumberLong(1070003),
+        "district" : NumberLong(1060062),
+        "sub_district" : NumberLong(1190267),
+        "no" : "99/29",
+        "floor" : "6",
+        "room" : "ยูนิต เอช 2",
+        "moo" : "4",
+        "road" : "Chaeng Watthana",
+        "road_th" : "แจ้งวัฒนะ"
     },
     "group_status" : {
-        "th" : "ไม่ดำเนินกิจการ",
-        "en" : "Inactive"
+        "th" : "ยังดำเนินกิจการอยู่",
+        "en" : "Active"
     },
     "s_name" : {
-        "th" : "บริษัทตัวอย่าง 1001054934",
-        "en" : "Sample Company 1001054934"
+        "th" : "อาฮู้สตูดิโอ",
+        "en" : "AHOOSTUDIO"
     },
     "name" : {
-        "th" : "",
-        "en" : "ABB INC"
+        "th" : "บริษัท อาฮู้ สตูดิโอ จำกัด",
+        "en" : "AHOO STUDIO COMPANY LIMITED"
     },
-    "__v" : 1
-}
-```
-
-###Sample2
-```json
-{
-    "_id" : ObjectId("57979e966362fe864d2c8489"),
-    "comp_id" : 123456789,
-    "reg_id" : null,
-    "reg_date" : null,
-    "reg_type" : null,
-    "reg_capital" : null,
-    "comp_status" : null,
-    "state_date" : null,
-    "industry_group" : null,
-    "industry_estate" : "Select your estate",
-    "trade_name" : null,
-    "tsic" : null,
-    "pd_text" : null,
-    "addresses" : {
-        "address" : "Software Park Thailand",
-        "sub_district" : 1190267,
-        "district" : 1060062,
-        "province" : 1070003,
-        "country" : "Thailand",
-        "zipcode" : "10110",
-        "no" : "12",
-        "moo" : "123",
-        "soi" : "12",
-        "floor" : "11",
-        "road" : null
-    },
-    "loc" : {
-        "coordinates" : {
-            "lat" : 13.9042251482924,
-            "lng" : 100.529621690511
-        }
-    },
-    "group_status" : {
-        "th" : null,
-        "en" : null
-    },
-    "s_name" : {
-        "th" : null,
-        "en" : null
-    },
-    "name" : {
-        "th" : "Ahoo Studio",
-        "en" : "Ahoo Studio"
-    },
-    "telephone" : {
-        "no" : null
-    },
-    "fax" : null,
-    "email" : null,
-    "url" : null,
-    "cliam_status" : null,
-    "logo" : "http://git.animation-genius.com:3002/uploads/businessLogos/4eee0090-6e6d-11e6-9918-a7936923f86e.jpg",
-    "summary" : "This business has a lot of professional programmer, everyone is iv 100.",
+    "lastModified" : ISODate("2016-12-22T05:22:51.039Z"),
+    "last_update" : ISODate("2016-12-22T05:22:51.039Z"),
+    "summary" : "success6",
     "social" : {
-        "facebook" : "",
+        "facebook" : "www.facebook.ocm",
         "twitter" : "",
         "youtube" : "",
         "linkedin" : "",
         "google+" : "",
         "instagram" : ""
-    },
-    "last_update" : ISODate("2016-09-14T10:45:57.050Z"),
-    "card_update" : ISODate("2016-08-30T13:20:15.272Z"),
-    "cover" : "http://git.animation-genius.com:3002/uploads/businessCover/87039ea0-6e71-11e6-bb76-f139df3ce01d.png"
+    }
 }
 ```
