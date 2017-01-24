@@ -9,8 +9,9 @@ export interface BusinessSchema {
   reg_type: Number,
   reg_capital: Number,
   comp_status: Number,
+  state_date: Date,
   industry_group: Number,
-  industry_estate: String,
+  industrial_estate: Number,
   trade_name: String,
   tsic: Number,
   pd_text: String,
@@ -47,7 +48,6 @@ export interface BusinessSchema {
     th: String,
     en: String
   },
-  organization_type: string,
   telephone: { no: String, extension: String },
   fax: String,
   email: String,
@@ -55,6 +55,7 @@ export interface BusinessSchema {
   cliam_status: Boolean,
   cliamer: [Number],
   logo: String,
+  organization_type: string,
   cover: String,
   summary: String,
   social: {
