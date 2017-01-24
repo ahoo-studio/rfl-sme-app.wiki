@@ -9,7 +9,6 @@ export interface BusinessSchema {
   reg_type: Number,
   reg_capital: Number,
   comp_status: Number,
-  state_date: Date,
   industry_group: Number,
   industry_estate: String,
   trade_name: String,
