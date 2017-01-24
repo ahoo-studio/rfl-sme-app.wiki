@@ -17,7 +17,7 @@ export default class UserModel {
     mobile: string;
     country_code: string;
     avatar: string;
-    birthday: string;
+    birthday: Date;
     highest_education: string;
     institute: string;
     major: string;
