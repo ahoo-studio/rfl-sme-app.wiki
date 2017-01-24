@@ -56,22 +56,33 @@ export class NearByCard implements GeoJSON {
 ###Sample
 ```json
 {
-    "_id" : ObjectId("57fd5a6405686a5a06890481"),
-    "email" : "test@ahoo.com",
+    "_id" : ObjectId("585bd0f47f438233120bcda6"),
+    "email" : "rattajak.n@gmail.com",
     "password" : "25d55ad283aa400af464c76d713c07ad",
-    "status" : 0,
-    "first_name" : "Test",
-    "last_name" : "Ahoo",
+    "status" : 1,
+    "lastModified" : ISODate("2017-01-20T06:30:17.905Z"),
+    "first_name" : "Nattapon",
+    "last_name" : "Rattajak",
     "facebookId" : "",
-    "avatar" : "http://smelink.animation-genius.com/api/dev/uploads/images/34dc5630-8ffa-11e6-8fa1-73e1b69956fd.jpg",
+    "avatar" : "http://203.148.250.152:3002/uploads/images/25a470e0-cccb-11e6-b8bc-27ae7896183a.jpg",
     "mobile" : "830834927",
     "country_code" : "66",
-    "birthday" : "10/12/2016",
+    "birthday" : "22/12/2532",
     "occupation" : "Employee",
     "gender" : "Male",
-    "highest_education" : "Lower than Bachelor Degree",
+    "highest_education" : "Bachelor Degree",
     "institute" : null,
     "major" : null,
-    "defaultCardId" : ObjectId("57fd5a7f05686a5a06890482")
+    "defaultCardId" : ObjectId("585bd1027f438233120bcda8"),
+    "online_status" : true,
+    "deviceTokens" : [ 
+        "af88c3104376f581f75592956b79da360debd7a64699b3c2066d9c75aec09e74"
+    ],
+    "link_requests" : [],
+    "linkeds" : [ 
+        "585bd15a7f438233120bcdac", 
+        "585bd15a7f438233120bcdab"
+    ],
+    "location" : {}
 }
 ```
