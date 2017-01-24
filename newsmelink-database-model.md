@@ -25,3 +25,5 @@
 [privacySettings] https://github.com/mzget/rfl-sme-app/wiki/privacySettings_collection
 
 [feedback] https://github.com/mzget/rfl-sme-app/wiki/feedback_collection
+
+[Log-model] https://github.com/mzget/rfl-sme-app/wiki/logs-model
