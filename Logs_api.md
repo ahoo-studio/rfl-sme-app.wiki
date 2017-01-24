@@ -67,6 +67,6 @@ http://smelink.animation-genius.com:3002/api/log/recentSearch
 
 ### GET Log recent_search
 
-**/api/log/recentSearch => GET** (token: string) : Log[];
+**/api/log/recentSearch => GET** (token: string | user_id : string) : Log[];
 
 http://smelink.animation-genius.com:3002/api/log/recentSearch
