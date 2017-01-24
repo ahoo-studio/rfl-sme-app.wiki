@@ -61,5 +61,17 @@ export enum SearchType {
 
 ### Sample
 ``` json
-
+{
+    "_id" : ObjectId("587f110397f2d000260c2a3a"),
+    "action" : "LOGOUT_LOG",
+    "browser" : "newSMELink",
+    "datetime" : ISODate("2017-01-18T06:53:55.406Z"),
+    "geoIp" : {},
+    "os" : "unknown",
+    "platform" : "unknown",
+    "useragent" : "newSMELink/18 CFNetwork/808.2.16 Darwin/16.4.0",
+    "user_id" : "585bd0f47f438233120bcda6",
+    "version" : "18",
+    "deviceInfo" : null
+}
 ```
