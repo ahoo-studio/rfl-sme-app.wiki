@@ -8,6 +8,7 @@
 ### newSmelink.net
 https://github.com/mzget/rfl-sme-app/wiki/web
 
+***
 
 ## APIs
 [APIs](https://github.com/mzget/rfl-sme-app/wiki/APIs)
@@ -42,13 +43,14 @@ https://github.com/mzget/rfl-sme-app/wiki/web
 
 **[Log-api]** https://github.com/mzget/rfl-sme-app/wiki/Logs_api
 
-### Application
+***
+## Application
 
 **[Feedback & Support-api]** 
 
 https://github.com/mzget/rfl-sme-app/wiki/Feedback-&&-Support-Api
 
-### Chats
+## Chats
 
 https://github.com/mzget/rfl-sme-app/wiki/chats
 
