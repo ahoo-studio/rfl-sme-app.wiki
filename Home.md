@@ -50,6 +50,7 @@ https://github.com/mzget/rfl-sme-app/wiki/Feedback-&&-Support-Api
 
 ### Chats
 
+https://github.com/mzget/rfl-sme-app/wiki/chats
 
 ## Models
 
