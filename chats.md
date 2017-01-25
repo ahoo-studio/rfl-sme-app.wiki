@@ -1,5 +1,5 @@
 ### Chats
-///@ todos.
+///@ Specs.
 - backoffice can chats with app user.
     - [ ] Mkt_topic : all_agent <--> user
     - [ ] CS_topic : all_agent <--> user
@@ -9,7 +9,7 @@
     - [x] user <--> user
 
 
-### Chatroom features.
+### Chatsroom features.
 - Mobile App
   - [x] text 
   - [ ] encrypted text
@@ -24,3 +24,5 @@
   - [x] video
   - [ ] file
   - [ ] location
+
+### ChatsLog features.
