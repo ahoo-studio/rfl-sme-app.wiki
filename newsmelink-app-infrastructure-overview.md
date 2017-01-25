@@ -4,4 +4,4 @@
 
 ### @Next
 
-![newsmelink_app_stack](https://github.com/mzget/rfl-sme-app/wiki/images/newsmelink_app_stack.png)
+![newsmelink_app_stack](https://github.com/mzget/rfl-sme-app/wiki/images/newsmelink_app_stack@next.png)
