@@ -7,3 +7,20 @@
 
 - App user can chats with user.
     - [x] user <--> user
+
+
+### Chatroom features.
+- Mobile App
+  - [x] text 
+  - [ ] encrypted text
+  - [ ] image 
+  - [ ] video
+  - [ ] file
+  - [x] location
+- Web App
+  - [x] text 
+  - [x] encrypted text
+  - [x] image 
+  - [x] video
+  - [ ] file
+  - [ ] location
