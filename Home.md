@@ -48,6 +48,9 @@ https://github.com/mzget/rfl-sme-app/wiki/web
 
 https://github.com/mzget/rfl-sme-app/wiki/Feedback-&&-Support-Api
 
+### Chats
+
+
 ## Models
 
 **[newsmelink]** https://github.com/mzget/rfl-sme-app/wiki/newsmelink-database-model
