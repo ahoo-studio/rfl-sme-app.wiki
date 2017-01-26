@@ -1,8 +1,8 @@
 ### android 
 
-[app-release-18.apk](https://github.com/mzget/rfl-sme-app/wiki/releases/app-release-1.3.apk)
+[app-release-19.apk](https://github.com/mzget/rfl-sme-app/wiki/releases/app-release-1.4.apk)
 
-[app-release-18.apk.zip](https://github.com/mzget/rfl-sme-app/wiki/releases/app-release-1.3.apk.zip)
+[app-release-19.apk.zip](https://github.com/mzget/rfl-sme-app/wiki/releases/app-release-1.4.apk.zip)
 
 ### ios
 
