@@ -1,4 +1,4 @@
-**Welcome to the rfl-newsmelink-app development wiki!**
+### Welcome to the rfl-newsmelink-app development wiki!
 
 [newsmelink-app-infrastructure-overview](https://github.com/mzget/rfl-sme-app/wiki/newsmelink-app-infrastructure-overview)
 
