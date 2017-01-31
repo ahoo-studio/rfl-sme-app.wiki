@@ -1,7 +1,8 @@
 # notification-api & features
-https://github.com/mzget/rfl-sme-app/wiki/notification_collection
 
 notification send message to user & claimer for scenarios.
+### Models
+https://github.com/mzget/rfl-sme-app/wiki/notification_collection
 
 ### User.
 - When bol agent send some message.
