@@ -1,4 +1,5 @@
 # notification-api & features
+https://github.com/mzget/rfl-sme-app/wiki/notification_collection
 
 notification send message to user & claimer for scenarios.
 
@@ -17,56 +18,6 @@ notification send message to user & claimer for scenarios.
 ### By default
 - User can update readable status. (add self to readers fields) **CLOSE**
 - User can remove self out of notification object. (remove self from receivers fields). **CLOSE**
-
-
-```javascript
-
-export enum NotificationType {
-    follow = 0,
-    chat,
-    link_request,
-    loan_request,
-    employee_request,
-    systemMessage,
-    relationship,
-    claim_request,
-    claim_approve,
-    claim_reject,
-    link_accepted,
-    contact_business,
-}
-
-export interface INotiFromBusiness {
-    business_name: string;
-    business_id: string;
-}
-
-export interface INotiSender {
-    sender_name: string;
-    sender_id: string;
-    sender_avatar: string;
-}
-
-export class Notification {
-    sender: INotiSender;
-    fromBusiness: INotiFromBusiness;
-    type: NotificationType;
-    message: string;
-    timestamp: Date;
-    receivers: Array<string> | string;
-    readers: Array<string>;
-}
-
-export class INotificationSettings {
-    user_id: string;
-    Links: true;
-    Follow: true;
-    Like: true;
-    Share: true;
-    Chat: true;
-    LoanRequest: true;
-}
-```
 
 ### send notification for users.
 **/api/notification/send : POST =>** (sender :string, fromBusiness :string, message: string, receivers: string[] | string, type :number)
