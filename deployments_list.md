@@ -10,7 +10,7 @@
 - [ ] push-notification-server
 
 ### Production
-- [x] rest-api : v.1.4
+- [x] rest-api : #20
 - [x] back-office : v.1.1
 - [x] business-page : v.1.4
 - [x] smelink-webhc : #20
