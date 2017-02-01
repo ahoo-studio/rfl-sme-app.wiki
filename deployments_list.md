@@ -13,7 +13,7 @@
 - [x] rest-api : v.1.4
 - [x] back-office : v.1.1
 - [x] business-page : v.1.4
-- [x] smelink-webhc : v.1.4
+- [x] smelink-webhc : #20
 - [x] ios : v.1.4
 - [x] android : v.1.4
 - [x] chat-db.
