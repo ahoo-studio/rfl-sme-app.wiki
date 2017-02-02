@@ -59,13 +59,3 @@ https://github.com/mzget/rfl-sme-app/wiki/chats
 **[newsmelink]** https://github.com/mzget/rfl-sme-app/wiki/newsmelink-database-model
 
 **[back-office]** https://github.com/mzget/rfl-sme-app/wiki/newSmeLink-back-office-datamodel
-
-## Mock_Data
-
-[Business_data] https://github.com/mzget/rfl-sme-app/wiki/Business_Mock_Data
-
-[Account_data] https://github.com/mzget/rfl-sme-app/wiki/Account_Mock_Data
-
-**Test EmployeeId**
-
-employeeId: 57a30fe6075a2a504fe18b6e
