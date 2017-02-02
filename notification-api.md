@@ -6,20 +6,10 @@ https://github.com/mzget/rfl-sme-app/wiki/notification_collection
 
 ### Issue
 https://github.com/mzget/rfl-sme-app/issues/20
-### User.
-- When bol agent send some message.
-- When linked user send some chat message.
-- When business you followed has claimed. **CLOSE**
 
-### Claimer
-- When user follow your claimed business. **CLOSE**
-- When user request to verify employee. **CLOSE**
-- When user claimed your claimed business. **CLOSE**
-- When user request relationship with your claimed business. **CLOSE**
-- ** Plus user role.
 
 ### By default
-- User can update readable status. (add self to readers fields) **CLOSE**
+- User can update readable status.  **CLOSE**
 - User can remove self out of notification object. (remove self from receivers fields). **CLOSE**
 
 ### send notification for users.
