@@ -4,6 +4,8 @@ notification send message to user & claimer for scenarios.
 ### Models
 https://github.com/mzget/rfl-sme-app/wiki/notification_collection
 
+### Issue
+https://github.com/mzget/rfl-sme-app/issues/20
 ### User.
 - When bol agent send some message.
 - When linked user send some chat message.
