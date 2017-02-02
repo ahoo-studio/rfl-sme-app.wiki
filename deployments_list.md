@@ -14,7 +14,7 @@
 - [x] back-office : v.1.1
 - [x] business-page : #20
 - [x] smelink-webhc : #20
-- [x] ios : v.1.4
+- [x] ios : #20
 - [x] android : v.1.4
 - [x] chat-db.
 - [x] chat-server
