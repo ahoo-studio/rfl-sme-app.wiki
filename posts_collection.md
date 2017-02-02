@@ -8,6 +8,7 @@ export class Post {
     business_id : mongodb.ObjectID;
     sender_id : mongodb.ObjectID;
     body: string;
+    title: string;
 }
 ```
 
