@@ -34,7 +34,10 @@ For iPhone 6 Plus:
 ***
 
 - [ ] Intro banner จำนวน 3 ภาพ
-                [AKe] – ขอ resolution ของภาพที่ใช้สำหรับส่วนนี้ด้วยครับ
+* Ideally an 2208x2208 image with main content in center 1104x1104
+
+***
+
 - [ ] ข้อมูล ของ explore จำนวน 4 - 5 หัวข้อ
                 [AKe] – ข้อมูลของ list บริษัท  ตามไฟล์แนบ  และจะส่งภาพ banner ตามไปครับ (ขอ resolution ของภาพที่ใช้สำหรับส่วนนี้ด้วยครับ)
     - [x] ได้ข้อมูล explore แล้ว
