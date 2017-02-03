@@ -6,6 +6,8 @@
 
 ### Application
  
+***
+
 - [x] กราฟฟิค หน้า splash screen ใหม่
 
 For iPhone 5 and iPod touch (5th generation):
