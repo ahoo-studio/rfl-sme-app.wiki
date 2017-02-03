@@ -70,6 +70,8 @@ For iPhone 6 Plus:
 
 - [ ] Instagram
                 [Ake] – ยังไม่มีครับ
+
+- [ ] Line
  
 **Account สำหรับ upload app**
   - [ ] apple store
