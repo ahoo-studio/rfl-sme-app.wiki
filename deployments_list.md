@@ -17,28 +17,31 @@
 - [ ] How to  ขอเป็นลิงค์ VDO จาก youtube  3 วีดีโอ
 - [ ] FAQ อย่างน้อย 3 หัวข้อ
 - [ ] Help อย่างน้อย 3 หัวข้อ
- 
 - [ ] About SMELink
 - [ ] Terms of Service
 - [ ] Privacy Policy 
- 
 - [ ] Contact US Topic
 - [x] Facebook Fanpage
                 [Ake] – www.facebook.com/MatchLinkAsia
+
 -- Twitter
                 [Ake] – ยังไม่มีครับ
+
 -- Google+
                 [Ake] – ยังไม่มีครับ
+
 -- LinkedIn
                 [Ake] – ยังไม่มีครับ
+
 -- Youtube channel
                 [Ake] – ยังไม่มีครับ
+
 -- Instagram
                 [Ake] – ยังไม่มีครับ
  
 -- Account สำหรับ upload app
-  - [ ] ios
-  - [x] android
+  - [ ] apple store
+  - [x] google play store
 
 -- คำอธิบาย Application สำหรับ upload app
 
