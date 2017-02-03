@@ -33,7 +33,7 @@ For iPhone 6 Plus:
 
 ***
 
-- [ ] Intro banner จำนวน 3 ภาพ
+- [x] Intro banner จำนวน 3 ภาพ
 * Ideally an 2208x2208 image with main content in center 1104x1104
 
 ***
