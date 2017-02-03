@@ -7,7 +7,34 @@
 ### Application
  
 - [ ] กราฟฟิค หน้า splash screen ใหม่
-                [AKe] – ขอ resolution ของภาพที่ใช้สำหรับส่วนนี้ด้วยครับ
+
+***
+
+For iPhone 5 and iPod touch (5th generation):
+* 640 x 1136 pixels
+
+For other iPhone and iPod touch devices:
+* 640 x 960 pixels
+* 320 x 480 pixels (standard resolution)
+
+For iPad portrait:
+* 1536 x 2048 pixels
+* 768 x 1024 pixels (standard resolution)
+
+For iPad landscape:
+* 2048 x 1536 pixels
+* 1024 x 768 pixels (standard resolution)
+
+For iPhone 6:
+* 750 x 1334 (@2x) for portrait
+* 1334 x 750 (@2x) for landscape
+
+For iPhone 6 Plus:
+* 1242 x 2208 (@3x) for portrait
+* 2208 x 1242 (@3x) for landscape
+
+***
+
 - [ ] Intro banner จำนวน 3 ภาพ
                 [AKe] – ขอ resolution ของภาพที่ใช้สำหรับส่วนนี้ด้วยครับ
 - [ ] ข้อมูล ของ explore จำนวน 4 - 5 หัวข้อ
