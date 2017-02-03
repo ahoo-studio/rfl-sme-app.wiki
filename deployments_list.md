@@ -1,4 +1,4 @@
-### GA account
+### Google Analytic account
 - [ ] BOL add user จาก RFl เข้า GA-app เพื่อเข้าไป manage (จะส่ง email ให้ครับ)
 
 ### Facebook app.
