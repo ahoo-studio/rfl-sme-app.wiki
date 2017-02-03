@@ -48,6 +48,7 @@
 -- คำอธิบาย Application สำหรับ upload app
 
 ### Migrate old user.
+- [ ] in progress...
 
 ### Server
 
