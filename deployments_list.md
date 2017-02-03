@@ -6,7 +6,7 @@
 
 ### Application
  
-- [ ] กราฟฟิค หน้า splash screen ใหม่
+- [x] กราฟฟิค หน้า splash screen ใหม่
 
 For iPhone 5 and iPod touch (5th generation):
 * 640 x 1136 pixels
