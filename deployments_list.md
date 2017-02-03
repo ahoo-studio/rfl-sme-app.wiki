@@ -1,3 +1,59 @@
+### GA account
+- BOL add user จาก RFl เข้า GA-app เพื่อเข้าไป manage (จะส่ง email ให้ครับ)
+
+### Facebook app.
+- RFL ขอ facebook_id ของ user จาก BOL เพื่อเข้ามาจัดการ content ได้
+
+### Application
+ 
+- [ ] กราฟฟิค หน้า splash screen ใหม่
+                [AKe] – ขอ resolution ของภาพที่ใช้สำหรับส่วนนี้ด้วยครับ
+- [ ] Intro banner จำนวน 3 ภาพ
+                [AKe] – ขอ resolution ของภาพที่ใช้สำหรับส่วนนี้ด้วยครับ
+- [ ] ข้อมูล ของ explore จำนวน 4 - 5 หัวข้อ
+                [AKe] – ข้อมูลของ list บริษัท  ตามไฟล์แนบ  และจะส่งภาพ banner ตามไปครับ (ขอ resolution ของภาพที่ใช้สำหรับส่วนนี้ด้วยครับ)
+- [ ] News จำนวน 3 -4 หัวข้อ
+                [Ake] – เตรียมข้อมูลอยู่ครับ  ส่งได้เย็นนี้ครับ (ขอ resolution ของภาพที่ใช้สำหรับส่วนนี้ด้วยครับ)
+- [ ] How to  ขอเป็นลิงค์ VDO จาก youtube  3 วีดีโอ
+- [ ] FAQ อย่างน้อย 3 หัวข้อ
+- [ ] Help อย่างน้อย 3 หัวข้อ
+ 
+- [ ] About SMELink
+- [ ] Terms of Service
+- [ ] Privacy Policy 
+ 
+- [ ] Contact US Topic
+- [x] Facebook Fanpage
+                [Ake] – www.facebook.com/MatchLinkAsia
+-- Twitter
+                [Ake] – ยังไม่มีครับ
+-- Google+
+                [Ake] – ยังไม่มีครับ
+-- LinkedIn
+                [Ake] – ยังไม่มีครับ
+-- Youtube channel
+                [Ake] – ยังไม่มีครับ
+-- Instagram
+                [Ake] – ยังไม่มีครับ
+ 
+-- Account สำหรับ upload app
+  - [ ] ios
+  - [x] android
+
+-- คำอธิบาย Application สำหรับ upload app
+
+### Server
+
+- Security
+  - [ ] Authentication
+  - [ ] Hardening
+- log
+  - [ ] App
+  - [ ] Mongodb
+- Backup
+ - [ ] DB
+ - [ ] File
+
 ### Develop
 - [x] rest-api
 - [x] back-office
@@ -19,21 +75,3 @@
 - [x] chat-db.
 - [x] chat-server
 - [ ] push-notification-server
-
-### GA account
-- BOL add user จาก RFl เข้า GA-app เพื่อเข้าไป manage (จะส่ง email ให้ครับ)
-
-### Facebook app.
-- RFL ขอ facebook_id ของ user จาก BOL เพื่อเข้ามาจัดการ content ได้
-
-### Server
-
-- Security
-  - [ ] Authentication
-  - [ ] Hardening
-- log
-  - [ ] App
-  - [ ] Mongodb
-- Backup
- - [ ] DB
- - [ ] File
