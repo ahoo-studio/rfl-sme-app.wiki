@@ -20,26 +20,26 @@
 - [ ] About SMELink
 - [ ] Terms of Service
 - [ ] Privacy Policy 
-- [ ] Contact US Topic
+**Contact US Topic**
 - [x] Facebook Fanpage
                 [Ake] – www.facebook.com/MatchLinkAsia
 
--- Twitter
+- [ ] Twitter
                 [Ake] – ยังไม่มีครับ
 
--- Google+
+- [ ] Google+
                 [Ake] – ยังไม่มีครับ
 
--- LinkedIn
+- [ ] LinkedIn
                 [Ake] – ยังไม่มีครับ
 
--- Youtube channel
+- [ ] Youtube channel
                 [Ake] – ยังไม่มีครับ
 
--- Instagram
+- [ ] Instagram
                 [Ake] – ยังไม่มีครับ
  
--- Account สำหรับ upload app
+**Account สำหรับ upload app**
   - [ ] apple store
   - [x] google play store
 
