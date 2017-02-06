@@ -8,7 +8,7 @@
  
 ***
 
-- [ ] กราฟฟิค หน้า splash screen ใหม่
+- [x] กราฟฟิค หน้า splash screen ใหม่
 
 For iPhone 5 and iPod touch (5th generation):
 * 640 x 1136 pixels
@@ -35,7 +35,7 @@ For iPhone 6 Plus:
 
 ***
 
-- [ ] Intro banner จำนวน 3 ภาพ
+- [x] Intro banner จำนวน 3 ภาพ
 * Ideally an 2208x2208 image with main content in center 1104x1104
 
 ***
