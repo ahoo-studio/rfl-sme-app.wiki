@@ -43,7 +43,7 @@ For iPhone 6 Plus:
 - [ ] ข้อมูล ของ explore จำนวน 4 - 5 หัวข้อ
                 [AKe] – ข้อมูลของ list บริษัท  ตามไฟล์แนบ  และจะส่งภาพ banner ตามไปครับ (ขอ resolution ของภาพที่ใช้สำหรับส่วนนี้ด้วยครับ)
     - [x] ได้ข้อมูล explore แล้ว
-    - [ ] ภาพ Banners 1024 x 450
+    - [x] ภาพ Banners 1024 x 450 https://1drv.ms/f/s!AuYLDM-kyd41rnmhI_TLwUCN2HXf
 
 ***
 
