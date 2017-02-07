@@ -120,7 +120,7 @@ For iPhone 6 Plus:
 - [x] business-page : #21
 - [x] smelink-webhc : #21
 - [x] ios : #22
-- [x] android : #20
+- [x] android : #21
 - [x] chat-db.
 - [x] chat-server
 - [ ] push-notification-server
