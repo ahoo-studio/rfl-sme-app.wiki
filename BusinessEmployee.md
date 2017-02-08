@@ -1,16 +1,6 @@
 **BusinessEmployee-API provide a handler of employee in a business.**
 
-```javascript
-export class Employee {
-    _id: mongodb.ObjectID;
-    userId: string;
-    businessId: string;
-    status: EmployeeStatus
-}
-export enum EmployeeStatus {
-    verified, not_verify
-}
-```
+
 
 **Case :**
 - A user who have a card of business that can request to be employee or claimer. Other case can't. **CLOSE**
