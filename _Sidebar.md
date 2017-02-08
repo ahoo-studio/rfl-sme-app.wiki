@@ -2,6 +2,9 @@
 ***
 [Infrastructure-overview](https://github.com/mzget/rfl-sme-app/wiki/newsmelink-app-infrastructure-overview)
 
+[Developer Roadmap](https://github.com/mzget/rfl-sme-app/wiki/Dev-Roadmap)
+***
+
 [newsmelink-database-model]( https://github.com/mzget/rfl-sme-app/wiki/newsmelink-database-model)
 
 [backoffice](https://github.com/mzget/rfl-sme-app/wiki/newSmeLink-back-office-datamodel)
