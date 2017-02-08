@@ -3,18 +3,20 @@
 An employees collection keep relation between user & business.
 
 ```javascript
+
 /**
  * Employee
  */
-export class Employee implements INotiable {
+export class Employee implements INotiableObject {
     _id: string;
     userId: string;
     businessId: string;
-    status: EmployeeStatus
+    status: EmployeeStatus;
 }
 
 export enum EmployeeStatus {
-    verified = 0, not_verify = 1
+    not_verify = 0,
+    verified = 1
 }
 ```
 
