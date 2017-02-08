@@ -1,5 +1,7 @@
 **BusinessEmployee-API provide a handler of employee in a business.**
 
+### Model
+https://github.com/mzget/rfl-sme-app/wiki/employee_collection
 
 
 **Case :**
