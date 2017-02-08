@@ -8,6 +8,27 @@ export class LinkSchema {
     cards: Array<{ id: string, group: string }>;
     users: Array<string>;
 }
+
+enum LinkStatus {
+    pending = 0, linked, rejected, trash
+}
+
+interface ILinkInfo {
+    link: LinkSchema;
+    matchCard: CardSchema;
+    yourCard: CardSchema;
+    matchUser: { email: string, first_name: string, last_name: string, avatar: string, online_status: boolean };
+}
+
+export class ILinkGroup {
+    static CUSTOMER = "CUSTOMER";
+    static SUPPLIER = "SUPPLIER";
+    static PARTNER = "PARTNER";
+    static FRIEND = "FRIEND";
+    static OTHER = "OTHER";
+    static SUBCLAIMER = "SUB CLAIMER";
+    static EMPLOYEE = "EMPLOYEE";
+}
 ```
 
 ### Sample
