@@ -2,6 +2,8 @@
 
 [newsmelink-app-infrastructure-overview](https://github.com/mzget/rfl-sme-app/wiki/newsmelink-app-infrastructure-overview)
 
+[Developer Roadmap](https://github.com/mzget/rfl-sme-app/wiki/Dev-Roadmap)
+
 [Downloads + Release Notes](https://github.com/mzget/rfl-sme-app/wiki/downloads)
 
 
