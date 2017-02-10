@@ -53,6 +53,10 @@ https://github.com/mzget/rfl-sme-app/wiki/web
 
 https://github.com/mzget/rfl-sme-app/wiki/Feedback-&&-Support-Api
 
+**[Banners && Contents]**
+
+https://github.com/mzget/rfl-sme-app/wiki/Banners-&&-Contents-Api
+
 ## Chats
 
 https://github.com/mzget/rfl-sme-app/wiki/chats
