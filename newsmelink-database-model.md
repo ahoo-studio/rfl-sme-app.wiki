@@ -27,3 +27,9 @@
 [feedback] https://github.com/mzget/rfl-sme-app/wiki/feedback_collection
 
 [Log-model] https://github.com/mzget/rfl-sme-app/wiki/logs-model
+
+***
+
+### MatchLink Banners && Contents
+[banners && contents] https://github.com/mzget/rfl-sme-app/wiki/contents-&&-banners-data-model
+
