@@ -36,16 +36,16 @@
 
 - When link card successful and contact has **same business**. **User** can set group of contact to...
 
-    - [ ] Customer
-    - [ ] Supplier
-    - [ ] partner
-    - [ ] friend
-    - [ ] other
+    - [x] Customer
+    - [x] Supplier
+    - [x] partner
+    - [x] friend
+    - [x] other
 
 - When link card successful and contact come from **other business**. **User** can set group of contact to...
 
-    - [ ] Customer
-    - [ ] Supplier
-    - [ ] partner
-    - [ ] friend
-    - [ ] other
+    - [x] Customer
+    - [x] Supplier
+    - [x] partner
+    - [x] friend
+    - [x] other
