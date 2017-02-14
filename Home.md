@@ -1,4 +1,4 @@
-### Welcome to the newsmelink-app development wiki! Backed by BOL, RFL teams.
+**Welcome to the newsmelink-app development wiki!** Backed by BOL, RFL teams.
 
 [newsmelink-app-infrastructure-overview](https://github.com/mzget/rfl-sme-app/wiki/newsmelink-app-infrastructure-overview)
 
