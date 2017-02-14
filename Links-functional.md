@@ -1,3 +1,10 @@
+# Link
+- [x] QR scan
+- [ ] near by card.
+- [ ] link from business page.
+- [ ] link from request employee.
+- [ ] link from request sub-claimer. 
+
 # Set Groups.
 - When link card successful and contact has **same business**. **Claimer or Sub-Claimer** can set group of contact to...
 
