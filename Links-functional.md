@@ -13,6 +13,13 @@
     - [x] then set to employee...
     - [x] finally set to sub-claimer again...
 
+ - When link card successful and contact has same business. **User** can set group of contact to
+    - [ ] Customer
+    - [ ] Supplier
+    - [ ] partner
+    - [ ] friend
+    - [ ] other
+
 **When link card successful and contact come from other business. User can set group of contact to**
 
 - Customer, Supplier, partner, friend, other,,,
