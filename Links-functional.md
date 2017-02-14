@@ -1,6 +1,6 @@
 # Link
 - [x] QR scan
-- [ ] near by card.
+- [x] near by card.
 - [ ] link from business page.
 - [ ] link from request employee.
 - [ ] link from request sub-claimer. 
