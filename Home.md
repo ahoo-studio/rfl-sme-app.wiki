@@ -62,6 +62,7 @@ https://github.com/mzget/rfl-sme-app/wiki/Banners-&&-Contents-Api
 ## Functionals.
 
 ### Links
+https://github.com/mzget/rfl-sme-app/wiki/Links-functional
 
 ### Chats
 
