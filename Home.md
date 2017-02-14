@@ -19,8 +19,7 @@ https://github.com/mzget/rfl-sme-app/wiki/web
 https://github.com/mzget/rfl-sme-app/wiki/Links-functional
 
 ### Notifications
-
-
+https://github.com/mzget/rfl-sme-app/wiki/Functional_notifications
 
 ### Chats
 
