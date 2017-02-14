@@ -13,7 +13,7 @@
 
       - when contact **has request to be employee** from business page.
         - [x] set to employee.
-        - [ ] set to sub-claimer.
+        - [x] set to sub-claimer.
 
     **Sub Claimer** 
 
@@ -25,7 +25,7 @@
 
       - when contact **has request to be sub-claimer** from business page.
         - [x] set to sub-claimer.
-        - [ ] set to employee.
+        - [x] set to employee.
 
 - When link card successful and contact has **same business**. **User** can set group of contact to...
 
