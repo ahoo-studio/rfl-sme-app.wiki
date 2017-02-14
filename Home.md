@@ -1,4 +1,4 @@
-### Welcome to the rfl-newsmelink-app development wiki!
+### Welcome to the newsmelink-app development wiki! Backed by BOL, RFL teams.
 
 [newsmelink-app-infrastructure-overview](https://github.com/mzget/rfl-sme-app/wiki/newsmelink-app-infrastructure-overview)
 
@@ -10,6 +10,17 @@
 
 ### newSmelink.net
 https://github.com/mzget/rfl-sme-app/wiki/web
+
+***
+
+## Functionals.
+
+### Links
+https://github.com/mzget/rfl-sme-app/wiki/Links-functional
+
+### Chats
+
+https://github.com/mzget/rfl-sme-app/wiki/chats
 
 ***
 
@@ -46,9 +57,6 @@ https://github.com/mzget/rfl-sme-app/wiki/web
 
 **[Log-api]** https://github.com/mzget/rfl-sme-app/wiki/Logs_api
 
-***
-## Application
-
 **[Feedback & Support-api]** 
 
 https://github.com/mzget/rfl-sme-app/wiki/Feedback-&&-Support-Api
@@ -58,15 +66,6 @@ https://github.com/mzget/rfl-sme-app/wiki/Feedback-&&-Support-Api
 https://github.com/mzget/rfl-sme-app/wiki/Banners-&&-Contents-Api
 
 ***
-
-## Functionals.
-
-### Links
-https://github.com/mzget/rfl-sme-app/wiki/Links-functional
-
-### Chats
-
-https://github.com/mzget/rfl-sme-app/wiki/chats
 
 ## Models
 
