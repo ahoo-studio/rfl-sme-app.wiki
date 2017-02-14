@@ -23,4 +23,8 @@
 
 **When link card successful and contact come from other business. User can set group of contact to**
 
-- Customer, Supplier, partner, friend, other,,,
+    - [ ] Customer
+    - [ ] Supplier
+    - [ ] partner
+    - [ ] friend
+    - [ ] other
