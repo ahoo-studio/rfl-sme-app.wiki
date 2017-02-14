@@ -1,5 +1,5 @@
-### Set Groups.
-1. When link card successful and contact has **same business**. **Claimer or Sub-Claimer** can set group of contact to...
+# Set Groups.
+### When link card successful and contact has **same business**. **Claimer or Sub-Claimer** can set group of contact to...
 
 **Employee** 
   - when contact **have no request to be employee** from business page.
@@ -20,7 +20,7 @@
 
   - when contact **has request to be sub-claimer** from business page.
 
- 2. When link card successful and contact has **same business**. **User** can set group of contact to...
+ ### When link card successful and contact has **same business**. **User** can set group of contact to...
 
     - [ ] Customer
     - [ ] Supplier
