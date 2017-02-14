@@ -1,3 +1,4 @@
+### Scenarios.
 **Case :**
 - User can links each other by card to card. **CLOSE**
 - User can accept or reject a link_request. **CLOSE**
@@ -7,18 +8,17 @@
 - User can group their link by choose a system defined group type. **CLOSE**`
 
 **Special Case :**
-- Claimer or Sub-claimer can set group to their team link as "Employee" or "Sub-Claimer".
-**Please review at** 
+- Claimer or Sub-claimer can **set group** to their team link as "Employee" or "Sub-Claimer".
 
 
-# Link
+### Link methods.
 - [x] QR scan
 - [x] near by card.
 - [ ] link from business page.
 - [ ] link from request employee.
 - [ ] link from request sub-claimer. 
 
-# Set Groups.
+### Set Groups.
 - When link card successful and contact has **same business**. **Claimer or Sub-Claimer** can set group of contact to...
 
     **Check**
