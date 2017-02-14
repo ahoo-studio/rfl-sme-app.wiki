@@ -9,6 +9,8 @@
         - [x] finally set to employee again...
 
       - when contact **has request to be employee** from business page.
+        - [ ] set to employee.
+        - [ ] set to sub-claimer.
 
     **Sub Claimer** 
 
@@ -19,6 +21,8 @@
         - [x] finally set to sub-claimer again...
 
       - when contact **has request to be sub-claimer** from business page.
+        - [ ] set to sub-claimer.
+        - [ ] set to employee.
 
 - When link card successful and contact has **same business**. **User** can set group of contact to...
 
