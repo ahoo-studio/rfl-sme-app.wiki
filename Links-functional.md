@@ -12,25 +12,25 @@
    - [x] **Reject** when contact is **claimer** of business.
 
     **Employee** 
-      - when contact **have no request to be employee** from business page.
+      - when contact **not request to be employee** from business page.
 
         - [x] set to employee first... 
         - [x] then set to sub-claimer...
         - [x] finally set to employee again...
 
-      - when contact **has request to be employee** from business page.
+      - when contact **request to be employee** from business page.
         - [x] set to employee.
         - [x] set to sub-claimer.
 
     **Sub Claimer** 
 
-      - when contact **have no request to be sub-claimer** from business page.
+      - when contact **not request to be sub-claimer** from business page.
 
         - [x] set to sub-claimer first...
         - [x] then set to employee...
         - [x] finally set to sub-claimer again...
 
-      - when contact **has request to be sub-claimer** from business page.
+      - when contact **request to be sub-claimer** from business page.
         - [x] set to sub-claimer.
         - [x] set to employee.
 
