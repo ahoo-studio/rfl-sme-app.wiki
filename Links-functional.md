@@ -9,7 +9,7 @@
 - When link card successful and contact has **same business**. **Claimer or Sub-Claimer** can set group of contact to...
 
     **Check**
-   - [ ] **Reject** when contact is **claimer** of business.
+   - [x] **Reject** when contact is **claimer** of business.
 
     **Employee** 
       - when contact **have no request to be employee** from business page.
