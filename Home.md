@@ -15,13 +15,15 @@ https://github.com/mzget/rfl-sme-app/wiki/web
 
 ## Functionals.
 
-### Links
+**Links**
+
 https://github.com/mzget/rfl-sme-app/wiki/Links-functional
 
-### Notifications
+**Notifications**
+
 https://github.com/mzget/rfl-sme-app/wiki/Functional_notifications
 
-### Chats
+**Chats**
 
 https://github.com/mzget/rfl-sme-app/wiki/chats
 
