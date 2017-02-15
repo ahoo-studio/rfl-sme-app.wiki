@@ -17,6 +17,8 @@ https://github.com/mzget/rfl-sme-app/wiki/web
 
 **Verifications OTP && Email**
 
+https://github.com/mzget/rfl-sme-app/wiki/functional_verifications
+
 **Links**
 
 https://github.com/mzget/rfl-sme-app/wiki/Links-functional
