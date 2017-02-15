@@ -56,7 +56,9 @@
     - [x] friend
     - [x] other
 
-- When link card successful and contact come from **other business**. **User** can set group of contact to...
+2. When link card successful and contact come from **other business**.
+
+    2.1 **User** can set group of contact to...
 
     - [x] Customer
     - [x] Supplier
