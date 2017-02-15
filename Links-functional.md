@@ -1,12 +1,11 @@
 ### Scenarios.
 **Case :**
-- User can links each other by card to card. **CLOSE**
-- User can accept or reject a link_request. **CLOSE**
-- User can unlink a link and it will be live in trash_link. **CLOSE**
-- User can unTrash a link from trashList to link_request_list. **Close**
-- User can't links to self card. **CLOSE**
-- User can group their link by choose a system defined group type. **CLOSE**`
-
+- [x] User can links each other by card to card.
+- [x] User can accept or reject a link_request.
+- [x] User can unlink a link and it will be live in trash_link.
+- [x] User can unTrash a link from trash_link and put them back to link_request_list.
+- [x] User can't links to self card.
+- [x] User can group their link by choose a defined group type.
 **Special Case :**
 - Claimer or Sub-claimer can **set group** to their team link as "Employee" or "Sub-Claimer".
 
@@ -19,7 +18,9 @@
 - [x] link from request sub-claimer. 
 
 ### Set Groups.
-- When link card successful and contact has **same business**. **Claimer or Sub-Claimer** can set group of contact to...
+1. When link card successful and contact has **same business**. 
+
+    1.1 **Claimer or Sub-Claimer** can set group of contact to...
 
     **Check**
    - [x] **Reject** when contact is **claimer** of business.
@@ -47,7 +48,7 @@
         - [x] set to sub-claimer.
         - [x] set to employee.
 
-- When link card successful and contact has **same business**. **User** can set group of contact to...
+    1.2 **User** can set group of contact to...
 
     - [x] Customer
     - [x] Supplier
