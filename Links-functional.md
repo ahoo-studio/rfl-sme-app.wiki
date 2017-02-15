@@ -6,6 +6,7 @@
 - [x] User can unTrash a link from trash_link and put them back to link_request_list.
 - [x] User can't links to self card.
 - [x] User can group their link by choose a defined group type.
+
 **Special Case :**
 - Claimer or Sub-claimer can **set group** to their team link as "Employee" or "Sub-Claimer".
 
