@@ -7,4 +7,5 @@ Scenarios.
 - [ ] User must have business card before request verified employee. 
 - [ ] User request verified complete, Must waiting claimer at business approve before completed.
 
-## Employee authority :
+## Employee authority : 
+- View All Information on business page.
