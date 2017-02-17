@@ -17,6 +17,7 @@
 - [x] link from business page.
 - [x] link from request employee.
 - [x] link from request sub-claimer. 
+- [ ] link from share card.
 
 ### Set Groups.
 1. When link card successful and contact has **same business**. 
