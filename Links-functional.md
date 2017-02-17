@@ -4,7 +4,9 @@
 - [x] User can accept or reject a link_request.
 - [x] User can unlink a link and it will be live in trash_link.
 - [x] User can unTrash a link from trash_link and put them back to link_request_list.
-- [x] User can't links to self card.
+- [ ] User can't links to self card.
+  - [x] Same card_id can't link.
+  - [ ] Difference card_id can't link.
 - [x] User can group their link by choose a defined group type.
 
 **Special Case :**
