@@ -4,6 +4,9 @@
 ### Facebook app.
 - [ ] RFL ขอ facebook_id ของ user จาก BOL เพื่อเข้ามาจัดการ content ได้
 
+### API financial ตัว master.
+- [ ] RFL ขอ API financial  ตัว master.
+
 ### Application
  
 ***
@@ -40,14 +43,14 @@ For iPhone 6 Plus:
 
 ***
 
-- [ ] ข้อมูล ของ explore จำนวน 4 - 5 หัวข้อ
+- [x] ข้อมูล ของ explore จำนวน 4 - 5 หัวข้อ
                 [AKe] – ข้อมูลของ list บริษัท  ตามไฟล์แนบ  และจะส่งภาพ banner ตามไปครับ (ขอ resolution ของภาพที่ใช้สำหรับส่วนนี้ด้วยครับ)
     - [x] ได้ข้อมูล explore แล้ว
     - [x] ภาพ Banners 1024 x 450 https://1drv.ms/f/s!AuYLDM-kyd41rnmhI_TLwUCN2HXf
 
 ***
 
-- [ ] News จำนวน 3 -4 หัวข้อ
+- [x] News จำนวน 3 -4 หัวข้อ
                 [Ake] – เตรียมข้อมูลอยู่ครับ  ส่งได้เย็นนี้ครับ (ขอ resolution ของภาพที่ใช้สำหรับส่วนนี้ด้วยครับ)
     - [x] ได้ข้อมูลแล้ว  https://1drv.ms/f/s!AuYLDM-kyd41rnmhI_TLwUCN2HXf
     - [x] ภาพข่าว 1024 x 450
