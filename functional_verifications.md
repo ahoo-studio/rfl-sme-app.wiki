@@ -12,7 +12,7 @@
 ### Email.
 
 **Email Template**
-- [x] Activated email. **แก้ template**
+- [x] Activated email.
 - [x] Forgot Password. **แก้ template**
 - [ ] Inform password changed.
 - [ ] Loan =>  Request send.
