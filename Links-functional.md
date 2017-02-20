@@ -9,6 +9,8 @@
   - [x] Same card_id can't link.
   - [x] Difference card_id can't link.
 - [x] User can group their link by choose a defined group type.
+- [ ] ถ้ายังไม่ได้รับ link กัน แล้ว ขอ QRCode ต้อง link กันทั้งสองฝั่ง
+- [ ] ถ้ายังไม่ได้รับ link กัน ทั้งสองฝั่งต้องขอ link ซ้ำกันไม่ได้
 
 **Special Case :**
 - Claimer or Sub-claimer can **set group** to their team link as "Employee" or "Sub-Claimer".
