@@ -1,9 +1,10 @@
 ### Scenarios.
 **Case :**
 - [x] User can links each other by card to card.
-- [x] User can accept or reject a link_request.
-- [x] User can unlink a link and it will be live in trash_link.
-- [x] User can unTrash a link from trash_link and put them back to link_request_list.
+- [x] User can accept or reject a new link_request.
+- [x] User can unlink a link and it will be live in trash_link. **Block**
+- [x] User can unTrash a link from trash_link and put them back to link_request_list. **NEW link**
+- [ ] User can remove a new link in link_request. **Next Version**
 - [ ] User can't links to self card.
   - [x] Same card_id can't link.
   - [x] Difference card_id can't link.
