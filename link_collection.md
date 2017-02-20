@@ -8,18 +8,16 @@ export class LinkSchema {
     cards: Array<{ id: string, group: string }>;
     users: Array<string>;
 }
-
 export enum LinkStatus {
     pending = 0, linked, rejected, trash, waiting_response
 }
-
-interface ILinkInfo {
+export interface ILinkInfo {
     link: LinkSchema;
     matchCard: CardSchema;
     yourCard: CardSchema;
     matchUser: { email: string, first_name: string, last_name: string, avatar: string, online_status: boolean };
+    claimInfo: ClaimResult;
 }
-
 export class ILinkGroup {
     static CUSTOMER = "CUSTOMER";
     static SUPPLIER = "SUPPLIER";
