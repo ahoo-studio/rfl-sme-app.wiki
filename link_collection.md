@@ -9,8 +9,8 @@ export class LinkSchema {
     users: Array<string>;
 }
 
-enum LinkStatus {
-    pending = 0, linked, rejected, trash
+export enum LinkStatus {
+    pending = 0, linked, rejected, trash, waiting_response
 }
 
 interface ILinkInfo {
