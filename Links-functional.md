@@ -16,9 +16,10 @@
 ### Link methods.
 - [x] QR scan
 - [x] near by card.
-- [x] link from business page.
+- [x] link from business page ผ่านหน้า viewcard.
 - [x] link from request employee.
 - [x] link from request sub-claimer. 
+- [x] link from business page ผ่านหน้า list ของ employess, claimers 
 - [ ] link from share card. **(แก้เป็น Share หน้า view_card จากเดิม share หน้า qrcode)**
 
 ### Set Groups.
