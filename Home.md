@@ -11,6 +11,9 @@
 ### newSmelink.net
 https://github.com/mzget/rfl-sme-app/wiki/web
 
+### Test
+https://github.com/mzget/rfl-sme-app/wiki/Test-Scenario
+
 ***
 
 ## Functionals.
