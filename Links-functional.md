@@ -22,6 +22,10 @@
 **Case :**
 - [x] ถ้ายังไม่ได้รับ link กัน แล้ว ขอ QRCode ต้อง link กันทั้งสองฝั่ง
 - [ ] ถ้ายังไม่ได้รับ link กัน ทั้งสองฝั่งต้องขอ link ซ้ำกันไม่ได้
+- [ ] เมื่อกด Restore จะนำ user ที่อยู่ใน Trash มาไว้ที่ new ใหม่
+- [ ] ถ้า User อยู่ใน new เมื่อกด Reject จะหายไปเลย
+- [ ] เมื่อลิ้งค์ด้วย QR จะมี Notification ที่เมนู Link ทันที
+
 **Special Case :**
 - Claimer or Sub-claimer can **set group** to their team link as "Employee" or "Sub-Claimer".
 
@@ -42,6 +46,7 @@
     - B restore A => 
         - [x] B ดูการ์ด A : Wait for B accept => move A to link_request.
         - [x] A ดูการ์ด B : Wait for B response.
+
 
 ### Set Groups.
 1. When link card successful and contact has **same business**. 
