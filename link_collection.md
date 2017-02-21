@@ -9,7 +9,7 @@ export class LinkSchema {
     users: Array<string>;
 }
 export enum LinkStatus {
-    pending = 0, linked, rejected, trash, waiting_response
+    pending = 0, linked, rejected, trash, waiting_response, waiting_accept
 }
 export interface ILinkInfo {
     link: LinkSchema;
