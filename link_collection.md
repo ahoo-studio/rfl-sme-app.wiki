@@ -7,6 +7,7 @@ export class LinkSchema {
     _id: mongodb.ObjectID;
     cards: Array<{ id: string, group: string }>;
     users: Array<string>;
+    status: string;
 }
 
 export enum LinkStatus {
