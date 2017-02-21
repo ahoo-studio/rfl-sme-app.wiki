@@ -1,14 +1,19 @@
-### Scenarios.
-**Case :**
+### Specs.
 - [x] User can links each other by card to card.
 - [x] User can accept or reject a new link_request.
 - [x] User can unlink a link and it will be live in trash_link. **Block**
 - [x] User can unTrash a link from trash_link and put them back to link_request_list. **NEW link**
-- [ ] User can remove a new link in link_request. **Next Version**
-- [ ] User can't links to self card.
+- [x] User can remove a new link in link_request. **Delete Link**
+
+- [x] User can't link with self card.
   - [x] Same card_id can't link.
   - [x] Difference card_id can't link.
 - [x] User can group their link by choose a defined group type.
+
+### Scenarios.
+**Case :**
+
+
 - [x] ถ้ายังไม่ได้รับ link กัน แล้ว ขอ QRCode ต้อง link กันทั้งสองฝั่ง
 - [ ] ถ้ายังไม่ได้รับ link กัน ทั้งสองฝั่งต้องขอ link ซ้ำกันไม่ได้
 
