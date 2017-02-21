@@ -15,8 +15,7 @@ export enum LinkStatus {
     rejected,
     trash,
     waiting_response,
-    waiting_accept,
-    blocked
+    waiting_accept
 }
 export interface ILinkInfo {
     link: LinkSchema;
