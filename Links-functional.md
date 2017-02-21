@@ -25,6 +25,7 @@
 - [ ] เมื่อกด Restore จะนำ user ที่อยู่ใน Trash มาไว้ที่ new ใหม่
 - [ ] ถ้า User อยู่ใน new เมื่อกด Reject จะหายไปเลย
 - [ ] เมื่อลิ้งค์ด้วย QR จะมี Notification ที่เมนู Link ทันที
+- [ ] ขอ link แบบ Near by card หลายๆคน พร้อมๆกัน
 
 **Special Case :**
 - Claimer or Sub-claimer can **set group** to their team link as "Employee" or "Sub-Claimer".
