@@ -8,8 +8,15 @@ export class LinkSchema {
     cards: Array<{ id: string, group: string }>;
     users: Array<string>;
 }
+
 export enum LinkStatus {
-    pending = 0, linked, rejected, trash, waiting_response, waiting_accept
+    pending = 0,
+    linked,
+    rejected,
+    trash,
+    waiting_response,
+    waiting_accept,
+    blocked
 }
 export interface ILinkInfo {
     link: LinkSchema;
