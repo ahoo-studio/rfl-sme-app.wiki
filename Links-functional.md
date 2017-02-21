@@ -26,15 +26,15 @@
 - Claimer or Sub-claimer can **set group** to their team link as "Employee" or "Sub-Claimer".
 
 **Link Status**
-- [ ] A ขอ link B 
-    - A ดูการ์ด B : Wait for B response.
-    - B ดูการ์ด A : Wait for B accept.
-    - B accepted link A =>
-        - A ดูการ์ด B : Linked.
-        - B ดูการ์ด A : Linked.
-    - B rejected link A => 
-        - A ดูการ์ด B : Unlink.
-        - B ดูการ์ด A : Unlink.
+- A ขอ link B 
+    - [x] A ดูการ์ด B : Wait for B response.
+    - [x] B ดูการ์ด A : Wait for B accept.
+    - [x] B accepted link A =>
+        - [x] A ดูการ์ด B : Linked.
+        - [x] B ดูการ์ด A : Linked.
+    - [x] B rejected link A => 
+        - [x] A ดูการ์ด B : Unlink.
+        - [x] B ดูการ์ด A : Unlink.
 
 
 ### Set Groups.
