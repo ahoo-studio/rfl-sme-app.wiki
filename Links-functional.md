@@ -38,10 +38,10 @@
 - A linked with B
     - B unlink A =>
         - [x] B ดูการ์ด A : Rejected => move A to trash.
-        - [x] A ดูการ์ด B : Linked.
+        - [x] A ดูการ์ด B : Wait for B response.
     - B restore A => 
         - [x] B ดูการ์ด A : Wait for B accept => move A to link_request.
-        - [ ] A ดูการ์ด B : Wait for B response.
+        - [x] A ดูการ์ด B : Wait for B response.
 
 ### Set Groups.
 1. When link card successful and contact has **same business**. 
