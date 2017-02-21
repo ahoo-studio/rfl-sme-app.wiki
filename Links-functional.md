@@ -4,7 +4,6 @@
 - [x] User can unlink a link and it will be live in trash_link. **Block**
 - [x] User can unTrash a link from trash_link and put them back to link_request_list. **NEW link**
 - [x] User can remove a new link in link_request. **Delete Link**
-
 - [x] User can't link with self card.
   - [x] Same card_id can't link.
   - [x] Difference card_id can't link.
@@ -21,15 +20,21 @@
 
 ### Scenarios.
 **Case :**
-
-
 - [x] ถ้ายังไม่ได้รับ link กัน แล้ว ขอ QRCode ต้อง link กันทั้งสองฝั่ง
 - [ ] ถ้ายังไม่ได้รับ link กัน ทั้งสองฝั่งต้องขอ link ซ้ำกันไม่ได้
-
 **Special Case :**
 - Claimer or Sub-claimer can **set group** to their team link as "Employee" or "Sub-Claimer".
 
-
+**Link Status**
+- [ ] A ==> B 
+    - A ดูการ์ด B : Wait for B response.
+    - B ดูการ์ด A : Wait for B accept.
+    - B accepted link A =>
+        - A ดูการ์ด B : Linked.
+        - B ดูการ์ด A : Linked.
+    - B rejected link A => 
+        - A ดูการ์ด B : Unlink.
+        - B ดูการ์ด A : Unlink.
 ### Set Groups.
 1. When link card successful and contact has **same business**. 
 
