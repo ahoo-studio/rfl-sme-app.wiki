@@ -10,6 +10,15 @@
   - [x] Difference card_id can't link.
 - [x] User can group their link by choose a defined group type.
 
+### Link methods.
+- [x] QR scan
+- [x] near by card.
+- [x] link from business page ผ่านหน้า viewcard.
+- [x] link from request employee.
+- [x] link from request sub-claimer. 
+- [x] link from business page ผ่านหน้า list ของ employess, claimers 
+- [ ] link from share card. **(แก้เป็น Share หน้า view_card จากเดิม share หน้า qrcode)**
+
 ### Scenarios.
 **Case :**
 
@@ -20,15 +29,6 @@
 **Special Case :**
 - Claimer or Sub-claimer can **set group** to their team link as "Employee" or "Sub-Claimer".
 
-
-### Link methods.
-- [x] QR scan
-- [x] near by card.
-- [x] link from business page ผ่านหน้า viewcard.
-- [x] link from request employee.
-- [x] link from request sub-claimer. 
-- [x] link from business page ผ่านหน้า list ของ employess, claimers 
-- [ ] link from share card. **(แก้เป็น Share หน้า view_card จากเดิม share หน้า qrcode)**
 
 ### Set Groups.
 1. When link card successful and contact has **same business**. 
