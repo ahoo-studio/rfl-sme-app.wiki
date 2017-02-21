@@ -32,7 +32,6 @@ export default class UserModel {
     link_requests: string[];
     trash_link_requests: string[];
     waiting_requests: string[];
-    blocked_links: string[];
     status: UserStatus;    // [activated, pending, deactivate]
     online_status: boolean;
     lastModified: Date;
