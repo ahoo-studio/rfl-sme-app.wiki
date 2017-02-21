@@ -26,7 +26,7 @@
 - Claimer or Sub-claimer can **set group** to their team link as "Employee" or "Sub-Claimer".
 
 **Link Status**
-- [ ] A ==> B 
+- [ ] A ขอ link B 
     - A ดูการ์ด B : Wait for B response.
     - B ดูการ์ด A : Wait for B accept.
     - B accepted link A =>
@@ -35,6 +35,8 @@
     - B rejected link A => 
         - A ดูการ์ด B : Unlink.
         - B ดูการ์ด A : Unlink.
+
+
 ### Set Groups.
 1. When link card successful and contact has **same business**. 
 
