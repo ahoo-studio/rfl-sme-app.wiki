@@ -115,10 +115,11 @@ For iPhone 6 Plus:
 - [x] android  
 - [x] chat-db.
 - [ ] chat-server
+- [x] cache-server
 - [ ] push-notification-server
 
 ### Production
-- [x] rest-api : #21
+- [x] rest-api : #22
 - [x] back-office : v.1.1
 - [x] business-page : #21
 - [x] smelink-webhc : #21
@@ -126,4 +127,5 @@ For iPhone 6 Plus:
 - [x] android : #21
 - [x] chat-db.
 - [x] chat-server
+- [x] cache-server
 - [ ] push-notification-server
