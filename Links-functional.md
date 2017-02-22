@@ -48,6 +48,11 @@
         - [x] B ดูการ์ด A : Wait for B accept => move A to link_request.
         - [x] A ดูการ์ด B : Wait for B response.
 
+Actions | Linked | New Link | Trash | Waiting | 
+------------ | ------------- | ---------- | ---------- | ---------- |
+Show card detail | :heavy_check_mark: | | :heavy_check_mark: |
+chat | :heavy_check_mark: | | :heavy_check_mark: 
+tel | :heavy_check_mark: | | :heavy_check_mark: |
 
 ### Set Groups.
 1. When link card successful and contact has **same business**. 
