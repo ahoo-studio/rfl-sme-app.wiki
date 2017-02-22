@@ -4,13 +4,15 @@
 - [x] 2. follower (api/business/businessFollow/getBusinessFollowsCount)
 - [x] 3. view (api/business/getViews/)
 - [x] 4. reward (api/business/reward/)
+note load - 7
 
 ## CASE user not login && business claim
 - [x] 1. business info (api/business/)
 - [x] 2. follower (api/business/businessFollow/getBusinessFollowsCount)
 - [x] 3. view (api/business/getViews/)
 - [x] 4. reward (api/business/reward/)
-- [ ] 5. claimer (api/business/claim/getVerifyClaimerByBusinessId)
+- [x] 5. claimer (api/business/claim/getVerifyClaimerByBusinessId)
+note load - 6
 
 ## CASE user login && business not claim
 - [x] 1. business info (api/business/)
@@ -21,13 +23,14 @@
 - [x] 7. user follow status (api/business/businessFollow/followBusiness)
 - [ ] 8. financial (api/financial/info)
 - [ ] 9. director (api/business/director/)
+note load - 6
 
 ## CASE user login && business claimed
 - [x] 1. business info (api/business/)
 - [x] 2. follower (api/business/businessFollow/getBusinessFollowsCount)
 - [x] 3. view (api/business/getViews/)
 - [x] 4. reward (api/business/reward/)
-- [ ] 5. claimer (api/business/claim/getVerifyClaimerByBusinessId)
+- [x] 5. claimer (api/business/claim/getVerifyClaimerByBusinessId)
 - [x] 6. user info (users?id=)
 - [x] 7. user follow status (api/business/businessFollow/followBusiness)
 - [ ] 8. financial (api/financial/info)
@@ -37,3 +40,4 @@
 - [x] 12. card (api/card/user/)
 - [ ] 13. employee (api/business/businessEmployee/allEmployeeInfo)
 - [ ] 14. relation (api/business/relationship/)
+note load - 1
