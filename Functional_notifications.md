@@ -1,3 +1,9 @@
+
+### Spec.
+- [x] User can update readable status.
+- [x] User can remove self out of notification object. (remove self from receivers fields).
+
+
 ### Pass Test by test_scripts...
 
 ### Claimer, https://github.com/mzget/rfl-sme-app/wiki/notification-api#claimer
