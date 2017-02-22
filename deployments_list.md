@@ -121,10 +121,10 @@ For iPhone 6 Plus:
 ### Production
 - [x] rest-api : #22 :3002/api => /api, 3002/users => /users, 3002/ => /static
 - [x] back-office : v.1.1
-- [x] business-page : #21 : 8080 => /web
-- [x] smelink-webhc : #21 : 9000 => /
-- [x] ios : #22
-- [x] android : #21
+- [x] business-page : #22 : 8080 => /web
+- [x] smelink-webhc : #22 : 9000 => /
+- [x] ios : #24
+- [x] android : #22
 - [x] chat-db
 - [x] chat-server : 3010 => /gate1, 3015 => /gate2, 3050-3054 => /chat1-5
 - [x] cache-server: 6379 => /cache
