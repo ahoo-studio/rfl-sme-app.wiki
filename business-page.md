@@ -23,8 +23,8 @@ note load - 9
 - [x] 4. reward (api/business/reward/)
 - [x] 6. user info (users?id=)
 - [x] 7. user follow status (api/business/businessFollow/followBusiness)
-- [ ] 8. financial (api/financial/info)
-- [ ] 9. director (api/business/director/)
+- [x] 8. financial (api/financial/info)
+- [x] 9. director (api/business/director/)
 
 note load - 8
 
@@ -36,12 +36,12 @@ note load - 8
 - [x] 5. claimer (api/business/claim/getVerifyClaimerByBusinessId)
 - [x] 6. user info (users?id=)
 - [x] 7. user follow status (api/business/businessFollow/followBusiness)
-- [ ] 8. financial (api/financial/info)
-- [ ] 9. director (api/business/director/)
+- [x] 8. financial (api/financial/info)
+- [x] 9. director (api/business/director/)
 - [x] 10. this business verify claim(by me)(api/business/claim/getVerifyClaim)
 - [x] 11. all my claim (api/business/claim/getMyClaimedBusiness)
 - [x] 12. card (api/card/user/)
-- [ ] 13. employee (api/business/businessEmployee/allEmployeeInfo)
-- [ ] 14. relation (api/business/relationship/)
+- [x] 13. employee (api/business/businessEmployee/allEmployeeInfo)
+- [x] 14. relation (api/business/relationship/)
 
 note load - 2
