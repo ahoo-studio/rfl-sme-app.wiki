@@ -7,7 +7,7 @@ https://github.com/mzget/rfl-sme-app/wiki/notification_collection
 ### Functional
 https://github.com/mzget/rfl-sme-app/wiki/Functional_notifications
 
-### API
+***
 
 ### send notification for users.
 **/api/notification/send : POST =>** (sender :string, fromBusiness :string, message: string, receivers: string[] | string, type :number)
