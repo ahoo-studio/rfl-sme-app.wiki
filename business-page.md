@@ -1,16 +1,39 @@
 # Calling API
-## CASE user not login
-- [ ] api/business/
-- [ ] api/business/businessFollow/getBusinessFollowsCount
-- [ ] api/business/getViews/
-- [ ] api/business/reward/
-## CASE user login *business not claimed
-- [ ] users?id=
-- [ ] api/business/businessFollow/followBusiness
-- [ ] api/financial/info
-- [ ] api/business/director/
-## CASE user login *business claimed
-- [ ] api/business/claim/getVerifyClaim
-- [ ] api/business/claim/getVerifyClaimerByBusinessId
-- [ ] api/business/businessEmployee/allEmployeeInfo
-- [ ] api/business/relationship/
+## CASE user not login && business not claim
+- [x] 1. business info (api/business/)
+- [x] 2. follower (api/business/businessFollow/getBusinessFollowsCount)
+- [x] 3. view (api/business/getViews/)
+- [x] 4. reward (api/business/reward/)
+
+## CASE user not login && business claim
+- [x] 1. business info (api/business/)
+- [x] 2. follower (api/business/businessFollow/getBusinessFollowsCount)
+- [x] 3. view (api/business/getViews/)
+- [x] 4. reward (api/business/reward/)
+- [ ] 5. claimer (api/business/claim/getVerifyClaimerByBusinessId)
+
+## CASE user login && business not claim
+- [x] 1. business info (api/business/)
+- [x] 2. follower (api/business/businessFollow/getBusinessFollowsCount)
+- [x] 3. view (api/business/getViews/)
+- [x] 4. reward (api/business/reward/)
+- [x] 6. user info (users?id=)
+- [x] 7. user follow status (api/business/businessFollow/followBusiness)
+- [ ] 8. financial (api/financial/info)
+- [ ] 9. director (api/business/director/)
+
+## CASE user login && business claimed
+- [x] 1. business info (api/business/)
+- [x] 2. follower (api/business/businessFollow/getBusinessFollowsCount)
+- [x] 3. view (api/business/getViews/)
+- [x] 4. reward (api/business/reward/)
+- [ ] 5. claimer (api/business/claim/getVerifyClaimerByBusinessId)
+- [x] 6. user info (users?id=)
+- [x] 7. user follow status (api/business/businessFollow/followBusiness)
+- [ ] 8. financial (api/financial/info)
+- [ ] 9. director (api/business/director/)
+- [x] 10. this business verify claim(by me)(api/business/claim/getVerifyClaim)
+- [x] 11. all my claim (api/business/claim/getMyClaimedBusiness)
+- [x] 12. card (api/card/user/)
+- [ ] 13. employee (api/business/businessEmployee/allEmployeeInfo)
+- [ ] 14. relation (api/business/relationship/)
