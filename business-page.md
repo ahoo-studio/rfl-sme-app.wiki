@@ -26,7 +26,7 @@ note load - 6
 - [ ] 8. financial (api/financial/info)
 - [ ] 9. director (api/business/director/)
 
-note load - 6
+note load - 5
 
 ## CASE user login && business claimed
 - [x] 1. business info (api/business/)
