@@ -119,13 +119,13 @@ For iPhone 6 Plus:
 - [ ] push-notification-server
 
 ### Production
-- [x] rest-api : #22
+- [x] rest-api : #22 :3002 => /api, /users
 - [x] back-office : v.1.1
-- [x] business-page : #21
-- [x] smelink-webhc : #21
+- [x] business-page : #21 : 8080 => /web
+- [x] smelink-webhc : #21 : 9000 => /
 - [x] ios : #22
 - [x] android : #21
-- [x] chat-db.
-- [x] chat-server
-- [x] cache-server
+- [x] chat-db
+- [x] chat-server : 3010 => /gate1, 3015 => /gate2, 3050-3054 => /chat1-5
+- [x] cache-server: 6379 => /cache
 - [ ] push-notification-server
