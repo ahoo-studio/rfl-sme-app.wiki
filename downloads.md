@@ -20,4 +20,4 @@ release#19-v.1.5 https://github.com/mzget/rfl-sme-app/issues/29
 
 release#20, 21 https://github.com/mzget/rfl-sme-app/issues/31
 
-release#22 https://github.com/mzget/rfl-sme-app/issues/31
+release#22 https://github.com/mzget/rfl-sme-app/issues/34
