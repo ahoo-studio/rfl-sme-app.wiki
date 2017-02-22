@@ -5,7 +5,7 @@
 - [x] 3. view (api/business/getViews/)
 - [x] 4. reward (api/business/reward/)
 
-note load - 7
+note load - 9
 
 ## CASE user not login && business claim
 - [x] 1. business info (api/business/)
@@ -14,7 +14,7 @@ note load - 7
 - [x] 4. reward (api/business/reward/)
 - [x] 5. claimer (api/business/claim/getVerifyClaimerByBusinessId)
 
-note load - 6
+note load - 8
 
 ## CASE user login && business not claim
 - [x] 1. business info (api/business/)
@@ -26,7 +26,7 @@ note load - 6
 - [ ] 8. financial (api/financial/info)
 - [ ] 9. director (api/business/director/)
 
-note load - 5
+note load - 7
 
 ## CASE user login && business claimed
 - [x] 1. business info (api/business/)
