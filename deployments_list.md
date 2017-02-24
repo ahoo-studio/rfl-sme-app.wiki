@@ -58,11 +58,11 @@ For iPhone 6 Plus:
 ***
 
 - [ ] How to  ขอเป็นลิงค์ VDO จาก youtube  3 วีดีโอ
-- [ ] FAQ อย่างน้อย 3 หัวข้อ
-- [ ] Help อย่างน้อย 3 หัวข้อ
-- [ ] About SMELink
-- [ ] Terms of Service
-- [ ] Privacy Policy 
+- [x] FAQ อย่างน้อย 3 หัวข้อ
+- [x] Help อย่างน้อย 3 หัวข้อ
+- [x] About SMELink
+- [x] Terms of Service
+- [x] Privacy Policy 
 
 **Contact US Topic**
 - [x] Facebook Fanpage
