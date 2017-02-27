@@ -32,7 +32,8 @@ https://github.com/mzget/rfl-sme-app/wiki/Functional_notifications
 
 **Business Page**
 
-https://github.com/mzget/rfl-sme-app/wiki/Business-Relationship-functional
+* https://github.com/mzget/rfl-sme-app/wiki/Business-Relationship-functional
+* https://github.com/mzget/rfl-sme-app/wiki/business-page
 
 **Chats**
 
