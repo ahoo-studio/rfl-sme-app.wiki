@@ -45,3 +45,10 @@ note load - 6
 - [x] 14. relation (api/business/relationship/)
 
 note load - 0
+
+
+# Test case
+## Upload Logo
+- [ ] don't have logo -> upload logo success -> display new logo
+- [ ] have fail logo -> upload logo success  -> display new logo
+- [ ] have logo -> upload logo success  -> display new logo
