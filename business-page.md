@@ -49,6 +49,6 @@ note load - 0
 
 # Test case
 ## Upload Logo
-- [ ] don't have logo -> upload logo success -> display new logo
-- [ ] have fail logo -> upload logo success  -> display new logo
-- [ ] have logo -> upload logo success  -> display new logo
+- [ ] don't have logo -> display first char -> upload logo success -> display new logo
+- [ ] have fail logo -> display first char -> upload logo success  -> display new logo
+- [ ] have logo -> display logo -> upload logo success  -> display new logo
