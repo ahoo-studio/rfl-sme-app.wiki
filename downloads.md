@@ -1,4 +1,7 @@
 ### android 
+[app-release-22.apk](https://github.com/mzget/rfl-sme-app/wiki/releases/app-release-22-f2.apk)
+
+[app-release-22.apk.zip](https://github.com/mzget/rfl-sme-app/wiki/releases/app-release-22-f2.apk.zip)
 
 [app-release-22-f1.apk](https://github.com/mzget/rfl-sme-app/wiki/releases/app-release-22-f2.apk)
 
