@@ -52,3 +52,10 @@ note load - 0
 - [ ] don't have logo -> display first char -> upload logo success -> display new logo
 - [ ] have fail logo -> display first char -> upload logo success  -> display new logo
 - [ ] have logo -> display logo -> upload logo success  -> display new logo
+
+## views
+- [ ] display with prefix ex. 999 -> 999, 4500 -> 5k
+
+## follower
+- [ ] followers < 2 display "Follower" else display "Followers"
+- [ ] followers > 999 display "999+"
