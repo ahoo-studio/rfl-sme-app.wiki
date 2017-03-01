@@ -59,3 +59,6 @@ note load - 0
 ## follower
 - [ ] followers < 2 display "Follower" else display "Followers"
 - [ ] followers > 999 display "999+"
+
+# Data
+tab name ["home","profile","director","relation","contact"]
