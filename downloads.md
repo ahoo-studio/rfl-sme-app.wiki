@@ -1,15 +1,7 @@
 ### android 
-[app-release-22.apk](https://github.com/mzget/rfl-sme-app/wiki/releases/app-release-22.apk)
+[app-release-23.apk](https://github.com/mzget/rfl-sme-app/wiki/releases/app-release-23.apk)
 
-[app-release-22.apk.zip](https://github.com/mzget/rfl-sme-app/wiki/releases/app-release-22.apk.zip)
-
-[app-release-22-f1.apk](https://github.com/mzget/rfl-sme-app/wiki/releases/app-release-22-f1.apk)
-
-[app-release-22-f1.apk.zip](https://github.com/mzget/rfl-sme-app/wiki/releases/app-release-22-f1.apk.zip)
-
-[app-release-22-f2.apk](https://github.com/mzget/rfl-sme-app/wiki/releases/app-release-22-f2.apk)
-
-[app-release-22-f2.apk.zip](https://github.com/mzget/rfl-sme-app/wiki/releases/app-release-22-f2.apk.zip)
+[app-release-23.apk.zip](https://github.com/mzget/rfl-sme-app/wiki/releases/app-release-23.apk.zip)
 
 ### ios
 
@@ -28,3 +20,5 @@ release#19-v.1.5 https://github.com/mzget/rfl-sme-app/issues/29
 release#20, 21 https://github.com/mzget/rfl-sme-app/issues/31
 
 release#22 https://github.com/mzget/rfl-sme-app/issues/34
+
+release#23 https://github.com/mzget/rfl-sme-app/issues/34
