@@ -24,7 +24,6 @@ export default class UserModel {
     occupation: string;
     facebookId: string;
     deviceTokens: string[];
-    registerDate: Date;
     follower: string[];
     sharedBy: string[];
     defaultCardId: string;
@@ -36,6 +35,8 @@ export default class UserModel {
     online_status: boolean;
     lastModified: Date;
     lastLogedin: Date;
+    registerDate: Date;
+    activatedDate: Date;
     location: NearByCard;
 };
 
@@ -43,13 +44,7 @@ export default class UserModel {
  * UserStatus
  */
 export enum UserStatus {
-    activated = 1, deactivate = 0, pending = 2,
-}
-
-export class NearByCard implements GeoJSON {
-    type: string;
-    coordinates: Array<number>;
-    card_id: string;
+    deactivate = 0, activated = 1, pending = 2,
 }
 
 ```
