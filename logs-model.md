@@ -44,6 +44,21 @@ export class SessionLog implements ILog {
     deviceInfo: any;
 }
 
+export abstract class ShareCardLog implements ILog {
+    geoIp: string;
+    platform: string;
+    os: string;
+    version: string;
+    browser: string;
+    action: string;
+    datetime: Date;
+    useragent: string;
+    language: string;
+    deviceInfo: any;
+    user_id: string;
+    card_id: string;
+}
+
 export enum LogActions {
     RECENT_SEARCH = 0,
     SESSION_LOG = 1,
