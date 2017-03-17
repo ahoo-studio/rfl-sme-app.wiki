@@ -61,3 +61,12 @@ http://git.animation-genius.com:3002/api/businessLogos/updateBusinessCover
 **/api/business/findClaimers : POST =>** (business_ids: string[]) :  { id: string, claim_info: any }[]
 
 http://smelink.animation-genius.com:3002/api/business/findClaimers
+
+### Share Business Page Log.
+**'/api/business/shared' => POST** : { success : bool }
+```javascript
+{
+    body : {business_id: string, user_id: string}
+    headers : {"x-geoip": "", "x-device-info": ""}
+}
+```
