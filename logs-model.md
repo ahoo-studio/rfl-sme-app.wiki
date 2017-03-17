@@ -74,6 +74,22 @@ export abstract class ShareBusinessLog implements ILog {
     business_id: string;
 }
 
+export abstract class NearbyCardLog implements ILog {
+    geoIp: string;
+    platform: string;
+    os: string;
+    version: string;
+    browser: string;
+    action: string;
+    useragent: string;
+    language: string;
+    deviceInfo: any;
+    datetime: Date;
+    user_id: string;
+    card_id: string;
+    coordinates: number[];
+}
+
 export enum LogActions {
     RECENT_SEARCH = 0,
     SESSION_LOG = 1,
