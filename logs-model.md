@@ -48,7 +48,10 @@ export enum LogActions {
     RECENT_SEARCH = 0,
     SESSION_LOG = 1,
     LOGIN_LOG,
-    LOGOUT_LOG
+    LOGOUT_LOG,
+    ACTIVATED_EMAIL,
+    SHARE_CARD,
+    SHARE_BUSINESS,
 }
 
 export enum SearchType {
