@@ -82,6 +82,7 @@ export enum LogActions {
     ACTIVATED_EMAIL,
     SHARE_CARD,
     SHARE_BUSINESS,
+    NEARBY_CARD
 }
 
 export enum SearchType {
