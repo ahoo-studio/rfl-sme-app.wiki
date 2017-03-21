@@ -9,10 +9,10 @@
     - [x] user <--> user
 
 ### Backend-contact.
-- username
-- user_id
+- username.
+- user_id.
 - email.
-- avatar
+- avatar.
 
 ### Chatsroom features.
 - Mobile App
