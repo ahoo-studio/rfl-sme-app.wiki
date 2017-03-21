@@ -14,6 +14,17 @@
 - email.
 - avatar.
 
+```javascript
+export class Room {
+    _id: any;
+    name: string;
+    type: RoomType;
+    members: Member[];
+    status: RoomStatus;
+    createTime: Date;
+}
+```
+
 ### fetchChatRoom
 http://smelink.animation-genius.com:9000/api/chatroom/?room_id=9b8c419ca4c31d : GET();
 ### createPrivateGroup
