@@ -14,6 +14,11 @@
 - email.
 - avatar.
 
+### fetchChatRoom
+http://smelink.animation-genius.com:9000/api/chatroom/?room_id=9b8c419ca4c31d : GET();
+### createPrivateGroup
+http://smelink.animation-genius.com:9000/api/group/private_group/create : POST({room : ROOM});
+
 ### Chatsroom features.
 - Mobile App
   - [x] text 
