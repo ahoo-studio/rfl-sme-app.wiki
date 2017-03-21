@@ -9,8 +9,8 @@
     - [x] user <--> user
 
 ### Backend-contact.
-- username.
-- user_id.
+- ***username.
+- _id.
 - email.
 - avatar.
 
