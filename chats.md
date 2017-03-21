@@ -8,6 +8,11 @@
 - App user can chats with user.
     - [x] user <--> user
 
+### Backend-contact.
+- username
+- user_id
+- email.
+- avatar
 
 ### Chatsroom features.
 - Mobile App
