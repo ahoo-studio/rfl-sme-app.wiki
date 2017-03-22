@@ -23,6 +23,12 @@ export class Room {
     status: RoomStatus;
     createTime: Date;
 }
+
+export class Agent {
+    _id: any;
+    username: string;
+    email: string;
+}
 ```
 
 ### fetchChatRoom
