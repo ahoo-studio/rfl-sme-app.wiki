@@ -76,5 +76,6 @@ export interface IBusinessSchema {
   card_update: Date;
   lastModified: Date;
   claimed_date: Date;
+  source: string;
 };
 ```
