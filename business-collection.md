@@ -58,8 +58,8 @@ export interface IBusinessSchema {
   fax: String;
   email: String;
   url: String;
-  cliam_status: Boolean;
-  cliamer: [number];
+  claim_status: Boolean;
+  claimer: [number];
   logo: String;
   organization_type: string;
   cover: String;
