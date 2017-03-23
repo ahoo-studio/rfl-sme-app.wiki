@@ -6,7 +6,6 @@
  *
  * Author @ nattapon.r@live.com
  */
-
 export default class UserModel {
     _id: string;
     email: string;
@@ -38,6 +37,7 @@ export default class UserModel {
     registerDate: Date;
     activatedDate: Date;
     location: NearByCard;
+    source: string;
 };
 
 /**
