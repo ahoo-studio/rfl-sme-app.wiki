@@ -131,9 +131,7 @@ For iPhone 6 Plus:
     - Chat
     - Content
 - chat-server : 
-
-    -[x] v1 : 3010 => /gate1, 3050-3054 => /chat1-5
-
-    -[x] v2 : 3015 => /v2/gate1, 3020-3024 => /v2/chat1-5
+    - [x] v1 : 3010 => /gate1, 3050-3054 => /chat1-5
+    - [x] v2 : 3015 => /v2/gate1, 3020-3024 => /v2/chat1-5
 - [x] cache-server: 6379 => /cache
 - [x] push-notification-server : 4040
