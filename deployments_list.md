@@ -119,7 +119,9 @@ For iPhone 6 Plus:
 - [ ] push-notification-server
 
 ### Production
-- [x] rest-api : #22 :3002/api => /api, 3002/users => /users, 3002/ => /static
+- [x] rest-api : #22 
+    - v1 :3002/api => /api, 3002/users => /users, 3002/ => /static
+    - v2 :3004/api => /v2/api , 3004/users => /v2/users, 3004/ => /static
 - [x] back-office : v.1.1
 - [x] business-page : #22 : 8080 => /web
 - [x] smelink-webhc : #22 : 9000 => /
