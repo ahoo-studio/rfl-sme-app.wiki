@@ -127,7 +127,10 @@ For iPhone 6 Plus:
 - [x] smelink-webhc : #22 : 9000 => /
 - [x] ios : #24
 - [x] android : #22
-- [x] chat-db
+- [x] chat-db 
+    - matchlink
+    - Chat
+    - Content
 - [x] chat-server : 
     - v1 : 3010 => /gate1, 3050-3054 => /chat1-5
     - v2 : 3015 => /v2/gate1, 3020-3024 => /v2/chat1-5
