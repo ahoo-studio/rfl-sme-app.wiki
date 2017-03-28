@@ -130,4 +130,4 @@ For iPhone 6 Plus:
 - [x] chat-db
 - [x] chat-server : 3010 => /gate1, 3015 => /gate2, 3050-3054 => /chat1-5
 - [x] cache-server: 6379 => /cache
-- [ ] push-notification-server
+- [x] push-notification-server : 4040
