@@ -22,3 +22,5 @@ release#20, 21 https://github.com/mzget/rfl-sme-app/issues/31
 release#22 https://github.com/mzget/rfl-sme-app/issues/34
 
 release#23 https://github.com/mzget/rfl-sme-app/issues/35
+
+release#24 https://github.com/mzget/rfl-sme-app/issues/36
