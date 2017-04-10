@@ -27,3 +27,9 @@ http://git.animation-genius.com:3002/api/card/utils/viewedCounter
     headers : {"x-geoip": "", "x-device-info": ""}
 }
 ```
+
+### Remove business card.
+- a relations of card_id
+  --> Employee 
+  --> Claim
+  --> Link 
