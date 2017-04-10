@@ -30,8 +30,8 @@ http://git.animation-genius.com:3002/api/card/utils/viewedCounter
 
 ### Remove business card.
 - a relations of card_id
-   - [ ] Employee -> ลบ employee
-   - [ ] Claim -> ลบ claim
-   - [ ] Link -> ไม่ลบ link
-- User ต้องไม่ลบ default card.
-- Claimer ต้องไม่ลบการ์ด ที่เป็น climer card.
+   - [x] Employee -> ลบ employee
+   - [x] Claim -> ลบ claim
+   - *Link -> ไม่ลบ link
+- [x] User ต้องไม่ลบ default card.
+- [x] Claimer ต้องไม่ลบการ์ด ที่เป็น climer card.
