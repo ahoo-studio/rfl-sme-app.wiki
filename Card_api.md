@@ -35,3 +35,10 @@ http://git.animation-genius.com:3002/api/card/utils/viewedCounter
    - *Link -> ไม่ลบ link
 - [x] User ต้องไม่ลบ default card.
 - [x] Claimer ต้องไม่ลบการ์ด ที่เป็น climer card.
+
+**'/api/card/:id' => DELETE** : (id: string) 
+``` javascript
+{
+    headers : {"x-geoip": "", "x-device-info": "", "x-access-token" : ""}
+}
+```
