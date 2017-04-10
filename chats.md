@@ -53,3 +53,7 @@ http://smelink.animation-genius.com:9000/api/group/private_group/create : POST({
   - [ ] location
 
 ### ChatsLog features.
+- [x] Lastest message + time.
+- [x] Unread message count.
+- [x] Chatroom name + avatar.
+- [x] Remove chat-log ได้
