@@ -40,7 +40,7 @@ http://smelink.animation-genius.com:9000/api/group/private_group/create : POST({
 - Mobile App
   - [x] text 
   - [ ] encrypted text
-  - [ ] image 
+  - [x] image 
   - [ ] video
   - [ ] file
   - [x] location
