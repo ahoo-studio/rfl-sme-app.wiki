@@ -122,6 +122,13 @@ For iPhone 6 Plus:
     - [x] v2 : 3004/api => /v2/api , 
     - [x] v2 : 3004/users => /v2/users,
     - [x] 3004/ => /static
+- chat-server : 
+    - [x] 3015 => /v2/gate1,
+    - [x] 3020-3024 => /v2/chat1-5
+- chat-api
+    - [x] 3003 => /v1/chatapi
+- [x] cache-server: 6379 => /cache
+- [x] push-notification-server : 4040
 - [x] back-office : v.1.1
 - [x] business-page : #22 : 8080 => /web
 - [x] smelink-webhc : #22 : 9000 => /
@@ -131,10 +138,3 @@ For iPhone 6 Plus:
     - matchlink
     - Chat
     - Content
-- chat-server : 
-    - [x] 3015 => /v2/gate1,
-    - [x] 3020-3024 => /v2/chat1-5
-- chat-api
-    - [x] 3003 => /v1/chatapi
-- [x] cache-server: 6379 => /cache
-- [x] push-notification-server : 4040
