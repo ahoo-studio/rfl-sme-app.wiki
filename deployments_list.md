@@ -134,7 +134,7 @@ For iPhone 6 Plus:
 - [x] smelink-webhc : #22 : 9000 => /
 - [x] ios : #24
 - [x] android : #22
-- [x] chat-db 
+- [x] Database 
     - matchlink
     - Chat
     - Content
