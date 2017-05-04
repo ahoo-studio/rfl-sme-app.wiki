@@ -7,6 +7,7 @@
 - [ ] Back-office https://github.com/mzget/rfl-sme-app/wiki/newSmeLink-back-office-datamodel
 - [ ] Responsesive web with SEO. **Re web stack**
 - [ ] Search business แบบ Map results.
+- [ ] Firebase notification.
 
 ### Improve new architecture by use micro-service
 - account && auth service.
