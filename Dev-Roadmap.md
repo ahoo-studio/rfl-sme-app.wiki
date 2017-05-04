@@ -16,7 +16,7 @@
 @https://coligo.io/nodejs-api-redis-cache/
 @https://expressjs.com/en/advanced/best-practice-performance.html
 - Run cluster of rest-api or dockers swarm. **Now use pm2 cluster**
-- Cache Server 
+- Cache Server : **Now use Redis** for some endpoint...
 - Server && DB monitoring
 - Run mongodb replicaset
 - Mongodb backup
