@@ -75,7 +75,7 @@ https://github.com/mzget/rfl-sme-app/wiki/chats
 
 **[Banners && Contents]** https://github.com/mzget/rfl-sme-app/wiki/Banners-&&-Contents-Api
 
-**[Email services]** https://github.com/mzget/rfl-sme-app/wiki/
+**[Email services]** https://github.com/mzget/rfl-sme-app/wiki/email_service
 
 ***
 
