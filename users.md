@@ -1,8 +1,7 @@
-**A collection name is "users"**
-
+### v1
 ```javascript
 /**
- * Copyright 2016 Ahoo Studio.co.th.
+ * Copyright 2016-2017 Ahoo Studio.co.th.
  *
  * Author @ nattapon.r@live.com
  */
@@ -49,6 +48,46 @@ export enum UserStatus {
 
 ```
 
+### v1.2
+```javascript
+export default class UserModel {
+    _id: string;
+    email: string;
+    password: string;
+    gender: string;
+    first_name: string;
+    last_name: string;
+    mobile: string;
+    country_code: string;
+    avatar: string;
+    birthday: Date;
+    highest_education: string;
+    institute: string;
+    major: string;
+    occupation: string;
+    facebookId: string;
+    deviceTokens: string[];
+    follower: string[];
+    sharedBy: string[];
+    defaultCardId: string;
+    linkeds: string[];
+    link_requests: string[];
+    trash_link_requests: string[];
+    waiting_requests: string[];
+    status: UserStatus;    // [activated, pending, deactivate]
+    online_status: boolean;
+    lastModified: Date;
+    lastLogedin: Date;
+    registerDate: Date;
+    activatedDate: Date;
+    location: NearByCard;
+    source: string;
+    /** v2 user model. */
+    username: string;
+    data_asof: Date;
+    user_type: string;
+};
+```
 ###Sample
 ```json
 {
