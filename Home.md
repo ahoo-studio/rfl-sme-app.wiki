@@ -74,13 +74,9 @@ https://github.com/mzget/rfl-sme-app/wiki/chats
 
 **[Log-api]** https://github.com/mzget/rfl-sme-app/wiki/Logs_api
 
-**[Feedback & Support-api]** 
+**[Feedback & Support-api]** https://github.com/mzget/rfl-sme-app/wiki/Feedback-&&-Support-Api
 
-https://github.com/mzget/rfl-sme-app/wiki/Feedback-&&-Support-Api
-
-**[Banners && Contents]**
-
-https://github.com/mzget/rfl-sme-app/wiki/Banners-&&-Contents-Api
+**[Banners && Contents]** https://github.com/mzget/rfl-sme-app/wiki/Banners-&&-Contents-Api
 
 **[Email services]** https://github.com/mzget/rfl-sme-app/wiki/
 
