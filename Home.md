@@ -82,6 +82,8 @@ https://github.com/mzget/rfl-sme-app/wiki/Feedback-&&-Support-Api
 
 https://github.com/mzget/rfl-sme-app/wiki/Banners-&&-Contents-Api
 
+**[Email services]** https://github.com/mzget/rfl-sme-app/wiki/
+
 ***
 
 ## Models
