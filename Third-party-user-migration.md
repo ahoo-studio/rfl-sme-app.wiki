@@ -1,6 +1,5 @@
-### Authentication.
-
 ### Third party user migration.
+
 ```javascript
 /** Master migrate data */
 export interface MigrateUser {
