@@ -25,3 +25,7 @@ export interface MigrateUser {
     migrated_date: Date;
 }
 ```
+- [ ] copy migrate user info.
+- [ ] validate user email.
+- [ ] insert to matchlink user.
+- [ ] send invite email to migrated user.
