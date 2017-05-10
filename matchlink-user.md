@@ -2,6 +2,7 @@
 
 ### Third party user migration.
 ```javascript
+/** Master migrate data */
 export interface MigrateUser {
     _id: any;
     UserName: string;
