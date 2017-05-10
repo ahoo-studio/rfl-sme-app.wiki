@@ -14,7 +14,10 @@ https://github.com/mzget/rfl-sme-app/wiki/web
 ***
 
 ## Functionals.
-**MatchLink User**
+
+**MatchLink User** 
+
+https://github.com/mzget/rfl-sme-app/wiki/matchlink-user
 
 **Verifications OTP && Email**
 
