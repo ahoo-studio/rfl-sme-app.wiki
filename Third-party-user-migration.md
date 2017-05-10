@@ -3,7 +3,8 @@
 * copy migrate user info.
 * validate user email.
 * insert to matchlink user.
-* send invite email to migrated user.
+* send invite email.
+* send reset password request email.
 
 ```javascript
 /** Master migrate data */
