@@ -17,7 +17,7 @@ https://github.com/mzget/rfl-sme-app/wiki/web
 
 **MatchLink User** 
 
-- [x] https://github.com/mzget/rfl-sme-app/wiki/Third-party-user-migration
+* [Third party migration](https://github.com/mzget/rfl-sme-app/wiki/Third-party-user-migration)
 
 **Verifications OTP && Email**
 
