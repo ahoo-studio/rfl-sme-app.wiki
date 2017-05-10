@@ -17,7 +17,7 @@ https://github.com/mzget/rfl-sme-app/wiki/web
 
 **MatchLink User** 
 
-https://github.com/mzget/rfl-sme-app/wiki/matchlink-user
+- [x] https://github.com/mzget/rfl-sme-app/wiki/Third-party-user-migration
 
 **Verifications OTP && Email**
 
