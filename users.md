@@ -86,6 +86,7 @@ export default class UserModel {
     username: string;
     data_asof: Date;
     user_type: string;
+    migrated_date: Date;
 };
 ```
 ###Sample
