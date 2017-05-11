@@ -1,9 +1,9 @@
 ### Third party user migration.
 
-* copy migrate user info.
-* validate user email.
-* insert to matchlink user.
-* send invite email.
+* [x] copy migrate user info.
+* [x] validate user email.
+* [x] insert to matchlink user.
+* [x] send invite email.
 * send reset password request email.
 
 ```javascript
