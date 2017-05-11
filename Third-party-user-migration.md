@@ -4,6 +4,7 @@
 * [x] validate user email.
 * [x] insert to matchlink user.
 * [x] send invite email or welcome email.
+* [ ] auto create business card.
 
 ```javascript
 /** Master migrate data */
