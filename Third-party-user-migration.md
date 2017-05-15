@@ -29,5 +29,10 @@ export interface MigrateUser {
     Date_asOf: Date;
     /** Modify fields */
     migrated_date: Date;
+    migrate_result: string; // MigrateUserResult
+}
+
+export enum MigrateUserResult {
+    rejected = 0, passed = 1
 }
 ```
