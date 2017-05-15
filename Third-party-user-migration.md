@@ -3,7 +3,7 @@
 * [x] copy migrate user info.
 * [x] validate user email.
 * [x] insert to matchlink user.
-* [ ] migrated logs.
+* [x] migrated logs. <migrate_result>
 * [x] send invite email or welcome email.
 * [ ] auto create business card.
 
