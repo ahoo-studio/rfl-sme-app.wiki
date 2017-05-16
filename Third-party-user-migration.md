@@ -30,9 +30,13 @@ export interface MigrateUser {
     /** Modify fields */
     migrated_date: Date;
     migrate_result: string; // MigrateUserResult
+    createCard_result: string; // CreateCardResult
 }
 
 export enum MigrateUserResult {
     rejected = 0, passed = 1
+}
+export enum CreateCardResult {
+    fail = 0, success = 1
 }
 ```
