@@ -9,7 +9,10 @@
 
 [backoffice](https://github.com/mzget/rfl-sme-app/wiki/newSmeLink-back-office-datamodel)
 
-[third party system] 
+**Third party systems integration.**
+
+[user-migration](https://github.com/mzget/rfl-sme-app/wiki/Third-party-user-migration)
+
 ***
 [deployments_list](https://github.com/mzget/rfl-sme-app/wiki/deployments_list)
 
