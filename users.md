@@ -94,7 +94,7 @@ export default class UserModel {
 {
     "_id" : ObjectId("585bd0f47f438233120bcda6"),
     "email" : "rattajak.n@gmail.com",
-    "password" : "25d55ad283aa400af464c76d713c07ad",
+    "password" : "xxx",
     "status" : 1,
     "lastModified" : ISODate("2017-01-20T06:30:17.905Z"),
     "first_name" : "Nattapon",
