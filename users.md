@@ -101,7 +101,7 @@ export default class UserModel {
     "last_name" : "Rattajak",
     "facebookId" : "",
     "avatar" : "http://203.148.250.152:3002/uploads/images/25a470e0-cccb-11e6-b8bc-27ae7896183a.jpg",
-    "mobile" : "830834927",
+    "mobile" : "xxx",
     "country_code" : "66",
     "birthday" : "22/12/2532",
     "occupation" : "Employee",
