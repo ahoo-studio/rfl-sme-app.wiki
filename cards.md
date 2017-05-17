@@ -80,8 +80,12 @@ export class CustomizeCard {
     backgroundImage: string;
     backgroundColor: string;
     mobile: string;
-    qr: string;
+    qrcode: string;
     image: string;
+    opt_t: string;
+    opt_m: string;
+    opt_f: string;
+    opt_e: string;
 
     constructor() {
         this.image = "";
