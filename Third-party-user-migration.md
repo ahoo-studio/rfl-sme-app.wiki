@@ -7,9 +7,9 @@
 * [x] send invite email or welcome email.
 * [x] auto create business card.
 
-=> :8088/user <MigrateUser>
-=> :8088/user/generateCard <GenerateCard>
-=> :8088/user/sendMail <SendEmailToMigrateUser>
+* => :8088/user <MigrateUser>
+* => :8088/user/generateCard <GenerateCard>
+* => :8088/user/sendMail <SendEmailToMigrateUser>
 
 ```javascript
 /** Master migrate data */
