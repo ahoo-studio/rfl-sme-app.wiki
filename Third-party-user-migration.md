@@ -5,7 +5,7 @@
 * [x] insert to matchlink user.
 * [x] migrated logs. <migrate_result>
 * [x] send invite email or welcome email.
-* [ ] auto create business card.
+* [x] auto create business card.
 
 ```javascript
 /** Master migrate data */
