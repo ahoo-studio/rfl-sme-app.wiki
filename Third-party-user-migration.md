@@ -31,6 +31,7 @@ export interface MigrateUser {
     migrated_date: Date;
     migrate_result: string; // MigrateUserResult
     createCard_result: string; // CreateCardResult
+    createCard_reason: string;
 }
 
 export enum MigrateUserResult {
