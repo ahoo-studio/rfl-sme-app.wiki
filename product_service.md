@@ -17,6 +17,7 @@ type PDtextResult = {
         resultsList: Array<{
             company_id: string;
             pd_text: string;
+            business: any;
         }>;
         totalData: number;
     }
