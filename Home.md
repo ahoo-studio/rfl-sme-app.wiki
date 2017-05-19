@@ -81,7 +81,7 @@ https://github.com/mzget/rfl-sme-app/wiki/chats
 
 **[Email services]** https://github.com/mzget/rfl-sme-app/wiki/email_service
 
-**[product_service]**(https://github.com/mzget/rfl-sme-app/wiki/product_service)
+**[Product Service]** (https://github.com/mzget/rfl-sme-app/wiki/product_service)
 
 ***
 
