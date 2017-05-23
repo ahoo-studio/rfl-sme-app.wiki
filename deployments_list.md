@@ -131,7 +131,7 @@ For iPhone 6 Plus:
 - [x] push-notification-server : 4040
 - [x] back-office : v.1.1
 - [x] business-page : #22 : 8080 => /web
-- [x] smelink-webhc : #22 : 9000 => /
+- [x] smelink-webhc : #25 : 9000 => /
 - [x] ios : #24
 - [x] android : #22
 - [x] Database 
