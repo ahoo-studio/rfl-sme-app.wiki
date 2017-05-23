@@ -35,6 +35,7 @@ export interface MigrateUser {
     /** Modify fields */
     migrated_date: Date;
     migrate_result: string; // MigrateUserResult
+    migrate_reason: string;
     createCard_result: string; // CreateCardResult
     createCard_reason: string;
 }
