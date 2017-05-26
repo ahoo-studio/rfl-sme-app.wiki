@@ -1,7 +1,7 @@
 ### android 
-[app-release-25.apk](https://github.com/mzget/rfl-sme-app/wiki/releases/app-release-25.apk)
+[app-release-30.apk](https://github.com/mzget/rfl-sme-app/wiki/releases/app-release-30.apk)
 
-[app-release-25.apk.zip](https://github.com/mzget/rfl-sme-app/wiki/releases/app-release-25.apk.zip)
+[app-release-30.apk.zip](https://github.com/mzget/rfl-sme-app/wiki/releases/app-release-30.apk.zip)
 
 ### ios
 
