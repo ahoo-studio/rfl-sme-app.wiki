@@ -134,7 +134,7 @@ For iPhone 6 Plus:
 - smelink-webhc v.2
     - [x] release#25 : port 9000 => /
 - [x] ios : #24
-- [x] android : #22
+- [x] android : #30
 - [x] Database 
     - matchlink
     - Chat
