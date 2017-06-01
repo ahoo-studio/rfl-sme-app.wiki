@@ -50,3 +50,11 @@ http://git.animation-genius.com:3002/api/card/utils/viewedCounter
     body : { "longUrl": "" }
 }
 ```
+
+### Expand card url.
+**'/api/card/utils/expandUrl?shortUrl=${xxxxxx}' => GET** : { result: {kind, id, longUrl, status}}
+``` javascript
+{
+    headers : {"x-api-key": ""}
+}
+```
