@@ -43,7 +43,7 @@ http://git.animation-genius.com:3002/api/card/utils/viewedCounter
 - [x] Claimer ต้องไม่ลบการ์ด ที่เป็น climer card.
 
 ### Shorten card url.
-**'/api/card/utils/shortenUrl' => POST** 
+**'/api/card/utils/shortenUrl' => POST** : { result: {kind, id, longUrl}}
 ``` javascript
 {
     headers : {"x-api-key": ""},
