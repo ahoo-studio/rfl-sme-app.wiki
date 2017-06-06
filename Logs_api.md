@@ -12,6 +12,10 @@ http://smelink.animation-genius.com:3002/api/log/recentSearch
 
 ### GET Log recent_search
 
-**/api/log/recentSearch => GET** (token: string | user_id : string) : Log[];
+**/api/log/recentSearch => GET** (token: string | user_id : string) : Business[];
 
 http://smelink.animation-genius.com:3002/api/log/recentSearch
+
+### GET recent_search with search type.
+
+**/api/log/v1/recentSearch => GET** (token: string | user_id : string, search_type: number) : Business[];
