@@ -10,7 +10,7 @@ How to deploy MatchLink
 
  3 : Business page server
 
-    $ cd newSMELink-webApp/newSmelink-rest-api
+    $ cd newSMELink-webApp
     $ pm2 start server.bundle.js --name webapp
 
  4: Matchlink website
