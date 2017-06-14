@@ -70,3 +70,5 @@ http://smelink.animation-genius.com:3002/api/business/findClaimers
     headers : {"x-geoip": "", "x-device-info": ""}
 }
 ```
+
+### Search && Suggestion business
