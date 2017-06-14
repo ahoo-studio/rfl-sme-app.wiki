@@ -75,3 +75,13 @@ export interface IBusinessSchema {
   };
 };
 ```
+
+```javascript
+export interface IDirector {
+  _id: any;
+  COMPANY_ID: number;
+  FULL_NAME_EN: string;
+  FULL_NAME_TH: string;
+  DATA_ASOF: string;
+}
+```
