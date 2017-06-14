@@ -20,4 +20,4 @@
 [Downloads + Release Notes](https://github.com/mzget/rfl-sme-app/wiki/downloads)
 
 ***
-[How to deploy](https://github.com/mzget/rfl-sme-app/wiki/deployments_list)
+[How to deploy](https://github.com/mzget/rfl-sme-app/wiki/How-to-deploy-MatchLink)
