@@ -53,7 +53,7 @@ https://github.com/mzget/rfl-sme-app/wiki/chats
 
 **[links_api]** https://github.com/mzget/rfl-sme-app/wiki/Links-api
 
-**[Business-api]** https://github.com/mzget/rfl-sme-app/wiki/business-api
+[Business-api](https://github.com/mzget/rfl-sme-app/wiki/business-api)
 
 **[BusinessFollow_api]** https://github.com/mzget/rfl-sme-app/wiki/FollowBusiness
 
