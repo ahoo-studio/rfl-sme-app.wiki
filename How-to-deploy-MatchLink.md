@@ -3,7 +3,7 @@ How to deploy MatchLink
 - Deployment server step...
  1 : parse push server
 
- 2 : Matchlink-rest api server 
+ 2 : Matchlink-rest-api server 
     
     $ cd newSmelink-rest-v2/newSmelink-rest-api
     $ npm run deploy
@@ -16,5 +16,10 @@ How to deploy MatchLink
  4: Matchlink website
 
     $ cd public_html/
+    $ npm run deploy
+ 
+ 5: Matchlink-chat-api server
+
+    $ cd smelink-chat-webapp/smelink-chat-webserver/
     $ npm run deploy
     
