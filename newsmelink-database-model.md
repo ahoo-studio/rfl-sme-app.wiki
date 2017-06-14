@@ -31,5 +31,5 @@
 ***
 
 ### MatchLink Banners && Contents
-[banners && contents] https://github.com/mzget/rfl-sme-app/wiki/contents-&&-banners-data-model
+[banners && contents](https://github.com/mzget/rfl-sme-app/wiki/contents-&&-banners-data-model)
 
