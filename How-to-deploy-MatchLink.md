@@ -39,4 +39,4 @@
 
 ### Restart app
 
-    $ pm2 restart <process-id>
+    $ pm2 restart <App name>
