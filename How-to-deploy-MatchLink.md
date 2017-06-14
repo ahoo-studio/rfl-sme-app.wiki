@@ -28,3 +28,11 @@
  6: Cache server
 
     $ docker start some-redis
+
+### Lists server 
+
+    $ pm2 ls
+
+### Monitors
+
+    $ pm2 monit
