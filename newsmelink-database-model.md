@@ -1,16 +1,16 @@
 ### newsmelink-database-model.
 
-[users] https://github.com/mzget/rfl-sme-app/wiki/users
+[users](https://github.com/mzget/rfl-sme-app/wiki/users)
 
-[cards] https://github.com/mzget/rfl-sme-app/wiki/cards
+[cards](https://github.com/mzget/rfl-sme-app/wiki/cards)
 
-[business] https://github.com/mzget/rfl-sme-app/wiki/business-collection
+[business](https://github.com/mzget/rfl-sme-app/wiki/business-collection)
 
-[claims] https://github.com/mzget/rfl-sme-app/wiki/claim_collection
+[claims](https://github.com/mzget/rfl-sme-app/wiki/claim_collection)
 
-[posts] https://github.com/mzget/rfl-sme-app/wiki/posts_collection
+[posts](https://github.com/mzget/rfl-sme-app/wiki/posts_collection)
 
-[employees] https://github.com/mzget/rfl-sme-app/wiki/employee_collection
+[employees](https://github.com/mzget/rfl-sme-app/wiki/employee_collection)
 
 [businessFollow] https://github.com/mzget/rfl-sme-app/wiki/follow_collection
 
