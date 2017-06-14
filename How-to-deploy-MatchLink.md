@@ -3,12 +3,12 @@ How to deploy MatchLink
 - Deployment server step...
  1 : parse push server
 
- 2 : matchlink-rest api server 
+ 2 : Matchlink-rest api server 
     
     $ cd newSmelink-rest-v2/newSmelink-rest-api
     $ npm run deploy
 
- 3 : business page server
+ 3 : Business page server
 
     $ cd newSMELink-webApp/newSmelink-rest-api
     $ pm2 start server.bundle.js --name webapp
