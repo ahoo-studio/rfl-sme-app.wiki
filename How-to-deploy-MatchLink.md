@@ -4,7 +4,12 @@ How to deploy MatchLink
  1 : parse push server
 
  2 : matchlink-rest api server 
+    
+    $ cd newSmelink-rest-v2/newSmelink-rest-api
+    $ npm run deploy
 
-       $ cd newSmelink-rest-v2/newSmelink-rest-api
-       $ npm run deploy
+ 3 : business page server
+
+    $ cd newSMELink-webApp/newSmelink-rest-api
+    $ pm2 start server.bundle.js --name webapp
     
