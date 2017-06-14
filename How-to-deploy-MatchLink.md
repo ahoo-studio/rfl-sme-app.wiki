@@ -25,3 +25,6 @@
     $ cd smelink-chat-webapp/smelink-chat-webserver/
     $ npm run deploy
     
+ 6: Cache server
+
+    $ docker start some-redis
