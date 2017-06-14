@@ -87,6 +87,6 @@ https://github.com/mzget/rfl-sme-app/wiki/chats
 
 ## Models
 
-**[newsmelink-database-model]** https://github.com/mzget/rfl-sme-app/wiki/newsmelink-database-model
+[newsmelink-database-model](https://github.com/mzget/rfl-sme-app/wiki/newsmelink-database-model)
 
-**[newsmelink-back-office]** https://github.com/mzget/rfl-sme-app/wiki/newSmeLink-back-office-datamodel
+[newsmelink-back-office](https://github.com/mzget/rfl-sme-app/wiki/newSmeLink-back-office-datamodel)
