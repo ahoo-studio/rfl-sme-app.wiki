@@ -12,4 +12,9 @@ How to deploy MatchLink
 
     $ cd newSMELink-webApp/newSmelink-rest-api
     $ pm2 start server.bundle.js --name webapp
+
+ 4: Matchlink website
+
+    $ cd public_html/
+    $ npm run deploy
     
