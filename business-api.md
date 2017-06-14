@@ -79,3 +79,10 @@ http://smelink.animation-genius.com:3002/api/business/findClaimers
     headers : {"x-api-key": ""}
 }
 ```
+**'/api/business/search' => POST** : { success, result: {result, keyword } }
+```javascript
+{
+    body : {comp_status?, industry_group?, province_id?, sort?, keyword}
+    headers : {"x-api-key": ""}
+}
+```
