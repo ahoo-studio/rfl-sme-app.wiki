@@ -4,7 +4,7 @@
 
 [cards](https://github.com/mzget/rfl-sme-app/wiki/cards)
 
-[business](https://github.com/mzget/rfl-sme-app/wiki/business-collection)
+[business, director, groupStatus](https://github.com/mzget/rfl-sme-app/wiki/business-collection)
 
 [claims](https://github.com/mzget/rfl-sme-app/wiki/claim_collection)
 
