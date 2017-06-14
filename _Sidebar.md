@@ -15,9 +15,10 @@
 [user-migration](https://github.com/mzget/rfl-sme-app/wiki/Third-party-user-migration)
 
 ***
+**Deployment**
+
 [deployments_list](https://github.com/mzget/rfl-sme-app/wiki/deployments_list)
 
 [Downloads + Release Notes](https://github.com/mzget/rfl-sme-app/wiki/downloads)
 
-***
 [How to deploy MATCHLINK](https://github.com/mzget/rfl-sme-app/wiki/How-to-deploy-MatchLink)
