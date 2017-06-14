@@ -1,6 +1,7 @@
 ### Deployment server step...
 
  1 : Parse push server
+
     $ cd parse-server-smelink/
     $ pm2 start index.js --name parse 
 
