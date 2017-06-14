@@ -4,8 +4,8 @@
 ## Next Tasks. 
 - [ ] Loan-request **HOLD**
 - [ ] Product-search **14/12/59 bol ส่ง ตัวอย่างมาให้ดูแล้ว**
-- [ ] Back-office https://github.com/mzget/rfl-sme-app/wiki/newSmeLink-back-office-datamodel
-- [ ] Responsesive web with SEO. **Re web stack**
+- [x] Back-office https://github.com/mzget/rfl-sme-app/wiki/newSmeLink-back-office-datamodel
+- [x] Responsesive web with SEO. **Re web stack**
 - [ ] Search business แบบ Map results.
 - [ ] Firebase notification.
 
