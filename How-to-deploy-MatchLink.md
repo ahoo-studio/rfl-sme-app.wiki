@@ -36,3 +36,7 @@
 ### Monitors
 
     $ pm2 monit
+
+### Restart app
+
+    $ pm2 restart <process-id>
