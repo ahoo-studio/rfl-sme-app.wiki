@@ -1,7 +1,8 @@
 How to deploy MatchLink
 
 - Deployment server step...
- 1 : parse push server
+
+ 1 : Parse push server
 
  2 : Matchlink-rest-api server 
     
