@@ -51,7 +51,7 @@ export interface IBusinessSchema {
     district: number,
     province: number,
     country: string,
-    zipcode: number,
+    zipcode: string,
     no: string,
     moo: string,
     soi: string,
