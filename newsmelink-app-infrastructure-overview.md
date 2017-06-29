@@ -1,2 +1,1 @@
-
-![newsmelink_app_stack](https://github.com/mzget/rfl-sme-app/wiki/images/newsmelink_app_stack@next.png)
+![phase1-final-architecture](https://github.com/mzget/rfl-sme-app/wiki/images/smelink-phase1-final-architecture.jpg)
