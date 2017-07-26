@@ -11,6 +11,10 @@
 - [ ] เมื่อ migrate สำเร็จ ส่งเมล์ Invite ให้ user ตาม user-source พร้อม secret user_id
 - [x] user กด activate account จาก email ระบบจะเปิดหน้า create-new-password
 - [x] ถ้า user activate account สำเร็จ ระบบ จะส่ง email welcome ให้
+### TEST
+- [ ] send invite email
+- [ ] เปิดหน้า create-new-password จาก email
+- [x] send welcome email
 
 **Endpoints**
 * => :8088/user <MigrateUser>
