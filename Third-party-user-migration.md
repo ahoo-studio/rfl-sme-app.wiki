@@ -7,6 +7,11 @@
 * [x] send invite email or welcome email.
 * [x] auto create business card.
 
+### Third party migration **Include corpus + smelink**.
+- [ ] เมื่อ migrate สำเร็จ ส่งเมล์ Invite ให้ user พร้อม secret user_id
+- [ ] user กด activate acount จาก email ระบบจะเปิดหน้า create-new-password
+- [ ] ถ้า user 
+
 **Endpoints**
 * => :8088/user <MigrateUser>
 * => :8088/user/generateCard <GenerateCard>
